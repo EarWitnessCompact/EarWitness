@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "demi")(type "KiCad")(uri "${KIPRJMOD}/demi.kicad_sym")(options "")(descr "Demi symbols (generated)"))
+)

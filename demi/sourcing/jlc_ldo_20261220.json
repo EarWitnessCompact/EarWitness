@@ -1,0 +1,3217 @@
+{
+ "queried_at": "2026-12-20T16:52:40+0900",
+ "results": {
+  "TPS7A02": [
+   {
+    "componentCode": "C3093665",
+    "componentModelEn": "TPS7A0233DBV",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C5142288",
+    "componentModelEn": "TPS7A0228DBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 212,
+    "canPresaleNumber": 209,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.9378
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.8287
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.7262
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.6497
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.6187
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.6041
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 2.8V 200mA 25nA 360mV@(200mA) 55dB@(1kHz) 6V Fixed Over Current Protection、Over Temperature Protection、Enable Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C5142805",
+    "componentModelEn": "TPS7A0233DBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 4339,
+    "canPresaleNumber": 2589,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.7066
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.5976
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.521
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.4575
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.438
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.425
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 200mA 25nA 270mV@(200mA) 3.3V 55dB@(1kHz) 6V Fixed Over Current Protection、Over Temperature Protection、Enable、Thermal Shutdown Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C5144851",
+    "componentModelEn": "TPS7A0218DBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 3135,
+    "canPresaleNumber": 3069,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.7066
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.6171
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.552
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.4999
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4836
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.4738
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.8V 130uVrms 200mA 25nA 450mV@(200mA) 55dB@(1kHz) 6V Fixed Over Current Protection、Over Temperature Protection、Thermal Shutdown Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Texas-Instruments-TPS7A0218DBVR_C5144851.pdf"
+   },
+   {
+    "componentCode": "C5220175",
+    "componentModelEn": "TPS7A0228DQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2SON(DQN)-4",
+    "componentLibraryType": "expand",
+    "stockCount": 6420,
+    "canPresaleNumber": 6404,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.5748
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.4885
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.4282
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.3778
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.3615
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.3517
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 2.8V 200mA 25nA 270mV@(200mA) 55dB@(1kHz) 6V Fixed Over Current Protection、Short Circuit Protection、Thermal shutdown、Enable control、Input under-voltage protection、Output discharge Positive X2SON(DQN)-4 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C5220177",
+    "componentModelEn": "TPS7A0233DQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 996,
+    "canPresaleNumber": 979,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.7718
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.6529
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.5683
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.4999
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4771
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.4641
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 200mA 25nA 270mV@(200mA) 3.3V 55dB@(1kHz) 6V Fixed Positive Under Voltage Lockout、Over Current Protection、Enable、Short Circuit Protection、Thermal Shutdown X2SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302281300_Texas-Instruments-TPS7A0233DQNR_C5220177.pdf"
+   },
+   {
+    "componentCode": "C1693617",
+    "componentModelEn": "TPS7A0225PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5L",
+    "componentLibraryType": "expand",
+    "stockCount": 2233,
+    "canPresaleNumber": 2106,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.889
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.7473
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.648
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.5666
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.5406
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.5243
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 2.5V 200mA 25nA 360mV@(200mA) 55dB@(1kHz) 6V Fixed Positive Under Voltage Lockout、Over Current Protection、Over Temperature Protection、Enable SOT-23-5L Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2302280930_Texas-Instruments-TPS7A0225PDBVR_C1693617.pdf"
+   },
+   {
+    "componentCode": "C2860046",
+    "componentModelEn": "TPS7A0233PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 3312,
+    "canPresaleNumber": 3162,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.5829
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.4706
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.4152
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.3582
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.3257
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.3078
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 200mA 25nA 270mV@(200mA) 3.3V 55dB@(1kHz) 6V Fixed Over Current Protection、Over Temperature Protection、Enable Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121730_Texas-Instruments-TPS7A0233PDQNR_C2860046.pdf"
+   },
+   {
+    "componentCode": "C2860934",
+    "componentModelEn": "TPS7A0220PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 118,
+    "canPresaleNumber": 116,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.0436
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.8369
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.7327
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.6301
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.5683
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.5373
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 200mA 25nA 270mV@(200mA) 2V 55dB@(1kHz) 6V Fixed Over Current Protection、Thermal shutdown、Enable control、Input under-voltage protection、Output discharge Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2303010930_Texas-Instruments-TPS7A0220PDQNR_C2860934.pdf"
+   },
+   {
+    "componentCode": "C2862668",
+    "componentModelEn": "TPS7A0223PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 43,
+    "canPresaleNumber": 43,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.1019
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.7747
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.5679
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 1.3579
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.2634
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.2211
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 2.3V 200mA 25nA 55dB@(1kHz) 6V Fixed Over Current Protection、Over Temperature Protection、Enable Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121730_Texas-Instruments-TPS7A0223PDQNR_C2862668.pdf"
+   },
+   {
+    "componentCode": "C2865570",
+    "componentModelEn": "TPS7A0225PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 47,
+    "canPresaleNumber": 45,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.169
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.0453
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.9281
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.8401
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.8043
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.7864
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 2.5V 200mA 25nA 55dB@(1kHz) 6V Fixed Over Current Protection、Short Circuit Protection、Thermal shutdown、Enable control、Input under-voltage protection、Output discharge Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220730_Texas-Instruments-TPS7A0225PDQNR_C2865570.pdf"
+   },
+   {
+    "componentCode": "C2865575",
+    "componentModelEn": "TPS7A0228PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 538,
+    "canPresaleNumber": 535,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.6757
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.5666
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.5129
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.4592
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4266
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.4103
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 2.8V 200mA 25nA 310mV@(200mA) 55dB@(1kHz) 6V Fixed Over Current Protection、Over Temperature Protection、Enable Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010630_Texas-Instruments-TPS7A0228PDQNR_C2865575.pdf"
+   },
+   {
+    "componentCode": "C2867950",
+    "componentModelEn": "TPS7A0230PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 30,
+    "canPresaleNumber": 1,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.9036
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.7197
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.6285
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.5389
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4836
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.4559
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 200mA 25nA 270mV@(200mA) 3V 55dB@(1kHz) 6V Fixed Over Current Protection、Short Circuit Protection、Thermal shutdown、Enable control、Input under-voltage protection、Output discharge Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010500_Texas-Instruments-TPS7A0230PDQNR_C2867950.pdf"
+   },
+   {
+    "componentCode": "C2869783",
+    "componentModelEn": "TPS7A0222PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 2,
+    "canPresaleNumber": 1,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.552
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.5389
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.5308
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 0.5227
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 0.5227
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 0.5227
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 200mA 25nA 270mV@(200mA) 55dB@(1kHz) 6V Fixed Over Current Protection、Enable、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2303010401_Texas-Instruments-TPS7A0222PDQNR_C2869783.pdf"
+   },
+   {
+    "componentCode": "C2873235",
+    "componentModelEn": "TPS7A0231PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 111,
+    "canPresaleNumber": 110,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.9232
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.749
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.6611
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.5748
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.5243
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.4966
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 200mA 25nA 270mV@(200mA) 55dB@(1kHz) 6V Fixed Over Current Protection、Over Temperature Protection、Enable Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220030_Texas-Instruments-TPS7A0231PDQNR_C2873235.pdf"
+   },
+   {
+    "componentCode": "C2887324",
+    "componentModelEn": "TPS7A0233PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 5674,
+    "canPresaleNumber": 2953,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.4344
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.2455
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.143
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 1.0274
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.9753
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.9525
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 200mA 270mV@(200mA) 3.3V 50nA 55dB@(1kHz) 6V Fixed Over Current Protection、Thermal shutdown、Enable control、Input under-voltage protection、Output discharge Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2302220108_Texas-Instruments-TPS7A0233PDBVR_C2887324.pdf"
+   },
+   {
+    "componentCode": "C2918962",
+    "componentModelEn": "TPS7A0212PYCHR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4(0.6x0.6)",
+    "componentLibraryType": "expand",
+    "stockCount": 503,
+    "canPresaleNumber": 503,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.6562
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.5552
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.4836
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.425
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4071
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.3957
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.2V 130uVrms 200mA 25nA 55dB@(1kHz) 650mV@(200mA) 6V Fixed Over Current Protection、Over Temperature Protection、Enable、Thermal Shutdown Positive DSBGA-4(0.6x0.6) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302281200_Texas-Instruments-TPS7A0212PYCHR_C2918962.pdf"
+   },
+   {
+    "componentCode": "C3745157",
+    "componentModelEn": "TPS7A0222PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 183,
+    "canPresaleNumber": 174,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.7848
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.6269
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.5487
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.4706
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4234
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.3989
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 2.2V 200mA 25nA 270mV@(200mA) 55dB@(1kHz) 6V Fixed Over Current Protection、Thermal Shutdown、Enable control Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302282030_Texas-Instruments-TPS7A0222PDBVR_C3745157.pdf"
+   },
+   {
+    "componentCode": "C3745655",
+    "componentModelEn": "TPS7A0215PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 489,
+    "canPresaleNumber": 417,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.0029
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.8287
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.7408
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.6545
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.6024
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.5764
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.5V 130uVrms 200mA 25nA 55dB@(1kHz) 560mV@(200mA) 6V Fixed Over Current Protection、Over Temperature Protection、Enable Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302282030_Texas-Instruments-TPS7A0215PDBVR_C3745655.pdf"
+   },
+   {
+    "componentCode": "C3746437",
+    "componentModelEn": "TPS7A0236PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 11,
+    "canPresaleNumber": 10,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.5223
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.34
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.2113
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 1.0957
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.0404
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.0192
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 200mA 25nA 3.6V 310mV@(200mA) 55dB@(1kHz) 6V Fixed Over Current Protection、Over Temperature Protection、Enable、Short Circuit Protection Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302282000_Texas-Instruments-TPS7A0236PDBVR_C3746437.pdf"
+   },
+   {
+    "componentCode": "C3747031",
+    "componentModelEn": "TPS7A0230PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 13611,
+    "canPresaleNumber": 13475,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.3403
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.298
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.2801
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.2377
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.2264
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.2215
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 200mA 25nA 360mV@(200mA) 3V 55dB@(1kHz) 6V Fixed Positive Under Voltage Lockout、Over Current Protection、Thermal Shutdown SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302282000_Texas-Instruments-TPS7A0230PDBVR_C3747031.pdf"
+   },
+   {
+    "componentCode": "C3747620",
+    "componentModelEn": "TPS7A0230PYCHR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4(0.64x0.64)",
+    "componentLibraryType": "expand",
+    "stockCount": 421,
+    "canPresaleNumber": 420,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.9443
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.762
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.6708
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.5796
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.5259
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.4982
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 200mA 25nA 270mV@(200mA) 3V 55dB@(1kHz) 6V Fixed Over Current Protection、Over Temperature Protection、Enable、Thermal Shutdown Positive DSBGA-4(0.64x0.64) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220430_Texas-Instruments-TPS7A0230PYCHR_C3747620.pdf"
+   },
+   {
+    "componentCode": "C3748843",
+    "componentModelEn": "TPS7A0218PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 3984,
+    "canPresaleNumber": 3842,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.749
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.6187
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.5536
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.4885
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4494
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.4299
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.8V 130uVrms 200mA 25nA 450mV@(200mA) 55dB@(1kHz) 6V Fixed Over Current Protection、Thermal shutdown、Enable control Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220430_Texas-Instruments-TPS7A0218PDBVR_C3748843.pdf"
+   },
+   {
+    "componentCode": "C3751282",
+    "componentModelEn": "TPS7A0225PYCHR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4(0.6x0.6)",
+    "componentLibraryType": "expand",
+    "stockCount": 83,
+    "canPresaleNumber": 83,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.5585
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.5455
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.5357
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 0.5275
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 0.5275
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 0.5275
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 15uVrms 2.5V 200mA 25nA 270mV@(200mA) 55dB@(1kHz) 6V Fixed Over Current Protection、Over Temperature Protection、Enable Positive DSBGA-4(0.6x0.6) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302282000_Texas-Instruments-TPS7A0225PYCHR_C3751282.pdf"
+   },
+   {
+    "componentCode": "C3752360",
+    "componentModelEn": "TPS7A0220PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 2829,
+    "canPresaleNumber": 2810,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.7343
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.6269
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.5503
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.4868
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4673
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.4543
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 130uVrms 200mA 25nA 2V 450mV@(200mA) 55dB@(1kHz) 6V Enable Fixed Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302282000_Texas-Instruments-TPS7A0220PDBVR_C3752360.pdf"
+   }
+  ],
+  "TLV755P": [],
+  "TLV707": [
+   {
+    "componentCode": "C2860119",
+    "componentModelEn": "TLV70717DQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 216,
+    "canPresaleNumber": 216,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2404
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1886
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1634
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1409
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1347
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1311
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.7V 200mA 25uA 45uVrms 5.5V 70dB@(100Hz) Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303011030_Texas-Instruments-TLV70717DQNR_C2860119.pdf"
+   },
+   {
+    "componentCode": "C2865627",
+    "componentModelEn": "TLV70730DQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 2,
+    "canPresaleNumber": 2,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1453
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1415
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1391
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.1366
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.1366
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.1366
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 200mA 250mV@(150mA) 25uA 3V 45uVrms 5.5V 70dB@(100Hz) Fixed Over Current Protection、Enable、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220730_Texas-Instruments-TLV70730DQNR_C2865627.pdf"
+   },
+   {
+    "componentCode": "C2869017",
+    "componentModelEn": "TLV70725DQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 47,
+    "canPresaleNumber": 47,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0855
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0834
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0821
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.0806
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.0806
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.0806
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 2.5V 200mA 25uA 45uVrms 5.5V 70dB@(100Hz) Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010430_Texas-Instruments-TLV70725DQNR_C2869017.pdf"
+   },
+   {
+    "componentCode": "C2869373",
+    "componentModelEn": "TLV70734DQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 662,
+    "canPresaleNumber": 661,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0699
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0681
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.067
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.0658
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.0658
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.0658
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 200mA 25uA 3.4V 45uVrms 5.5V 70dB@(100Hz) Fixed Over Current Protection、Over Temperature Protection Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010401_Texas-Instruments-TLV70734DQNR_C2869373.pdf"
+   },
+   {
+    "componentCode": "C2870448",
+    "componentModelEn": "TLV70718DQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 40,
+    "canPresaleNumber": 38,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1975
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1583
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1391
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.122
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1173
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1145
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.8V 200mA 25uA 325mV@(150mA) 45uVrms 5.5V 70dB@(100Hz) Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010330_Texas-Instruments-TLV70718DQNR_C2870448.pdf"
+   },
+   {
+    "componentCode": "C2876087",
+    "componentModelEn": "TLV70729DQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 999,
+    "canPresaleNumber": 999,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0974
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0953
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.094
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.0925
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.0925
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.0925
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 200mA 25uA 45uVrms 5.5V 70dB@(100Hz) Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010107_Texas-Instruments-TLV70729DQNR_C2876087.pdf"
+   },
+   {
+    "componentCode": "C2876088",
+    "componentModelEn": "TLV70710DQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 226,
+    "canPresaleNumber": 226,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1287
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1252
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1231
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.1209
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.1209
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.1209
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1V 200mA 25uA 360mV@(150mA) 45uVrms 5.5V 70dB@(100Hz) Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010107_Texas-Instruments-TLV70710DQNR_C2876088.pdf"
+   },
+   {
+    "componentCode": "C2876092",
+    "componentModelEn": "TLV70736DQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 18,
+    "canPresaleNumber": 18,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.183
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.144
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1248
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1078
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1031
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1003
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 200mA 250mV@(150mA) 3.6V 45uVrms 5.5V 50dB@(1MHz) 50uA Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010107_Texas-Instruments-TLV70736DQNR_C2876092.pdf"
+   },
+   {
+    "componentCode": "C2876095",
+    "componentModelEn": "TLV70733DQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 252,
+    "canPresaleNumber": 245,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2718
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2156
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1917
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1617
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1484
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1404
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 200mA 25uA 270mV@(150mA) 3.3V 45uVrms 5.5V 50dB@(1MHz) Fixed Over Current Protection、Over Temperature Protection、Enable Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010107_Texas-Instruments-TLV70733DQNR_C2876095.pdf"
+   },
+   {
+    "componentCode": "C133984",
+    "componentModelEn": "TLV70712PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 3298,
+    "canPresaleNumber": 3284,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1529
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1243
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1103
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0977
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0943
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0922
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.2V 200mA 360mV@(150mA) 45uVrms 5.5V 50dB@(1MHz)、70dB@(100Hz) 50uA Fixed Positive Under Voltage Lockout、Over Current Protection、Over Temperature Protection、Enable X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/1805301651_Texas-Instruments-TLV70712PDQNR_C133984.pdf"
+   },
+   {
+    "componentCode": "C2862295",
+    "componentModelEn": "TLV70718PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 373,
+    "canPresaleNumber": 370,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1212
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0945
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0811
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0712
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0631
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0591
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.8V 200mA 200mV@(150mA) 25uA 45uVrms 5.5V 70dB@(1MHz) Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010830_Texas-Instruments-TLV70718PDQNR_C2862295.pdf"
+   },
+   {
+    "componentCode": "C2865972",
+    "componentModelEn": "TLV70711PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 18,
+    "canPresaleNumber": 18,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.3859
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.298
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.2622
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.215
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.1954
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.1824
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.1V 200mA 25uA 360mV@(150mA) 45uVrms 5.5V 70dB@(100Hz) Fixed Over Current Protection、Thermal shutdown、Enable control、Output discharge Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010600_Texas-Instruments-TLV70711PDQNR_C2865972.pdf"
+   },
+   {
+    "componentCode": "C2865973",
+    "componentModelEn": "TLV70719PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 925,
+    "canPresaleNumber": 925,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0943
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0919
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0904
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.0888
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.0888
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.0888
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.9V 200mA 25uA 45uVrms 5.5V Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121731_Texas-Instruments-TLV70719PDQNR_C2865973.pdf"
+   },
+   {
+    "componentCode": "C2866930",
+    "componentModelEn": "TLV707115DQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 855,
+    "canPresaleNumber": 855,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1601
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.127
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1129
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0953
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0875
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0828
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.15V 200mA 25uA 45uVrms 5.5V 70dB@(100Hz) Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220700_Texas-Instruments-TLV707115DQNR_C2866930.pdf"
+   },
+   {
+    "componentCode": "C2867502",
+    "componentModelEn": "TLV70729PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 23,
+    "canPresaleNumber": 23,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1752
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1714
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1689
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.1663
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.1663
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.1663
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 2.9V 200mA 25uA 45uVrms 5.5V 70dB@(100Hz) Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010530_Texas-Instruments-TLV70729PDQNR_C2867502.pdf"
+   },
+   {
+    "componentCode": "C2867526",
+    "componentModelEn": "TLV70727PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 5,
+    "canPresaleNumber": 5,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1708
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1671
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1646
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.1622
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.1622
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.1622
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 2.7V 200mA 250mV@(150mA) 25uA 45uVrms 5.5V 70dB@(100Hz) Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010530_Texas-Instruments-TLV70727PDQNR_C2867526.pdf"
+   },
+   {
+    "componentCode": "C2869285",
+    "componentModelEn": "TLV70730PDQNT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 20,
+    "canPresaleNumber": 20,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.5569
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.5422
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.5324
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 0.5227
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 0.5227
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 0.5227
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 200mA 25uA 3V 45uVrms 5.5V 70dB@(100Hz) Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220700_Texas-Instruments-TLV70730PDQNT_C2869285.pdf"
+   },
+   {
+    "componentCode": "C2869372",
+    "componentModelEn": "TLV707085DQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 827,
+    "canPresaleNumber": 823,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2031
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1637
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1445
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1274
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1226
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1199
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 200mA 25uA 45uVrms 5.5V 70dB@(100Hz) 850mV Fixed Over Current Protection、Thermal shutdown、Enable control、Output discharge Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010401_Texas-Instruments-TLV707085DQNR_C2869372.pdf"
+   },
+   {
+    "componentCode": "C2870449",
+    "componentModelEn": "TLV70733PDQNT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 237,
+    "canPresaleNumber": 237,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.7245
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.5894
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 249,
+      "productPrice": 0.521
+     },
+     {
+      "startNumber": 250,
+      "endNumber": 499,
+      "productPrice": 0.4543
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4136
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.394
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 200mA 220mV@(150mA) 25uA 3.3V 45uVrms 5.5V 70dB@(100Hz) Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121731_Texas-Instruments-TLV70733PDQNT_C2870449.pdf"
+   },
+   {
+    "componentCode": "C2870925",
+    "componentModelEn": "TLV70736PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 611,
+    "canPresaleNumber": 611,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1896
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1526
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1347
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1186
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1142
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1116
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 200mA 200mV@(150mA) 25uA 3.6V 45uVrms 5.5V 50dB@(1MHz) Fixed Over Current Protection、Over Temperature Protection Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220630_Texas-Instruments-TLV70736PDQNR_C2870925.pdf"
+   },
+   {
+    "componentCode": "C2872105",
+    "componentModelEn": "TLV707135DQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 78,
+    "canPresaleNumber": 78,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1225
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1199
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1181
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.1163
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.1163
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.1163
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.35V 200mA 360mV@(150mA) 45uVrms 5.5V 50uA 70dB@(100Hz) Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010200_Texas-Instruments-TLV707135DQNR_C2872105.pdf"
+   },
+   {
+    "componentCode": "C2872115",
+    "componentModelEn": "TLV70730PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 294,
+    "canPresaleNumber": 294,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1088
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.106
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1041
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.1023
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.1023
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.1023
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 200mA 270mV@(150mA) 3V 45uVrms 5.5V 50dB@(1MHz) 50uA Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010200_Texas-Instruments-TLV70730PDQNR_C2872115.pdf"
+   },
+   {
+    "componentCode": "C2872472",
+    "componentModelEn": "TLV70725PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 208,
+    "canPresaleNumber": 205,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1951
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1563
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1375
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1205
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.116
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1132
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 2.5V 200mA 300mV@(150mA) 45uVrms 5.5V 50uA 70dB@(100Hz) Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220030_Texas-Instruments-TLV70725PDQNR_C2872472.pdf"
+   },
+   {
+    "componentCode": "C2876090",
+    "componentModelEn": "TLV707185DQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 23,
+    "canPresaleNumber": 23,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.128
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1251
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.123
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.1209
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.1209
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.1209
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.85V 200mA 25uA 360mV@(150mA) 45uVrms 5.5V 70dB@(100Hz) Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220600_Texas-Instruments-TLV707185DQNR_C2876090.pdf"
+   },
+   {
+    "componentCode": "C2876094",
+    "componentModelEn": "TLV70728PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 643,
+    "canPresaleNumber": 643,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1573
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1261
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1104
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0987
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0894
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0847
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 2.8V 200mA 25uA 300mV@(150mA) 45uVrms 5.5V 70dB@(100Hz) Fixed Over Current Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010107_Texas-Instruments-TLV70728PDQNR_C2876094.pdf"
+   }
+  ],
+  "TPS7A05": [
+   {
+    "componentCode": "C51953289",
+    "componentModelEn": "XTPS7A0533-XC",
+    "componentBrandEn": "Si-Change",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 6565,
+    "canPresaleNumber": 6552,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.0875
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.0696
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.0605
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.0538
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.0484
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0456
+     }
+    ],
+    "describe": "-40℃~+125℃ 1 120mV@(200mA) 15uA 200mA 3.3V 5.5V 62dB@(1kHz) 9uVrms Fixed Over Current Protection、Over Temperature Protection、Enable Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C51953299",
+    "componentModelEn": "XTPS7A0518-XC",
+    "componentBrandEn": "Si-Change",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 7879,
+    "canPresaleNumber": 7879,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.1187
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.1038
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.0972
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.0893
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.0857
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0836
+     }
+    ],
+    "describe": "SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C493453",
+    "componentModelEn": "TPS7A0533PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 2775,
+    "canPresaleNumber": 2764,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3476
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2894
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2643
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.2223
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.2084
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.2
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1uA 200mA 235mV@(200mA) 3.3V 40dB@(1MHz) 5.5V Fixed Over Current Protection、Over Temperature Protection Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://datasheet.lcsc.com/szlcsc/2003182014_Texas-Instruments-TPS7A0533PDBVR_C493453.pdf"
+   },
+   {
+    "componentCode": "C2859758",
+    "componentModelEn": "TPS7A0527PDBZR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-3",
+    "componentLibraryType": "expand",
+    "stockCount": 99,
+    "canPresaleNumber": 99,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.2101
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.2052
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.2019
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 0.1987
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 0.1987
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 0.1987
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1uA 2.7V 200mA 235mV@(200mA) 40dB@(1kHz) 5.5V Fixed Over Current Protection、Thermal Shutdown Positive SOT-23-3 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303011030_Texas-Instruments-TPS7A0527PDBZR_C2859758.pdf"
+   },
+   {
+    "componentCode": "C2860609",
+    "componentModelEn": "TPS7A0515PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 17,
+    "canPresaleNumber": 17,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.4803
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.412
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.3631
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.324
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.311
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.3045
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.5V 180uVrms 1uA 200mA 235mV@(200mA) 40dB@(1kHz) 5.5V Fixed Over Current Protection、Over Temperature Protection、Enable Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303011000_Texas-Instruments-TPS7A0515PDBVR_C2860609.pdf"
+   },
+   {
+    "componentCode": "C2860929",
+    "componentModelEn": "TPS7A0520PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 76,
+    "canPresaleNumber": 76,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.4347
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.4234
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.4168
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 0.4087
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 0.4087
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 0.4087
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1uA 200mA 235mV@(200mA) 2V 40dB@(1kHz) 5.5V Fixed Over Current Protection、Over Temperature Protection、Enable Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010930_Texas-Instruments-TPS7A0520PDQNR_C2860929.pdf"
+   },
+   {
+    "componentCode": "C2862322",
+    "componentModelEn": "TPS7A0518PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 1941,
+    "canPresaleNumber": 1727,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2197
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1724
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1493
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1288
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1231
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1197
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.8V 180uVrms 1uA 200mA 235mV@(200mA) 40dB@(1kHz) 5.5V Fixed Over Current Protection、Short Circuit Protection、Thermal shutdown、Enable control、Input under-voltage protection、Output discharge Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121730_Texas-Instruments-TPS7A0518PDBVR_C2862322.pdf"
+   },
+   {
+    "componentCode": "C2862360",
+    "componentModelEn": "TPS7A0518PDBZR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-3",
+    "componentLibraryType": "expand",
+    "stockCount": 859,
+    "canPresaleNumber": 857,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2443
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1974
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1745
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1541
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1485
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1451
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.8V 180uVrms 1uA 200mA 341mV@(200mA) 40dB@(1kHz) 5.5V Fixed Over Current Protection、Over Temperature Protection、Enable Positive SOT-23-3 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010830_Texas-Instruments-TPS7A0518PDBZR_C2862360.pdf"
+   },
+   {
+    "componentCode": "C2863324",
+    "componentModelEn": "TPS7A0531PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 78,
+    "canPresaleNumber": 76,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3224
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2503
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2194
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1808
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1636
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1533
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1uA 200mA 235mV@(200mA) 40dB@(1kHz) 5.5V Fixed Positive Under Voltage Lockout、Over Current Protection、Over Temperature Protection SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010800_Texas-Instruments-TPS7A0531PDBVR_C2863324.pdf"
+   },
+   {
+    "componentCode": "C2863516",
+    "componentModelEn": "TPS7A0530PDBZR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-3",
+    "componentLibraryType": "expand",
+    "stockCount": 2009,
+    "canPresaleNumber": 2004,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2208
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1752
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1529
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1331
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1277
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1244
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1uA 200mA 235mV@(200mA) 3V 40dB@(1kHz) 5.5V Fixed Over Current Protection、Over Temperature Protection、Thermal Shutdown Positive SOT-23-3 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010730_Texas-Instruments-TPS7A0530PDBZR_C2863516.pdf"
+   },
+   {
+    "componentCode": "C2863529",
+    "componentModelEn": "TPS7A0522PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 2961,
+    "canPresaleNumber": 2961,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2607
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2073
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1845
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.156
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1432
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1357
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1uA 200mA 308mV@(200mA) 40dB@1kHz 5.5V Fixed Positive Under Voltage Lockout、Over Current Protection、Over Temperature Protection、Enable、Short Circuit Protection SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220730_Texas-Instruments-TPS7A0522PDBVR_C2863529.pdf"
+   },
+   {
+    "componentCode": "C2864008",
+    "componentModelEn": "TPS7A0508PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 513,
+    "canPresaleNumber": 513,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2241
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1804
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1591
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1402
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.135
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1319
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1uA 200mA 40dB@(1kHz) 5.5V 800mV 915mV@(200mA) Fixed Over Current Protection、Over Temperature Protection、Thermal Shutdown Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010730_Texas-Instruments-TPS7A0508PDBVR_C2864008.pdf"
+   },
+   {
+    "componentCode": "C2867748",
+    "componentModelEn": "TPS7A0510PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 20,
+    "canPresaleNumber": 20,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.228
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.2231
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.2182
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 0.215
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 0.215
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 0.215
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1V 1uA 200mA 235mV@(200mA) 40dB@(1kHz) 5.5V Fixed Over Current Protection、Over Temperature Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220000_Texas-Instruments-TPS7A0510PDQNR_C2867748.pdf"
+   },
+   {
+    "componentCode": "C2868051",
+    "componentModelEn": "TPS7A0531PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 250,
+    "canPresaleNumber": 250,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.179
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1749
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1722
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.1694
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.1694
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.1694
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1uA 200mA 40dB@(1kHz) 5.5V Fixed Over Current Protection、Over Temperature Protection Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010500_Texas-Instruments-TPS7A0531PDQNR_C2868051.pdf"
+   },
+   {
+    "componentCode": "C2868477",
+    "componentModelEn": "TPS7A0520PDBZR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-3",
+    "componentLibraryType": "expand",
+    "stockCount": 809,
+    "canPresaleNumber": 809,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2537
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2075
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.185
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1649
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1594
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.156
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1uA 200mA 235mV@(200mA) 40dB@(1kHz) 5.5V 800mV~3.3V Fixed Over Current Protection、Over Temperature Protection、Enable Positive SOT-23-3 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121730_Texas-Instruments-TPS7A0520PDBZR_C2868477.pdf"
+   },
+   {
+    "componentCode": "C2868563",
+    "componentModelEn": "TPS7A0525PYKAR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4",
+    "componentLibraryType": "expand",
+    "stockCount": 6,
+    "canPresaleNumber": 6,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.4185
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.4087
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.4006
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 0.394
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 0.394
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 0.394
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1uA 2.5V 200mA 275mV@(200mA) 40dB@(1kHz) 5.5V Fixed Over Current Protection、Over Temperature Protection、Enable Positive DSBGA-4 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010430_Texas-Instruments-TPS7A0525PYKAR_C2868563.pdf"
+   },
+   {
+    "componentCode": "C2868570",
+    "componentModelEn": "TPS7A0533PYKAR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4",
+    "componentLibraryType": "expand",
+    "stockCount": 523,
+    "canPresaleNumber": 521,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2132
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1716
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1515
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.1334
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.1283
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.1254
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1uA 200mA 235mV@(200mA) 3.3V 40dB@(1kHz) 5.5V Fixed Positive Under Voltage Lockout、Over Current Protection、Over Temperature Protection、Enable DSBGA-4 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220000_Texas-Instruments-TPS7A0533PYKAR_C2868570.pdf"
+   },
+   {
+    "componentCode": "C2868829",
+    "componentModelEn": "TPS7A0508PDBZR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-3",
+    "componentLibraryType": "expand",
+    "stockCount": 27,
+    "canPresaleNumber": 27,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.163
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1594
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1572
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.1547
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.1547
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.1547
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.004V@(200mA) 180uVrms 1uA 200mA 40dB@(1kHz) 5.5V 800mV Fixed Positive Under Voltage Lockout、Over Current Protection、Over Temperature Protection SOT-23-3 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010430_Texas-Instruments-TPS7A0508PDBZR_C2868829.pdf"
+   },
+   {
+    "componentCode": "C2869592",
+    "componentModelEn": "TPS7A0518PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 1,
+    "canPresaleNumber": 1,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1515
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1477
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1451
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.1425
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.1425
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.1425
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.8V 180uVrms 1uA 200mA 235mV@(200mA) 40dB@(1kHz) 5.5V Fixed Over Current Protection、Over Temperature Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010401_Texas-Instruments-TPS7A0518PDQNR_C2869592.pdf"
+   },
+   {
+    "componentCode": "C2869652",
+    "componentModelEn": "TPS7A0530PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 705,
+    "canPresaleNumber": 682,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2723
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2187
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1896
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1609
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1482
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1406
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1uA 200mA 3V 40dB@(1kHz) 5.5V Fixed Over Current Protection、Short Circuit Protection、Thermal shutdown、Enable control、Input under-voltage protection、Output discharge Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220630_Texas-Instruments-TPS7A0530PDBVR_C2869652.pdf"
+   },
+   {
+    "componentCode": "C2869797",
+    "componentModelEn": "TPS7A0528PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 207,
+    "canPresaleNumber": 205,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1884
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1839
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1808
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.1777
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.1777
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.1777
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1uA 200mA 235mV@(200mA) 40dB@(1kHz) 5.5V Fixed Over Current Protection、Over Temperature Protection Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010401_Texas-Instruments-TPS7A0528PDQNR_C2869797.pdf"
+   },
+   {
+    "componentCode": "C2870106",
+    "componentModelEn": "TPS7A0508PDQNT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 20,
+    "canPresaleNumber": 20,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.8723
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.8284
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.8007
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 1.7714
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 1.7714
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 1.7714
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1uA 200mA 235mV@(200mA) 40dB@(1kHz) 5.5V Fixed Positive Under Voltage Lockout、Over Current Protection、Over Temperature Protection、Enable X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010330_Texas-Instruments-TPS7A0508PDQNT_C2870106.pdf"
+   },
+   {
+    "componentCode": "C2870713",
+    "componentModelEn": "TPS7A0533PDQNR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X2-SON-4-EP(1x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 2,
+    "canPresaleNumber": -1,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1985
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1559
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.135
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1165
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1114
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1083
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1uA 200mA 235mV@(200mA) 3.3V 40dB@(1kHz) 5.5V Fixed Over Current Protection、Over Temperature Protection、Thermal Shutdown Positive X2-SON-4-EP(1x1) Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010300_Texas-Instruments-TPS7A0533PDQNR_C2870713.pdf"
+   },
+   {
+    "componentCode": "C2871074",
+    "componentModelEn": "TPS7A0512PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 314,
+    "canPresaleNumber": 314,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2905
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2358
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2124
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.183
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1701
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1622
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1.2V 180uVrms 1uA 200mA 235mV@(200mA) 40dB@(1kHz) 5.5V Fixed Over Current Protection、Over Temperature Protection、Thermal Shutdown Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220630_Texas-Instruments-TPS7A0512PDBVR_C2871074.pdf"
+   },
+   {
+    "componentCode": "C2871256",
+    "componentModelEn": "TPS7A0525PDBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "stockCount": 117,
+    "canPresaleNumber": 116,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.482
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.4136
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.3647
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.3257
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.3126
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.3045
+     }
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 180uVrms 1uA 2.5V 200mA 235mV@(200mA) 40dB@(1kHz) 5.5V Fixed Over Current Protection、Over Temperature Protection Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010300_Texas-Instruments-TPS7A0525PDBVR_C2871256.pdf"
+   }
+  ]
+ }
+}

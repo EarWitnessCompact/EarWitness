@@ -1,0 +1,2122 @@
+{
+ "queried_at": "2026-12-20T16:59:02+0900",
+ "results": {
+  "EVQ-PUJ02K": [
+   {
+    "componentCode": "C2936858",
+    "componentModelEn": "EVQPUJ02K",
+    "componentBrandEn": "PANASONIC",
+    "componentSpecificationEn": "SMD",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.355
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.3452
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.3403
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.3175
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.3175
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.3175
+     }
+    ],
+    "describe": "SMD Limit Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2201121800_PANASONIC-EVQPUJ02K_C2936858.pdf"
+   }
+  ],
+  "EVQPUC02K": [
+   {
+    "componentCode": "C2686893",
+    "componentModelEn": "GT-TC041B-H036-L1N",
+    "componentBrandEn": "G-Switch",
+    "componentSpecificationEn": "SMD,4.7x1.6mm",
+    "componentLibraryType": "expand",
+    "stockCount": 3556,
+    "canPresaleNumber": 3389,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.151
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1182
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1041
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0867
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0788
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0741
+     }
+    ],
+    "describe": "-30℃~+85℃ 1.6mm 100,000 cycles 12V 2.5N 3.6mm 4.7mm 50mA Black No Rectangular Button SMD(SMT) Tab SPST Surface Mount, Right Angle Without Bracket SMD,4.7x1.6mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2101261737_G-Switch-GT-TC041B-H036-L1N_C2686893.pdf"
+   },
+   {
+    "componentCode": "C79174",
+    "componentModelEn": "EVQPUC02K",
+    "componentBrandEn": "PANASONIC",
+    "componentSpecificationEn": "SMD,4.7x4.5mm",
+    "componentLibraryType": "expand",
+    "stockCount": 12494,
+    "canPresaleNumber": 12383,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1843
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1454
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1288
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.108
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 3999,
+      "productPrice": 0.0906
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.085
+     }
+    ],
+    "describe": "-20℃~+70℃ 1.65mm 100,000 cycles 12V 2.2N 4.5mm 4.7mm 50mA PC Pin Rectangular Button SPST Surface Mount, Right Angle SMD,4.7x4.5mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_PANASONIC-EVQPUC02K_C79174.pdf"
+   }
+  ],
+  "TPD2E2U06DCKR": [
+   {
+    "componentCode": "C1855726",
+    "componentModelEn": "TPD2E2U06DCKR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SC-70-3",
+    "componentLibraryType": "expand",
+    "stockCount": 350,
+    "canPresaleNumber": -3241,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.1727
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.1366
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.1191
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.1034
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.0992
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0966
+     }
+    ],
+    "describe": "-40℃~+125℃ 1.5pF 10nA 12.4V 2 5.5A@8/20us 5.5V 6.5V 75W@8/20us Bidirectional IEC 61000-4-2、IEC 61000-4-5 TVS SC-70-3 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2303020106_Texas-Instruments-TPD2E2U06DCKR_C1855726.pdf"
+   },
+   {
+    "componentCode": "C43131247",
+    "componentModelEn": "TPD2E2U06DCKRG4",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SC70-3",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.7551
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.7551
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 1.7551
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.7001
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.6773
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.6659
+     }
+    ],
+    "describe": "SC70-3 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C5350871",
+    "componentModelEn": "TPD2E2U06DCKR-TP",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOT-323",
+    "componentLibraryType": "expand",
+    "stockCount": 39551,
+    "canPresaleNumber": 38835,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1122
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0907
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.08
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0718
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0588
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0556
+     }
+    ],
+    "describe": "-55℃~+125℃ 0.35pF 14V 2 4.5A@8/20us 5.5V 50nA 6.5V 70W@8/20us ESD IEC 61000-4-2、IEC 61000-4-5 Unidirectional SOT-323 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2301101809_TECH-PUBLIC-TPD2E2U06DCKR-TP_C5350871.pdf"
+   },
+   {
+    "componentCode": "C39832187",
+    "componentModelEn": "TPD2E2U06DCKR-ES",
+    "componentBrandEn": "ElecSuper",
+    "componentSpecificationEn": "SOT-323",
+    "componentLibraryType": "expand",
+    "stockCount": 504,
+    "canPresaleNumber": 467,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0373
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0295
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0256
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0227
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0204
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0193
+     }
+    ],
+    "describe": "SOT-323 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   }
+  ],
+  "32.768KHz 2012": [
+   {
+    "componentCode": "C2236",
+    "componentModelEn": "X206032768KGB2SC",
+    "componentBrandEn": "YXC Crystal Oscillators",
+    "componentSpecificationEn": "DT-26",
+    "componentLibraryType": "expand",
+    "stockCount": 99765,
+    "canPresaleNumber": 99472,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0756
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0595
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0513
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.043
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0381
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0357
+     }
+    ],
+    "describe": "-20℃~+70℃ 12.5pF 32.768kHz 50kΩ Through Hole Crystal Oscillator ±10ppm ±20ppm DT-26 Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X206032768KGB2SC_C2236.pdf"
+   },
+   {
+    "componentCode": "C12675",
+    "componentModelEn": "X803832768KGD4GI",
+    "componentBrandEn": "YXC Crystal Oscillators",
+    "componentSpecificationEn": "MC-306",
+    "componentLibraryType": "expand",
+    "stockCount": 4637,
+    "canPresaleNumber": 4491,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3465
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2729
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2413
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.2019
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1734
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1629
+     }
+    ],
+    "describe": "-40℃~+85℃ 12.5pF 32.768kHz 60kΩ Crystal Oscillator ±20ppm ±30ppm MC-306 Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X803832768KGD4GI_C12675.pdf"
+   },
+   {
+    "componentCode": "C13712",
+    "componentModelEn": "X206032768KGA2SC",
+    "componentBrandEn": "YXC Crystal Oscillators",
+    "componentSpecificationEn": "DT-26",
+    "componentLibraryType": "expand",
+    "stockCount": 51296,
+    "canPresaleNumber": 51186,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0945
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0751
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 999,
+      "productPrice": 0.0655
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1999,
+      "productPrice": 0.0543
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 4999,
+      "productPrice": 0.0484
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0455
+     }
+    ],
+    "describe": "-20℃~+70℃ 12.5pF 32.768kHz 50kΩ Through Hole Crystal Oscillator ±5ppm DT-26 Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X206032768KGA2SC_C13712.pdf"
+   },
+   {
+    "componentCode": "C15482",
+    "componentModelEn": "Q13MC14620002",
+    "componentBrandEn": "Seiko Epson",
+    "componentSpecificationEn": "MC-146",
+    "componentLibraryType": "expand",
+    "stockCount": 46914,
+    "canPresaleNumber": 46658,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1692
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1311
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1148
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0945
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0855
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.08
+     }
+    ],
+    "describe": "-40℃~+85℃ 12.5pF 32.768kHz 65kΩ Crystal Oscillator ±20ppm MC-146 Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2404180924_Seiko-Epson-Q13MC14620002_C15482.pdf"
+   },
+   {
+    "componentCode": "C16320",
+    "componentModelEn": "Q13MC30610003",
+    "componentBrandEn": "Seiko Epson",
+    "componentSpecificationEn": "MC-306",
+    "componentLibraryType": "expand",
+    "stockCount": 19813,
+    "canPresaleNumber": 20356,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2526
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.194
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1655
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1401
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.123
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1187
+     }
+    ],
+    "describe": "-40℃~+85℃ 12.5pF 32.768kHz 35kΩ Crystal Oscillator ±20ppm MC-306 Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1810101410_Seiko-Epson-Q13MC30610003_C16320.pdf"
+   },
+   {
+    "componentCode": "C32346",
+    "componentModelEn": "Q13FC13500004",
+    "componentBrandEn": "Seiko Epson",
+    "componentSpecificationEn": "SMD3215-2P",
+    "componentLibraryType": "base",
+    "stockCount": 463488,
+    "canPresaleNumber": 423971,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1479
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1127
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0955
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0802
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0759
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0735
+     }
+    ],
+    "describe": "-40℃~+85℃ 12.5pF 32.768kHz 70kΩ SMD crystal oscillator ±20ppm SMD3215-2P Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2404180925_Seiko-Epson-Q13FC13500004_C32346.pdf"
+   },
+   {
+    "componentCode": "C48615",
+    "componentModelEn": "Q13FC13500002",
+    "componentBrandEn": "Seiko Epson",
+    "componentSpecificationEn": "SMD3215-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 35209,
+    "canPresaleNumber": 32963,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1959
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1549
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1373
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1153
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0924
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0865
+     }
+    ],
+    "describe": "-40℃~+85℃ 32.768kHz 70kΩ 7pF SMD crystal oscillator ±20ppm SMD3215-2P Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Seiko-Epson-Q13FC13500002_C48615.pdf"
+   },
+   {
+    "componentCode": "C52082",
+    "componentModelEn": "X308032768KGB2SC",
+    "componentBrandEn": "YXC Crystal Oscillators",
+    "componentSpecificationEn": "DT-38",
+    "componentLibraryType": "expand",
+    "stockCount": 161167,
+    "canPresaleNumber": 160687,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0686
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0544
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0471
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0381
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.036
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0346
+     }
+    ],
+    "describe": "-20℃~+70℃ 12.5pF 32.768kHz 50kΩ Through Hole Crystal Oscillator ±10ppm ±20ppm DT-38 Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X308032768KGB2SC_C52082.pdf"
+   },
+   {
+    "componentCode": "C52084",
+    "componentModelEn": "X701532768KGD4GI",
+    "componentBrandEn": "YXC Crystal Oscillators",
+    "componentSpecificationEn": "MC-146",
+    "componentLibraryType": "expand",
+    "stockCount": 9302,
+    "canPresaleNumber": 9266,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2959
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2327
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2057
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1718
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1446
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1355
+     }
+    ],
+    "describe": "-40℃~+85℃ 12.5pF 32.768kHz 70kΩ Crystal Oscillator ±20ppm ±30ppm MC-146 Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X701532768KGD4GI_C52084.pdf"
+   },
+   {
+    "componentCode": "C55208",
+    "componentModelEn": "X1A0000610002",
+    "componentBrandEn": "Seiko Epson",
+    "componentSpecificationEn": "SMD2012-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 16398,
+    "canPresaleNumber": 15921,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2045
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1617
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1433
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1204
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0963
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0902
+     }
+    ],
+    "describe": "-40℃~+85℃ 12.5pF 32.768kHz 90kΩ Crystal Oscillator ±20ppm SMD2012-2P Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1810051107_Seiko-Epson-X1A0000610002_C55208.pdf"
+   },
+   {
+    "componentCode": "C70509",
+    "componentModelEn": "NX3215SA-32.768KHZ-EXS00A-MU00466",
+    "componentBrandEn": "NDK",
+    "componentSpecificationEn": "SMD3215-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 3757,
+    "canPresaleNumber": 3728,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3594
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2833
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2508
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.2102
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1847
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1737
+     }
+    ],
+    "describe": "32.768kHz Crystal Oscillator ±20ppm SMD3215-2P Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1811111122_NDK-NX3215SA-32-768KHZ-EXS00A-MU00466_C70509.pdf"
+   },
+   {
+    "componentCode": "C70695",
+    "componentModelEn": "X308032768KGI2SC",
+    "componentBrandEn": "YXC Crystal Oscillators",
+    "componentSpecificationEn": "DT-38",
+    "componentLibraryType": "expand",
+    "stockCount": 2437,
+    "canPresaleNumber": 2386,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1016
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0821
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 999,
+      "productPrice": 0.0723
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1999,
+      "productPrice": 0.0548
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 4999,
+      "productPrice": 0.0489
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.046
+     }
+    ],
+    "describe": "-10ppm -20℃~+70℃ 12.5pF 32.768kHz 50kΩ Through Hole Crystal Oscillator ±10ppm DT-38 Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X308032768KGI2SC_C70695.pdf"
+   },
+   {
+    "componentCode": "C83979",
+    "componentModelEn": "Q13MC30620006",
+    "componentBrandEn": "Seiko Epson",
+    "componentSpecificationEn": "MC-306",
+    "componentLibraryType": "expand",
+    "stockCount": 19506,
+    "canPresaleNumber": 19280,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3152
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.256
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2306
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1988
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1658
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1573
+     }
+    ],
+    "describe": "-40℃~+85℃ 32.768kHz 35kΩ 6pF Crystal Oscillator ±20ppm MC-306 Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Seiko-Epson-Q13MC30620006_C83979.pdf"
+   },
+   {
+    "componentCode": "C86440",
+    "componentModelEn": "X803832768KID4GI",
+    "componentBrandEn": "YXC Crystal Oscillators",
+    "componentSpecificationEn": "MC-306",
+    "componentLibraryType": "expand",
+    "stockCount": 5002,
+    "canPresaleNumber": 4946,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3818
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.3105
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2799
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.2417
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1913
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1811
+     }
+    ],
+    "describe": "-40℃~+85℃ 32.768kHz 60kΩ 6pF Crystal Oscillator ±20ppm ±30ppm MC-306 Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2403291504_YXC-Crystal-Oscillators-X803832768KID4GI_C86440.pdf"
+   },
+   {
+    "componentCode": "C90943",
+    "componentModelEn": "9H03200012",
+    "componentBrandEn": "TXC Corp",
+    "componentSpecificationEn": "SMD2012-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 2812,
+    "canPresaleNumber": 2792,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3299
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2643
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2361
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1814
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1658
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1563
+     }
+    ],
+    "describe": "-40℃~+85℃ 12.5pF 32.768kHz 90kΩ Crystal Oscillator ±20ppm SMD2012-2P Crystals ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/1809191850_TXC-Corp-9H03200012_C90943.pdf"
+   },
+   {
+    "componentCode": "C90944",
+    "componentModelEn": "9H03200031",
+    "componentBrandEn": "TXC Corp",
+    "componentSpecificationEn": "SMD3215-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 1772,
+    "canPresaleNumber": 1333,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2845
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2229
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1966
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1636
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1396
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1308
+     }
+    ],
+    "describe": "-40℃~+85℃ 12.5pF 32.768kHz 70kΩ Crystal Oscillator ±20ppm SMD3215-2P Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TXC-Corp-9H03200031_C90944.pdf"
+   },
+   {
+    "componentCode": "C93229",
+    "componentModelEn": "DT-26 32.768KHz",
+    "componentBrandEn": "KDS Daishinku",
+    "componentSpecificationEn": "DT-26",
+    "componentLibraryType": "expand",
+    "stockCount": 12444,
+    "canPresaleNumber": 12282,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1192
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0971
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0858
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1999,
+      "productPrice": 0.0775
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0709
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.0675
+     }
+    ],
+    "describe": "12.5pF 32.768kHz 40kΩ Through Hole Crystal Oscillator DT-26 Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1811091810_KDS-Daishinku-DT-26-32-768KHz_C93229.pdf"
+   },
+   {
+    "componentCode": "C94276",
+    "componentModelEn": "X1A0001410003",
+    "componentBrandEn": "Seiko Epson",
+    "componentSpecificationEn": "SMD3215-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 3544,
+    "canPresaleNumber": 3520,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2996
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2518
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2311
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.2055
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1811
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1743
+     }
+    ],
+    "describe": "-40℃~+85℃ 12.5pF 32.768kHz 50kΩ Crystal Oscillator ±20ppm ±20ppm SMD3215-2P Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2404171505_Seiko-Epson-X1A0001410003_C94276.pdf"
+   },
+   {
+    "componentCode": "C94673",
+    "componentModelEn": "X1A0001410006",
+    "componentBrandEn": "Seiko Epson",
+    "componentSpecificationEn": "SMD3215-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 3149,
+    "canPresaleNumber": 2988,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2312
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1817
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1606
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1342
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1111
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1041
+     }
+    ],
+    "describe": "-40℃~+85℃ 32.768kHz 6pF Crystal Oscillator ±20ppm SMD3215-2P Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1811121309_Seiko-Epson-X1A0001410006_C94673.pdf"
+   },
+   {
+    "componentCode": "C94674",
+    "componentModelEn": "X1A0001410001",
+    "componentBrandEn": "Seiko Epson",
+    "componentSpecificationEn": "SMD3215-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 3623,
+    "canPresaleNumber": 3596,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2472
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1956
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1736
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1461
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1197
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1124
+     }
+    ],
+    "describe": "-40℃~+85℃ 32.768kHz 50kΩ 7pF Crystal Oscillator ±20ppm SMD3215-2P Crystals ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404180926_Seiko-Epson-X1A0001410001_C94674.pdf"
+   },
+   {
+    "componentCode": "C95361",
+    "componentModelEn": "Q13FC13500049",
+    "componentBrandEn": "Seiko Epson",
+    "componentSpecificationEn": "SMD3215-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 105346,
+    "canPresaleNumber": 104386,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1857
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1464
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1272
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1101
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.086
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0831
+     }
+    ],
+    "describe": "-40℃~+85℃ 32.768kHz 6pF 70kΩ Crystal Oscillator ±20ppm SMD3215-2P Crystals ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303071500_Seiko-Epson-Q13FC13500049_C95361.pdf"
+   },
+   {
+    "componentCode": "C96341",
+    "componentModelEn": "X1A0000610008",
+    "componentBrandEn": "Seiko Epson",
+    "componentSpecificationEn": "SMD2012-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 11373,
+    "canPresaleNumber": 10369,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2692
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2215
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2011
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1756
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1546
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1477
+     }
+    ],
+    "describe": "-40℃~+85℃ 32.768kHz 90kΩ 9pF Crystal Oscillator ±20ppm SMD2012-2P Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2109071630_Seiko-Epson-X1A0000610008_C96341.pdf"
+   },
+   {
+    "componentCode": "C97602",
+    "componentModelEn": "SC-20S,32.768kHz,20PPM,7pF",
+    "componentBrandEn": "Seiko",
+    "componentSpecificationEn": "SMD2012-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 7250,
+    "canPresaleNumber": 7216,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2545
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2029
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1808
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1531
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1407
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1334
+     }
+    ],
+    "describe": "-40℃~+85℃ 32.768kHz 7pF Crystal Oscillator ±20ppm SMD2012-2P Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Seiko-SC-20S-32-768kHz-20PPM-7pF_C97602.pdf"
+   },
+   {
+    "componentCode": "C97603",
+    "componentModelEn": "SC-20S,32.768kHz,20PPM,9pF",
+    "componentBrandEn": "Seiko",
+    "componentSpecificationEn": "SMD2012-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 3834,
+    "canPresaleNumber": 3713,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2404
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.192
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1712
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1453
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1339
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1269
+     }
+    ],
+    "describe": "-40℃~+85℃ 32.768kHz 9pF Crystal Oscillator ±20ppm SMD2012-2P Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Seiko-SC-20S-32-768kHz-20PPM-9pF_C97603.pdf"
+   },
+   {
+    "componentCode": "C97604",
+    "componentModelEn": "SC-32S32.768kHz20PPM7pF",
+    "componentBrandEn": "Seiko",
+    "componentSpecificationEn": "SMD3215-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 93465,
+    "canPresaleNumber": 92040,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.184
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1432
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1231
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1054
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1005
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0976
+     }
+    ],
+    "describe": "32.768kHz 7pF ±20ppm SMD3215-2P Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Seiko-SC-32S32-768kHz20PPM7pF_C97604.pdf"
+   }
+  ],
+  "ESD9B5.0ST5G": [
+   {
+    "componentCode": "C111566",
+    "componentModelEn": "ESD9B5.0ST5G",
+    "componentBrandEn": "onsemi",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 88600,
+    "canPresaleNumber": 87003,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0326
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.025
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0217
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 7999,
+      "productPrice": 0.0191
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 15999,
+      "productPrice": 0.0135
+     },
+     {
+      "startNumber": 16000,
+      "endNumber": -1,
+      "productPrice": 0.0129
+     }
+    ],
+    "describe": "-55℃~+150℃@(Tj) 1 100nA 15V 15pF 5V 7.8V Bidirectional IEC 61000-4-2 TVS SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809042029_onsemi-ESD9B5-0ST5G_C111566.pdf"
+   },
+   {
+    "componentCode": "C316040",
+    "componentModelEn": "ESD9B5.0ST5G-N",
+    "componentBrandEn": "BORN",
+    "componentSpecificationEn": "DFN1006-2",
+    "componentLibraryType": "expand",
+    "stockCount": 56486,
+    "canPresaleNumber": 46298,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0227
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0178
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0151
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0135
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0104
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0096
+     }
+    ],
+    "describe": "13V 1uA 5A@8/20us 5V 65W@8/20us 6V 8pF Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 Single-channel DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1811061031_BORN-ESD9B5-0ST5G-N_C316040.pdf"
+   },
+   {
+    "componentCode": "C328101",
+    "componentModelEn": "SZESD9B5.0ST5G",
+    "componentBrandEn": "onsemi",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 4105,
+    "canPresaleNumber": 4083,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.102
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0876
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0805
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0751
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 7999,
+      "productPrice": 0.0707
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": -1,
+      "productPrice": 0.0686
+     }
+    ],
+    "describe": "1 100nA 12.5V 15pF 1A@8/20us 5.8V 5V ESD IEC 61000-4-2 SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210210100_onsemi-SZESD9B5-0ST5G_C328101.pdf"
+   },
+   {
+    "componentCode": "C2682268",
+    "componentModelEn": "TPESD9B5.0ST5G",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOD-923(0402)",
+    "componentLibraryType": "expand",
+    "stockCount": 53092,
+    "canPresaleNumber": 52934,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0321
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0254
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0217
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 7999,
+      "productPrice": 0.0194
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 15999,
+      "productPrice": 0.0175
+     },
+     {
+      "startNumber": 16000,
+      "endNumber": -1,
+      "productPrice": 0.0163
+     }
+    ],
+    "describe": "1 10V 15pF 5V 60W@8/20us 6A@8/20us 7V 80nA ESD IEC 61000-4-2、IEC 61000-4-5 SOD-923(0402) ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2101251833_TECH-PUBLIC-TPESD9B5-0ST5G_C2682268.pdf"
+   },
+   {
+    "componentCode": "C2802310",
+    "componentModelEn": "ESD9B5.0ST5G-MS",
+    "componentBrandEn": "MSKSEMI",
+    "componentSpecificationEn": "DFN1006-2",
+    "componentLibraryType": "expand",
+    "stockCount": 1223,
+    "canPresaleNumber": 1222,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0328
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0258
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0219
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0194
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0175
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0163
+     }
+    ],
+    "describe": "1 10V 15pF 1uA 5V 8.4V 80W 8A Bidirectional ESD IEC 61000-4-2、IEC 61000-4-4 DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2106031804_MSKSEMI-ESD9B5-0ST5G-MS_C2802310.pdf"
+   },
+   {
+    "componentCode": "C2965552",
+    "componentModelEn": "SLESD9B5.0ST5G",
+    "componentBrandEn": "Slkor(SLKORMICRO Elec.)",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 1427,
+    "canPresaleNumber": 1391,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0367
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0289
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0245
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 7999,
+      "productPrice": 0.0219
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 15999,
+      "productPrice": 0.0196
+     },
+     {
+      "startNumber": 16000,
+      "endNumber": -1,
+      "productPrice": 0.0183
+     }
+    ],
+    "describe": "-40℃~+125℃ 12pF 150W@8/20us 18.6V 1uA 5.6V 5V 9.4A@8/20us ESD IEC 61000-4-2、IEC 61000-4-4 SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201210930_Slkor-SLKORMICRO-Elec--SLESD9B5-0ST5G_C2965552.pdf"
+   },
+   {
+    "componentCode": "C2985641",
+    "componentModelEn": "KESD9B5.0ST5G-N",
+    "componentBrandEn": "KUU",
+    "componentSpecificationEn": "DFN1006-2",
+    "componentLibraryType": "expand",
+    "stockCount": 8,
+    "canPresaleNumber": 8,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0199
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0155
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0131
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0116
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.0104
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0097
+     }
+    ],
+    "describe": "-55℃~+150℃ 1 100nA 10V 15pF 5V 8.4V 80W@8/20us 8A@8/20us Bidirectional ESD IEC 61000-4-5 DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309191538_KUU-KESD9B5-0ST5G-N_C2985641.pdf"
+   },
+   {
+    "componentCode": "C3008065",
+    "componentModelEn": "ESD9B5.0ST5G",
+    "componentBrandEn": "MSKSEMI",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 8547,
+    "canPresaleNumber": 8272,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0305
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0253
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0224
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 7999,
+      "productPrice": 0.0206
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 15999,
+      "productPrice": 0.0128
+     },
+     {
+      "startNumber": 16000,
+      "endNumber": -1,
+      "productPrice": 0.012
+     }
+    ],
+    "describe": "12pF 15V 1uA 5A 5V 7.8V 80W Bidirectional ESD IEC 61000-4-2、IEC 61000-4-4 SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2204291630_MSKSEMI-ESD9B5-0ST5G_C3008065.pdf"
+   },
+   {
+    "componentCode": "C3021104",
+    "componentModelEn": "ESD9B5.0ST5G",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOD-923(0402)",
+    "componentLibraryType": "expand",
+    "stockCount": 16413,
+    "canPresaleNumber": 16302,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0334
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0261
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0222
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 7999,
+      "productPrice": 0.0197
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 15999,
+      "productPrice": 0.0156
+     },
+     {
+      "startNumber": 16000,
+      "endNumber": -1,
+      "productPrice": 0.0145
+     }
+    ],
+    "describe": "-55℃~+125℃ 1 10V 15pF 5V 8.4V 80W@8/20us 80nA 8A@8/20us Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5 SOD-923(0402) ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2205241716_TECH-PUBLIC-ESD9B5-0ST5G_C3021104.pdf"
+   },
+   {
+    "componentCode": "C5180229",
+    "componentModelEn": "ESD9B5.0ST5G-ES",
+    "componentBrandEn": "ElecSuper",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 2574,
+    "canPresaleNumber": 2111,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0149
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0122
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0106
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 7999,
+      "productPrice": 0.0097
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 15999,
+      "productPrice": 0.0088
+     },
+     {
+      "startNumber": 16000,
+      "endNumber": -1,
+      "productPrice": 0.0084
+     }
+    ],
+    "describe": "-40℃~+125℃ 1 10V 15pF 1uA 5V 60W 6A 6V Bidirectional ESD IEC 61000-4-2 SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2209191800_ElecSuper-ESD9B5-0ST5G-ES_C5180229.pdf"
+   },
+   {
+    "componentCode": "C22390026",
+    "componentModelEn": "ESD9B5.0ST5G",
+    "componentBrandEn": "DOWO",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 28181,
+    "canPresaleNumber": 25997,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0206
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0165
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 7999,
+      "productPrice": 0.0141
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 23999,
+      "productPrice": 0.0118
+     },
+     {
+      "startNumber": 24000,
+      "endNumber": 47999,
+      "productPrice": 0.0106
+     },
+     {
+      "startNumber": 48000,
+      "endNumber": -1,
+      "productPrice": 0.0099
+     }
+    ],
+    "describe": "-55℃~+150℃ 15pF 500nA 5V 6V 70W@8/20us 8A@8/20us 8V Bidirectional IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 Single-channel TVS SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2404251445_DOWO-ESD9B5-0ST5G_C22390026.pdf"
+   },
+   {
+    "componentCode": "C41364471",
+    "componentModelEn": "ESD9B5.0ST5G",
+    "componentBrandEn": "GOODWORK",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 6531,
+    "canPresaleNumber": 6531,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0212
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0168
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 7999,
+      "productPrice": 0.0144
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 23999,
+      "productPrice": 0.0129
+     },
+     {
+      "startNumber": 24000,
+      "endNumber": 47999,
+      "productPrice": 0.0116
+     },
+     {
+      "startNumber": 48000,
+      "endNumber": -1,
+      "productPrice": 0.0109
+     }
+    ],
+    "describe": "-55℃~+150℃ 1 100nA 17V 5.5A 5V 68W 8.9pF 9V Bidirectional ESD IEC 61000-4-2 SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2408210939_GOODWORK-ESD9B5-0ST5G_C41364471.pdf"
+   },
+   {
+    "componentCode": "C5337173",
+    "componentModelEn": "ESD9B5.0ST5G",
+    "componentBrandEn": "HXY MOSFET",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0342
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0264
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0222
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 7999,
+      "productPrice": 0.0196
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 15999,
+      "productPrice": 0.0165
+     },
+     {
+      "startNumber": 16000,
+      "endNumber": -1,
+      "productPrice": 0.0152
+     }
+    ],
+    "describe": "-40℃~+125℃ 12pF 15V 1uA 5A 5V 6.7V 80W@8/20us Bidirectional ESD IEC 61000-4-2、IEC 61000-4-4 Single-channel SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2212192030_HXY-MOSFET-ESD9B5-0ST5G_C5337173.pdf"
+   },
+   {
+    "componentCode": "C22439875",
+    "componentModelEn": "HSZESD9B5.0ST5G",
+    "componentBrandEn": "HXY MOSFET",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 20,
+    "canPresaleNumber": 20,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0987
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.078
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0678
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.06
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0538
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0507
+     }
+    ],
+    "describe": "-40℃~+125℃ 1 100nA 15pF 5.6V 5A 5V 8.5V 80W Bidirectional ESD IEC 61000-4-2 SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2405241133_HXY-MOSFET-HSZESD9B5-0ST5G_C22439875.pdf"
+   },
+   {
+    "componentCode": "C22449593",
+    "componentModelEn": "ESD9B5.0ST5G-FS",
+    "componentBrandEn": "FUXINSEMI",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 892,
+    "canPresaleNumber": 875,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0225
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0176
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0149
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 7999,
+      "productPrice": 0.0133
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 15999,
+      "productPrice": 0.0119
+     },
+     {
+      "startNumber": 16000,
+      "endNumber": -1,
+      "productPrice": 0.0112
+     }
+    ],
+    "describe": "-40℃~+125℃ 100nA 12V 15pF 5V 8.5V 8A@8/20us 96W@8/20us Bidirectional ESD IEC 61000-4-2 Single-channel SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2406051656_FUXINSEMI-ESD9B5-0ST5G_C22449593.pdf"
+   },
+   {
+    "componentCode": "C50087596",
+    "componentModelEn": "ESD9B5.0ST5G-SL",
+    "componentBrandEn": "Slkor(SLKORMICRO Elec.)",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 3087,
+    "canPresaleNumber": 3075,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0167
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0134
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 7999,
+      "productPrice": 0.0116
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 23999,
+      "productPrice": 0.009
+     },
+     {
+      "startNumber": 24000,
+      "endNumber": 47999,
+      "productPrice": 0.0081
+     },
+     {
+      "startNumber": 48000,
+      "endNumber": -1,
+      "productPrice": 0.0076
+     }
+    ],
+    "describe": "-40℃~+125℃ 100nA 10V 15pF 5.6V 5V 80W@8/20us 8A@8/20us ESD IEC 61000-4-2 SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C54564882",
+    "componentModelEn": "LM-ESD9B5.0ST5G",
+    "componentBrandEn": "Leiditech",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 100,
+    "canPresaleNumber": 100,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0386
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0308
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0269
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 7999,
+      "productPrice": 0.024
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 15999,
+      "productPrice": 0.0215
+     },
+     {
+      "startNumber": 16000,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   }
+  ]
+ }
+}

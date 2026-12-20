@@ -1,0 +1,12 @@
+fast outer track | layer | inner track under it (cut in plane) | layer | mm
+PDM_DIN | B.Cu | LED_R | In2.PWR | 11.1
+USB_DM_C | B.Cu | EN_MIC | In2.PWR | 4.5
+SWCLK | F.Cu | LED_G | In1.GND | 4.0
+SWDIO | F.Cu | LED_G | In1.GND | 2.9
+NOR_MISO | B.Cu | LED_R | In2.PWR | 2.7
+NOR_MISO | F.Cu | LED_G | In1.GND | 2.4
+SWDIO | F.Cu | LED_R | In1.GND | 1.7
+PDM_CLK | F.Cu | EN_SD | In1.GND | 1.4
+SD_CS | B.Cu | RESET | In2.PWR | 1.4
+SD_CS | B.Cu | CHG_N | In2.PWR | 1.2
+PDM_CLK | B.Cu | LED_R | In2.PWR | 1.1

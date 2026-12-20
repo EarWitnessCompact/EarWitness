@@ -1,0 +1,4647 @@
+{
+ "queried_at": "2026-12-20T16:02:53+0900",
+ "results": {
+  "BQ25101": [
+   {
+    "componentCode": "C478468",
+    "componentModelEn": "BQ25101YFPR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 4479,
+    "canPresaleNumber": 4467,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.8011
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.6415
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.5634
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.4836
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4136
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.3892
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_texas-instruments-bq25101yfpr_C478468.html",
+    "urlSuffix": "TexasInstruments-BQ25101YFPR/C478468",
+    "describe": "0℃~+125℃ 1 250mA 3.5V~28V 4.2V 6uA Charging IC Lithium Battery Support DSBGA-6 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Texas-Instruments-BQ25101YFPR_C478468.pdf"
+   },
+   {
+    "componentCode": "C2866576",
+    "componentModelEn": "BQ25101YFPT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 174,
+    "canPresaleNumber": 173,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.8125
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.6562
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 249,
+      "productPrice": 0.578
+     },
+     {
+      "startNumber": 250,
+      "endNumber": 499,
+      "productPrice": 0.4999
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4543
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.4299
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_texas-instruments-bq25101yfpt_C2866576.html",
+    "urlSuffix": "TexasInstruments-BQ25101YFPT/C2866576",
+    "describe": "0℃~+125℃ 1 250mA 3.5V~28V 4.2V 75nA Charging IC Constant current charging、Constant voltage charging、Trickle charging、Automatic recharge、Charge termination、Programmable charging current、Under-voltage lockout、Overcurrent Protection、Short-Circuit  Protection、Overvoltage Protection Lithium Battery Support DSBGA-6 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010530_Texas-Instruments-BQ25101YFPT_C2866576.pdf"
+   },
+   {
+    "componentCode": "C2864908",
+    "componentModelEn": "BQ25101HYFPR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 10,
+    "canPresaleNumber": 10,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 3.3685
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 2.9908
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 2.7987
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 2.5399
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.4471
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.408
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_texas-instruments-bq25101hyfpr_C2864908.html",
+    "urlSuffix": "TexasInstruments-BQ25101HYFPR/C2864908",
+    "describe": "0℃~+125℃ 1 250mA 3.5V~28V 4.35V 75nA Charging IC Support DSBGA-6 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010630_Texas-Instruments-BQ25101HYFPR_C2864908.pdf"
+   },
+   {
+    "componentCode": "C3682558",
+    "componentModelEn": "BQ25101HYFPT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.1495
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.1234
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.1055
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 1.0876
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 1.0876
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 1.0876
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_texas-instruments-bq25101hyfpt_C3682558.html",
+    "urlSuffix": "TexasInstruments-BQ25101HYFPT/C3682558",
+    "describe": "0℃~+125℃ 1 3.5V~28V 4.35V DSBGA-6 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302282101_Texas-Instruments-BQ25101HYFPT_C3682558.pdf"
+   },
+   {
+    "componentCode": "C9900174108",
+    "componentModelEn": "BQ25101AYFPT",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "DSBGA-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "isBuyComponent": "0",
+    "noBuyReason": "This product is no longer manufactured.",
+    "lcscGoodsUrl": null,
+    "urlSuffix": "JLCPCBAssembly-BQ25101AYFPT/C9900174108",
+    "describe": "DSBGA-6 SMT ROHS",
+    "dataManualUrl": null
+   }
+  ],
+  "BQ25100": [
+   {
+    "componentCode": "C527572",
+    "componentModelEn": "BQ25100YFPR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": -2,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.6542
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.62
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.5988
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 1.576
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 1.576
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 1.576
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_texas-instruments-bq25100yfpr_C527572.html",
+    "urlSuffix": "TexasInstruments-BQ25100YFPR/C527572",
+    "describe": "0℃~+125℃ 1 250mA 4.2V 4.45V~6.45V 6uA Charging IC Constant current charging、Constant voltage charging、Trickle charging、Automatic recharge、Charge termination、Programmable charging current、Under-voltage lockout、Overcurrent Protection、Short-Circuit  Protection、Overvoltage protection Lithium Battery Support Support DSBGA-6 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2005150138_Texas-Instruments-BQ25100YFPR_C527572.pdf"
+   },
+   {
+    "componentCode": "C2870735",
+    "componentModelEn": "BQ25100YFPT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.1495
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.1234
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.1055
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 1.0876
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 1.0876
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 1.0876
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_texas-instruments-bq25100yfpt_C2870735.html",
+    "urlSuffix": "TexasInstruments-BQ25100YFPT/C2870735",
+    "describe": "0℃~+125℃ 1 3.5V~28V 4.2V DSBGA-6 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010300_Texas-Instruments-BQ25100YFPT_C2870735.pdf"
+   },
+   {
+    "componentCode": "C206119",
+    "componentModelEn": "BQ25100AYFPT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 3,
+    "canPresaleNumber": 3,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.2631
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 2.2077
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 2.1687
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 2.1312
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 2.1312
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 2.1312
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_texas-instruments-bq25100ayfpt_C206119.html",
+    "urlSuffix": "TexasInstruments-BQ25100AYFPT/C206119",
+    "describe": "0℃~+125℃ 1 1mA 2.5V 250mA 3.5V~28V 4.3V Charging IC Lithium Battery Support Support DSBGA-6 Battery Management ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1806030451_Texas-Instruments-BQ25100AYFPT_C206119.pdf"
+   },
+   {
+    "componentCode": "C2871905",
+    "componentModelEn": "BQ25100BYFPR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 6,
+    "canPresaleNumber": 5,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 3.0836
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 2.6392
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 2.3754
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 2.1084
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.9847
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.9293
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_texas-instruments-bq25100byfpr_C2871905.html",
+    "urlSuffix": "TexasInstruments-BQ25100BYFPR/C2871905",
+    "describe": "-5℃~+125℃ 1 250mA 3.5V~6.45V 4.284V 75nA Charging IC Lithium Battery Support DSBGA-6 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010230_Texas-Instruments-BQ25100BYFPR_C2871905.pdf"
+   },
+   {
+    "componentCode": "C2871910",
+    "componentModelEn": "BQ25100AYFPR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 25,
+    "canPresaleNumber": 23,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.198
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.8658
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.6574
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 1.4442
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.3481
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.3074
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_texas-instruments-bq25100ayfpr_C2871910.html",
+    "urlSuffix": "TexasInstruments-BQ25100AYFPR/C2871910",
+    "describe": "0℃~+125℃ 1 1mA 250mA 3.5V~28V 4.3V Charging IC Lithium Battery Support DSBGA-6 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220030_Texas-Instruments-BQ25100AYFPR_C2871910.pdf"
+   },
+   {
+    "componentCode": "C2861062",
+    "componentModelEn": "BQ25100HYFPT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.7662
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 2.7662
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 249,
+      "productPrice": 2.7662
+     },
+     {
+      "startNumber": 250,
+      "endNumber": 499,
+      "productPrice": 1.0713
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.0339
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.0143
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_texas-instruments-bq25100hyfpt_C2861062.html",
+    "urlSuffix": "TexasInstruments-BQ25100HYFPT/C2861062",
+    "describe": "0℃~+125℃ 1 3.5V~28V 4.35V DSBGA-6 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010930_Texas-Instruments-BQ25100HYFPT_C2861062.pdf"
+   },
+   {
+    "componentCode": "C2866507",
+    "componentModelEn": "BQ25100HYFPR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.0384
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.9879
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.9537
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 1.9196
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 1.9196
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 1.9196
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_texas-instruments-bq25100hyfpr_C2866507.html",
+    "urlSuffix": "TexasInstruments-BQ25100HYFPR/C2866507",
+    "describe": "0℃~+125℃ 1 250mA 3.5V~28V 4.35V 75nA Charging IC Lithium Battery Support DSBGA-6 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303010530_Texas-Instruments-BQ25100HYFPR_C2866507.pdf"
+   },
+   {
+    "componentCode": "C2879473",
+    "componentModelEn": "BQ25100BYFPT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.7662
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 2.7662
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 249,
+      "productPrice": 2.7662
+     },
+     {
+      "startNumber": 250,
+      "endNumber": 499,
+      "productPrice": 1.0713
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.0339
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.0143
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_texas-instruments-bq25100byfpt_C2879473.html",
+    "urlSuffix": "TexasInstruments-BQ25100BYFPT/C2879473",
+    "describe": "-5℃~+125℃ 1 250mA 3.5V~6.45V 4.284V DSBGA-6 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220108_Texas-Instruments-BQ25100BYFPT_C2879473.pdf"
+   }
+  ],
+  "TP4054": [
+   {
+    "componentCode": "C32574",
+    "componentModelEn": "TP4054-42-SOT25R",
+    "componentBrandEn": "TOPPOWER(Nanjing Extension Microelectronics)",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": true,
+    "stockCount": 35394,
+    "canPresaleNumber": 31403,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1798
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1443
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1266
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1132
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0981
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0929
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_toppower-nanjing-extension-microelectronics-tp4054-42-sot25r_C32574.html",
+    "urlSuffix": "33539-TP4054_42SOT25R/C32574",
+    "describe": "-40℃~+85℃ 1 4.2V 450mA 45uA 4V~9V Charging IC Lithium Battery Not supported Not supported SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809261814_TOPPOWER-Nanjing-Extension-Microelectronics-TP4054-42-SOT25R_C32574.pdf"
+   },
+   {
+    "componentCode": "C382138",
+    "componentModelEn": "TP4054",
+    "componentBrandEn": "TPOWER",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 5759,
+    "canPresaleNumber": 5526,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.057
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0445
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0383
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.038
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0342
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0323
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_tpower-tp4054_C382138.html",
+    "urlSuffix": "TPOWER-TP4054/C382138",
+    "describe": "-40℃~+85℃ 1 2.9V 3uA 4.2V 4V~6V 600mA Charging IC Lithium Battery SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_TPOWER-TP4054_C382138.pdf"
+   },
+   {
+    "componentCode": "C668215",
+    "componentModelEn": "TP4054",
+    "componentBrandEn": "UMW(Youtai Semiconductor Co., Ltd.)",
+    "componentSpecificationEn": "SOT-23-5L",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 81404,
+    "canPresaleNumber": 80796,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0383
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0295
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0246
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0202
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0178
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0163
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_umw-youtai-semiconductor-co-ltd-tp4054_C668215.html",
+    "urlSuffix": "698063-TP4054/C668215",
+    "describe": "-40℃~+85℃ 1 25uA 4.2V 4.2V~6.5V 500mA Charging IC Lithium Battery Not supported 恒流充电、恒压充电、涓流充电、自动再充电、充电终止、可编程充电电流、软启动、欠压锁定 SOT-23-5L Battery Management ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2311091738_UMW-Youtai-Semiconductor-Co---Ltd--TP4054_C668215.pdf"
+   },
+   {
+    "componentCode": "C2980735",
+    "componentModelEn": "JSM4054R",
+    "componentBrandEn": "JSMSEMI",
+    "componentSpecificationEn": "SOT-23-5L",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 1957,
+    "canPresaleNumber": 1956,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0569
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0451
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0393
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0341
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0305
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0287
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_jsmsemi-jsm4054r_C2980735.html",
+    "urlSuffix": "JSMSEMI-JSM4054R/C2980735",
+    "describe": "-65℃~+125℃ 1 4.2V 4.5V~5.5V 535mA 70uA Charging IC Constant current charging、Constant voltage charging、Trickle charging、Automatic recharge、Charge termination、Programmable charging current、Soft-start、Under-voltage lockout Lithium Battery Not supported Not supported SOT-23-5L Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401051656_JSMSEMI-JSM4054R_C2980735.pdf"
+   },
+   {
+    "componentCode": "C5342385",
+    "componentModelEn": "TP4054",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOT-23-5L",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 9051,
+    "canPresaleNumber": 9039,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0421
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0334
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0292
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0248
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0222
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0209
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_tech-public-tp4054_C5342385.html",
+    "urlSuffix": "TECHPUBLIC-TP4054/C5342385",
+    "describe": "-20℃~+85℃ 1 4.2V 4.2V~7.5V 40uA Charging IC Lithium Battery Not supported SOT-23-5L Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2301051530_TECH-PUBLIC-TP4054_C5342385.pdf"
+   },
+   {
+    "componentCode": "C5342386",
+    "componentModelEn": "TP4054S5",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 634,
+    "canPresaleNumber": 633,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0577
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.046
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0401
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0341
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0305
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0287
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_tech-public-tp4054s5_C5342386.html",
+    "urlSuffix": "TECHPUBLIC-TP4054S5/C5342386",
+    "describe": "-20℃~+85℃ 1 4.2V 4.2V~7.5V 40uA Charging IC Lithium Battery Not supported SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2301051530_TECH-PUBLIC-TP4054S5_C5342386.pdf"
+   },
+   {
+    "componentCode": "C5342387",
+    "componentModelEn": "TP4054S5-1",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 2767,
+    "canPresaleNumber": 2767,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0577
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.046
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0401
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0341
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0305
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0287
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_tech-public-tp4054s5-1_C5342387.html",
+    "urlSuffix": "TECHPUBLIC-TP4054S51/C5342387",
+    "describe": "-20℃~+85℃ 4.2V 4.2V~7.5V 40uA Charging IC Lithium Battery Not supported Not supported SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2301051530_TECH-PUBLIC-TP4054S5-1_C5342387.pdf"
+   },
+   {
+    "componentCode": "C5342388",
+    "componentModelEn": "TP4054S5-2",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 149,
+    "canPresaleNumber": 149,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0321
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0313
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0308
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1019,
+      "productPrice": 0.0305
+     },
+     {
+      "startNumber": 1020,
+      "endNumber": 1039,
+      "productPrice": 0.0305
+     },
+     {
+      "startNumber": 1040,
+      "endNumber": -1,
+      "productPrice": 0.0305
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_tech-public-tp4054s5-2_C5342388.html",
+    "urlSuffix": "TECHPUBLIC-TP4054S52/C5342388",
+    "describe": "-20℃~+85℃ 1 4.2V 4.2V~7.5V 40uA Charging IC Lithium Battery Not supported SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2301051530_TECH-PUBLIC-TP4054S5-2_C5342388.pdf"
+   },
+   {
+    "componentCode": "C5381776",
+    "componentModelEn": "TP4054",
+    "componentBrandEn": "JSMSEMI",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 263365,
+    "canPresaleNumber": 262179,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0211
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0163
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0136
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.012
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0106
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0099
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_jsmsemi-tp4054_C5381776.html",
+    "urlSuffix": "JSMSEMI-TP4054/C5381776",
+    "describe": "-65℃~+125℃ 1 20uA 4.2V 4.5V~5.5V 535mA Charging IC Constant current charging、Constant voltage charging、Trickle charging、Automatic recharge、Charge termination、Programmable charging current、Soft-start、Under-voltage lockout Lithium Battery Not supported SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401050929_JSMSEMI-TP4054_C5381776.pdf"
+   },
+   {
+    "componentCode": "C7473157",
+    "componentModelEn": "TP4054-MS",
+    "componentBrandEn": "MSKSEMI",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 185,
+    "canPresaleNumber": 158,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0424
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0334
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0289
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0246
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0219
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0206
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_msksemi-tp4054-ms_C7473157.html",
+    "urlSuffix": "MSKSEMI-TP4054MS/C7473157",
+    "describe": "-40℃~+85℃ 1 25uA 4.24V 4.25V~6.5V 500mA Charging IC Lithium Battery SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308080947_MSKSEMI-TP4054-MS_C7473157.pdf"
+   },
+   {
+    "componentCode": "C5137090",
+    "componentModelEn": "TP4054",
+    "componentBrandEn": "RealChip",
+    "componentSpecificationEn": "SOT-23-5L",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.023
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0175
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0144
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0122
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0106
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0097
+     }
+    ],
+    "isBuyComponent": "0",
+    "noBuyReason": "This product is no longer manufactured.",
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery management ics_realchip_tp4054_C5137090.html",
+    "urlSuffix": "RealChip-TP4054/C5137090",
+    "describe": "-40℃~+85℃ 1 25uA 4.2V 4.2V~6.5V 535mA Charging IC Constant current charging、Constant voltage charging、Trickle charging、Automatic recharge、Charge termination、Programmable charging current、Soft-start、Under-voltage lockout Lithium Battery Not supported Not supported SOT-23-5L Battery Management ROHS",
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2208111800_RealChip-TP4054_C5137090.pdf"
+   },
+   {
+    "componentCode": "C17702040",
+    "componentModelEn": "TP4054",
+    "componentBrandEn": "HXY MOSFET",
+    "componentSpecificationEn": "SOT-23-5L",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0336
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0264
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0225
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0201
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.018
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.017
+     }
+    ],
+    "isBuyComponent": "0",
+    "noBuyReason": "This product is no longer manufactured.",
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_hxy-mosfet-tp4054_C17702040.html",
+    "urlSuffix": "HXYMOSFET-TP4054/C17702040",
+    "describe": "-40℃~+85℃ 1 4.2V 4.5V~5.5V 500mA 55uA Charging IC Constant current charging、Constant voltage charging、Trickle charging、Automatic recharge、Charge termination、Programmable charging current、Soft-start、Under-voltage lockout Lithium Battery Not supported Not supported SOT-23-5L Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2406191509_HXY-MOSFET-TP4054_C17702040.pdf"
+   },
+   {
+    "componentCode": "C21713960",
+    "componentModelEn": "TP4054",
+    "componentBrandEn": "GOODWORK",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 42,
+    "canPresaleNumber": 42,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.023
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0181
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0155
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 11999,
+      "productPrice": 0.0135
+     },
+     {
+      "startNumber": 12000,
+      "endNumber": 17999,
+      "productPrice": 0.0121
+     },
+     {
+      "startNumber": 18000,
+      "endNumber": -1,
+      "productPrice": 0.0114
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_goodwork-tp4054_C21713960.html",
+    "urlSuffix": "GOODWORK-TP4054/C21713960",
+    "describe": "-40℃~+85℃ 1 4.2V 4.5V~7V 500mA 75uA Charging IC Constant current charging、Constant voltage charging、Trickle charging、Automatic recharge、Charge termination、Programmable charging current、Under-voltage lockout Lithium Battery Not supported Support SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2408051436_GOODWORK-TP4054_C21713960.pdf"
+   },
+   {
+    "componentCode": "C55349166",
+    "componentModelEn": "TP4054",
+    "componentBrandEn": "hongjiacheng",
+    "componentSpecificationEn": "SOT-23-5L",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 11259,
+    "canPresaleNumber": 11249,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0364
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0285
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0241
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0214
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0191
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.018
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": null,
+    "urlSuffix": "hongjiacheng-TP4054/C55349166",
+    "describe": "-300mV~7.5V -40℃~+85℃ 1 3V 4.2V 600mA Charging IC Lithium Battery SOT-23-5L Battery Management ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900007829",
+    "componentModelEn": "TP4054",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "SOT-25-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0003
+     }
+    ],
+    "isBuyComponent": "0",
+    "noBuyReason": "This product is no longer manufactured.",
+    "lcscGoodsUrl": null,
+    "urlSuffix": "JLCPCBAssembly-TP4054/C9900007829",
+    "describe": "SOT-25-5 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900017699",
+    "componentModelEn": "TP4054",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "SOT23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "isBuyComponent": "0",
+    "noBuyReason": "This product is no longer manufactured.",
+    "lcscGoodsUrl": null,
+    "urlSuffix": "JLCPCBAssembly-TP4054/C9900017699",
+    "describe": "SOT-23-5 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C33551022",
+    "componentModelEn": "TP4054A",
+    "componentBrandEn": "YONGYUTAI",
+    "componentSpecificationEn": "SOT-23-5L",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 1134,
+    "canPresaleNumber": 1129,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0313
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0248
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0211
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0183
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0163
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0153
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_yongyutai-tp4054a_C33551022.html",
+    "urlSuffix": "YONGYUTAI-TP4054A/C33551022",
+    "describe": "-300mV~9V -40℃~+85℃ 1 4.2V 500mA 75uA Charging IC Lithium Battery Support SOT-23-5L Battery Management ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2407251603_YONGYUTAI-TP4054A_C33551022.pdf"
+   },
+   {
+    "componentCode": "C50177039",
+    "componentModelEn": "HTP4054",
+    "componentBrandEn": "HXY MOSFET",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 1868,
+    "canPresaleNumber": 1865,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0359
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0279
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0235
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0209
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0186
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0175
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": null,
+    "urlSuffix": "HXYMOSFET-HTP4054/C50177039",
+    "describe": "-40℃~+85℃ 1 25uA 4.24V 4.25V~6.5V 500mA Charging IC Lithium Battery SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C55349167",
+    "componentModelEn": "TP4054H",
+    "componentBrandEn": "hongjiacheng",
+    "componentSpecificationEn": "SOT-23-5L",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 237,
+    "canPresaleNumber": 233,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0548
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0435
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.038
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0338
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0303
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0287
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": null,
+    "urlSuffix": "hongjiacheng-TP4054H/C55349167",
+    "describe": "-300mV~8V -40℃~+85℃ 1 2.9V 4.2V 600mA Lithium Battery Protection IC SOT-23-5L Battery Management ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C56314233",
+    "componentModelEn": "TP4054B",
+    "componentBrandEn": "RealChip",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 500,
+    "canPresaleNumber": 500,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0214
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0168
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0142
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0126
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0113
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0106
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": null,
+    "urlSuffix": "RealChip-TP4054B/C56314233",
+    "describe": "SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C28654338",
+    "componentModelEn": "TP4054H",
+    "componentBrandEn": "TOPPOWER(Nanjing Extension Microelectronics)",
+    "componentSpecificationEn": "SOT23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": null,
+    "urlSuffix": "30382520-TP4054H/C28654338",
+    "describe": "SOT23-5 New Arrivals ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C51927323",
+    "componentModelEn": "TP4054OB",
+    "componentBrandEn": "GREENMICRO",
+    "componentSpecificationEn": "SOT-23-5L",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 221378,
+    "canPresaleNumber": 220059,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0153
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.012
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0101
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 23999,
+      "productPrice": 0.009
+     },
+     {
+      "startNumber": 24000,
+      "endNumber": 50999,
+      "productPrice": 0.0081
+     },
+     {
+      "startNumber": 51000,
+      "endNumber": -1,
+      "productPrice": 0.0076
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": null,
+    "urlSuffix": "GREENMICRO-TP4054OB/C51927323",
+    "describe": "-65℃~+125℃ 1 20uA 4.2V 4.5V~5.5V 535mA Charging IC Constant current charging、Constant voltage charging、Trickle charging、Automatic recharge、Charge termination、Programmable charging current、Soft-start、Under-voltage lockout、Overvoltage Protection Lithium Battery Not supported SOT-23-5L Battery Management ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C47355710",
+    "componentModelEn": "TP4054-DW",
+    "componentBrandEn": "DOWO",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 3280,
+    "canPresaleNumber": 3280,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0375
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0294
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0253
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0237
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0212
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0199
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": null,
+    "urlSuffix": "DOWO-TP4054DW/C47355710",
+    "describe": "-40℃~+85℃ 1 4.2V 4.3V~6.5V 50uA 800mA Charging IC Lithium Battery Not supported Not supported SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C48543220",
+    "componentModelEn": "TP4054LS5",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 2220,
+    "canPresaleNumber": 2220,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0281
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0217
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0183
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0161
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0143
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0133
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_tech-public-tp4054ls5_C48543220.html",
+    "urlSuffix": "TECHPUBLIC-TP4054LS5/C48543220",
+    "describe": "-40℃~+85℃ 1 2.7V 200uA 4.2V、4.242V 4V~6V 500mA Charging IC Lithium Battery SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2504251720_TECH-PUBLIC-TP4054LS5_C48543220.pdf"
+   },
+   {
+    "componentCode": "C49208529",
+    "componentModelEn": "MSTP4054H",
+    "componentBrandEn": "MSKSEMI",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 5669,
+    "canPresaleNumber": 5650,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0603
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0486
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0427
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0359
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0323
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0305
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": null,
+    "urlSuffix": "MSKSEMI-MSTP4054H/C49208529",
+    "describe": "-20℃~+85℃ 1 1uA 4.2V 4V~6.5V 500mA Charging IC Lithium Battery SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": null
+   }
+  ],
+  "MCP73831": [
+   {
+    "componentCode": "C14879",
+    "componentModelEn": "MCP73831T-2ATI/OT",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 7571,
+    "canPresaleNumber": 7526,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.1006
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.9134
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.8108
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.6936
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.5764
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.5536
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_microchip-tech-mcp73831t-2ati-ot_C14879.html",
+    "urlSuffix": "MicrochipTech-MCP73831T_2ATIOT/C14879",
+    "describe": "-40℃~+85℃ 1 100nA 3.75V~6V 4.2V 550mA Charging IC Lithium Battery SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Microchip-Tech-MCP73831T-2ATI-OT_C14879.pdf"
+   },
+   {
+    "componentCode": "C150772",
+    "componentModelEn": "MCP73831-2ACI/MC",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "TDFN-8-EP(2x3)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 51,
+    "canPresaleNumber": 35,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.4002
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.1544
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 149,
+      "productPrice": 1.0192
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 449,
+      "productPrice": 0.8662
+     },
+     {
+      "startNumber": 450,
+      "endNumber": 1049,
+      "productPrice": 0.7994
+     },
+     {
+      "startNumber": 1050,
+      "endNumber": -1,
+      "productPrice": 0.7685
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_microchip-tech-mcp73831-2aci-mc_C150772.html",
+    "urlSuffix": "MicrochipTech-MCP73831_2ACIMC/C150772",
+    "describe": "-40℃~+85℃ 1 100nA 3.75V~6V 4.2V 550mA Charging IC Lithium Battery TDFN-8-EP(2x3) Battery Management ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1806091537_Microchip-Tech-MCP73831-2ACI-MC_C150772.pdf"
+   },
+   {
+    "componentCode": "C411870",
+    "componentModelEn": "MCP73831T-2ACI/MC",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "DFN-8-EP(2x3)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 552,
+    "canPresaleNumber": 541,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.9785
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.8027
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.7066
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.5976
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.5487
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.5275
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_microchip-tech-mcp73831t-2aci-mc_C411870.html",
+    "urlSuffix": "MicrochipTech-MCP73831T_2ACIMC/C411870",
+    "describe": "-40℃~+85℃ 1 3.75V~6V 4.2V 53uA 550mA Charging IC Lithium Battery DFN-8-EP(2x3) Battery Management ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_Microchip-Tech-MCP73831T-2ACI-MC_C411870.pdf"
+   },
+   {
+    "componentCode": "C424093",
+    "componentModelEn": "MCP73831T-2ACI/OT",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 16292,
+    "canPresaleNumber": 15250,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.7587
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.6383
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.5536
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.4836
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4575
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.4445
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_microchip-tech-mcp73831t-2aci-ot_C424093.html",
+    "urlSuffix": "MicrochipTech-MCP73831T_2ACIOT/C424093",
+    "describe": "-40℃~+85℃ 1 3.75V~6V 4.2V 53uA 550mA Charging IC Lithium Battery Not supported SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_Microchip-Tech-MCP73831T-2ACI-OT_C424093.pdf"
+   },
+   {
+    "componentCode": "C623846",
+    "componentModelEn": "MCP73831T-2ATI/MC",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "DFN-8-EP(2x3)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 3,
+    "canPresaleNumber": -12,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.1524
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.8268
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.6232
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 1.4149
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.3204
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.2797
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_microchip-tech-mcp73831t-2ati-mc_C623846.html",
+    "urlSuffix": "MicrochipTech-MCP73831T_2ATIMC/C623846",
+    "describe": "-40℃~+85℃ 1 3.75V~6V 4.2V 53uA 550mA Charging IC Constant current charging、Constant voltage charging、Trickle charging、Automatic recharge、Charge termination、Programmable charging current、Under-voltage lockout、Reverse current blocking Lithium Battery Not supported DFN-8-EP(2x3) Battery Management ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2008241905_Microchip-Tech-MCP73831T-2ATI-MC_C623846.pdf"
+   },
+   {
+    "componentCode": "C625597",
+    "componentModelEn": "MCP73831T-2DCI/OT",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 3134,
+    "canPresaleNumber": 3121,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.5093
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.252
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.1104
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.9508
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.8792
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.8467
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_microchip-tech-mcp73831t-2dci-ot_C625597.html",
+    "urlSuffix": "MicrochipTech-MCP73831T_2DCIOT/C625597",
+    "describe": "-40℃~+85℃ 1 3.75V~6V 4.2V 53uA 550mA Charging IC Lithium Battery SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2109221830_Microchip-Tech-MCP73831T-2DCI-OT_C625597.pdf"
+   },
+   {
+    "componentCode": "C625598",
+    "componentModelEn": "MCP73831T-3ACI/OT",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 147,
+    "canPresaleNumber": 146,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.5679
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.3155
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.156
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.9948
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.9215
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.8906
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_microchip-tech-mcp73831t-3aci-ot_C625598.html",
+    "urlSuffix": "MicrochipTech-MCP73831T_3ACIOT/C625598",
+    "describe": "-40℃~+85℃ 1 1uA 3.75V~6V 4.35V 500mA Charging IC Lithium Battery SOT-23-5 Battery Management",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210180300_Microchip-Tech-MCP73831T-3ACI-OT_C625598.pdf"
+   },
+   {
+    "componentCode": "C625600",
+    "componentModelEn": "MCP73831T-5ACI/OT",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 100,
+    "canPresaleNumber": 100,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.0921
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.7779
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.5809
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 1.379
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.2879
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.2472
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_microchip-tech-mcp73831t-5aci-ot_C625600.html",
+    "urlSuffix": "MicrochipTech-MCP73831T_5ACIOT/C625600",
+    "describe": "-40℃~+85℃ 1 3.75V~6V 4.5V 53uA 550mA Charging IC Lithium Battery SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210180300_Microchip-Tech-MCP73831T-5ACI-OT_C625600.pdf"
+   },
+   {
+    "componentCode": "C635037",
+    "componentModelEn": "MCP73831-2DCI/MC",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "DFN-8-EP(2x3)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 61,
+    "canPresaleNumber": 58,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.5744
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.2927
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.1381
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.9622
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.8841
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.8499
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_microchip-tech-mcp73831-2dci-mc_C635037.html",
+    "urlSuffix": "MicrochipTech-MCP73831_2DCIMC/C635037",
+    "describe": "-40℃~+85℃ 1 3.75V~6V 4.2V 53uA 550mA Charging IC Lithium Battery Not supported DFN-8-EP(2x3) Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210172200_Microchip-Tech-MCP73831-2DCI-MC_C635037.pdf"
+   },
+   {
+    "componentCode": "C635038",
+    "componentModelEn": "MCP73831-3ACI/MC",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "DFN-8-EP(2x3)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 2,
+    "canPresaleNumber": 2,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.2113
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.1837
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.1641
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 1.1462
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.1462
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.1462
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_microchip-tech-mcp73831-3aci-mc_C635038.html",
+    "urlSuffix": "MicrochipTech-MCP73831_3ACIMC/C635038",
+    "describe": "-40℃~+85℃ 1 3.75V~6V 4.35V 53uA 550mA Charging IC Lithium Battery Not supported Not supported DFN-8-EP(2x3) Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210172200_Microchip-Tech-MCP73831-3ACI-MC_C635038.pdf"
+   },
+   {
+    "componentCode": "C635040",
+    "componentModelEn": "MCP73831-5ACI/MC",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "DFN-8-EP(2x3)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 1,
+    "canPresaleNumber": 1,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.3611
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.3286
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.309
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 1.2879
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.2879
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.2879
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_microchip-tech-mcp73831-5aci-mc_C635040.html",
+    "urlSuffix": "MicrochipTech-MCP73831_5ACIMC/C635040",
+    "describe": "-40℃~+85℃ 1 3.75V~6V 4.5V DFN-8-EP(2x3) Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210172200_Microchip-Tech-MCP73831-5ACI-MC_C635040.pdf"
+   },
+   {
+    "componentCode": "C623848",
+    "componentModelEn": "MCP73831T-3ACI/MC",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "UFDFN-8-EP(2x3)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.4621
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.4279
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.4051
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 1.3839
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 1.3839
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 1.3839
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery management ics_microchip tech_mcp73831t-3aci/mc_C623848.html",
+    "urlSuffix": "MicrochipTech-MCP73831T_3ACIMC/C623848",
+    "describe": "-40℃~+85℃ 1 3.75V~6V 4.35V 53uA 550mA Charging IC Lithium Battery UFDFN-8-EP(2x3) Battery Management",
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2210180430_Microchip-Tech-MCP73831T-3ACI-MC_C623848.pdf"
+   },
+   {
+    "componentCode": "C623849",
+    "componentModelEn": "MCP73831T-4ADI/MC",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "TDFN-8-EP(2x3)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.7131
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.7131
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.7131
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.2768
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.2671
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.2622
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_microchip-tech-mcp73831t-4adi-mc_C623849.html",
+    "urlSuffix": "MicrochipTech-MCP73831T_4ADIMC/C623849",
+    "describe": "-40℃~+85℃ 1 3.75V~6V 4.4V TDFN-8-EP(2x3) Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210180430_Microchip-Tech-MCP73831T-4ADI-MC_C623849.pdf"
+   },
+   {
+    "componentCode": "C623850",
+    "componentModelEn": "MCP73831T-5ACI/MC",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "TDFN-8-EP(2x3)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.5666
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.4478
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.3957
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.3322
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.3029
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.2866
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery management ics_microchip tech_mcp73831t-5aci/mc_C623850.html",
+    "urlSuffix": "MicrochipTech-MCP73831T_5ACIMC/C623850",
+    "describe": "-40℃~+85℃ 1 3.75V~6V 4.5V TDFN-8-EP(2x3) Battery Management ROHS",
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2210180430_Microchip-Tech-MCP73831T-5ACI-MC_C623850.pdf"
+   },
+   {
+    "componentCode": "C635039",
+    "componentModelEn": "MCP73831-4ADI/MC",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "DFN-8-EP(2x3)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.1589
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.8316
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.6265
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 1.4165
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.3221
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.2813
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_microchip-tech-mcp73831-4adi-mc_C635039.html",
+    "urlSuffix": "MicrochipTech-MCP73831_4ADIMC/C635039",
+    "describe": "-40℃~+85℃ 1 3.75V~6V 4.4V 53uA 550mA Charging IC Lithium Battery DFN-8-EP(2x3) Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210172200_Microchip-Tech-MCP73831-4ADI-MC_C635039.pdf"
+   },
+   {
+    "componentCode": "C635036",
+    "componentModelEn": "MCP73831-2ATI/MC",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "DFN-8-EP(2x3)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 43,
+    "canPresaleNumber": 43,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.0567
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.029
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.0111
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.9932
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.9932
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.9932
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_microchip-tech-mcp73831-2ati-mc_C635036.html",
+    "urlSuffix": "MicrochipTech-MCP73831_2ATIMC/C635036",
+    "describe": "-40℃~+85℃ 1 3.75V~6V 4.2V DFN-8-EP(2x3) Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210172200_Microchip-Tech-MCP73831-2ATI-MC_C635036.pdf"
+   },
+   {
+    "componentCode": "C623847",
+    "componentModelEn": "MCP73831T-2DCI/MC",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "DFN-8-EP(2x3)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 48,
+    "canPresaleNumber": 46,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.1784
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.83
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.6118
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 1.3888
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.2879
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.2439
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_microchip-tech-mcp73831t-2dci-mc_C623847.html",
+    "urlSuffix": "MicrochipTech-MCP73831T_2DCIMC/C623847",
+    "describe": "-40℃~+85℃ 1 3.75V~6V 4.2V 53uA 550mA Charging IC Lithium Battery DFN-8-EP(2x3) Battery Management",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210180430_Microchip-Tech-MCP73831T-2DCI-MC_C623847.pdf"
+   },
+   {
+    "componentCode": "C625599",
+    "componentModelEn": "MCP73831T-4ADI/OT",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.1641
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.9655
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.8564
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.7327
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.679
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.6545
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_microchip-tech-mcp73831t-4adi-ot_C625599.html",
+    "urlSuffix": "MicrochipTech-MCP73831T_4ADIOT/C625599",
+    "describe": "-40℃~+85℃ 1 3.75V~6V 4.4V SOT-23-5 Battery Management ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210180300_Microchip-Tech-MCP73831T-4ADI-OT_C625599.pdf"
+   },
+   {
+    "componentCode": "C42432883",
+    "componentModelEn": "MCP73831T-2ACI/OT-HXY",
+    "componentBrandEn": "HXY MOSFET",
+    "componentSpecificationEn": "SOT-23-5L",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 854,
+    "canPresaleNumber": 814,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.4982
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.4461
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.4185
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.3924
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.3631
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.355
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_hxy-mosfet-mcp73831t-2aci-ot-hxy_C42432883.html",
+    "urlSuffix": "HXYMOSFET-MCP73831T_2ACI_OTHXY/C42432883",
+    "describe": "-40℃~+85℃ 1 200uA 4.25V~6V 4.2V 535mA Charging IC Constant current charging、Constant voltage charging、Trickle charging、Automatic recharge、Charge termination、Programmable charging current、Soft-start、Under-voltage lockout Lithium Battery Not supported Not supported SOT-23-5L Battery Management ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2501061745_HXY-MOSFET-MCP73831T-2ACI-OT-HXY_C42432883.pdf"
+   },
+   {
+    "componentCode": "C42432884",
+    "componentModelEn": "MCP73831T-2ATI/OT-HXY",
+    "componentBrandEn": "HXY MOSFET",
+    "componentSpecificationEn": "SOT-23-5L",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 1,
+    "canPresaleNumber": 1,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.3546
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.1202
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.9916
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.8467
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.7815
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.7522
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_hxy-mosfet-mcp73831t-2ati-ot-hxy_C42432884.html",
+    "urlSuffix": "HXYMOSFET-MCP73831T_2ATI_OTHXY/C42432884",
+    "describe": "-40℃~+85℃ 1 200uA 4.25V~6V 4.2V 535mA Charging IC Constant current charging、Constant voltage charging、Trickle charging、Automatic recharge、Charge termination、Programmable charging current、Soft-start、Under-voltage lockout Lithium Battery Not supported Not supported SOT-23-5L Battery Management ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2501061745_HXY-MOSFET-MCP73831T-2ATI-OT-HXY_C42432884.pdf"
+   },
+   {
+    "componentCode": "C9900033411",
+    "componentModelEn": "MCP73831-4ADI/MC/SOT23-5",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "SOT23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "isBuyComponent": "0",
+    "noBuyReason": "This product is no longer manufactured.",
+    "lcscGoodsUrl": null,
+    "urlSuffix": "5945723-MCP73831_4ADI_MC_SOT235/C9900033411",
+    "describe": "SOT23-5 New Arrivals ROHS",
+    "dataManualUrl": null
+   }
+  ],
+  "BQ25180": [
+   {
+    "componentCode": "C3682423",
+    "componentModelEn": "BQ25180YBGR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-8",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 6741,
+    "canPresaleNumber": 6654,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.804
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.519
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.34
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 1.1576
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.0762
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.0404
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/battery-management_texas-instruments-bq25180ybgr_C3682423.html",
+    "urlSuffix": "TexasInstruments-BQ25180YBGR/C3682423",
+    "describe": "-40℃~+125℃ 1 1A 3.2uA 4.65V 5.5V Charging IC I2C Lithium Battery、LiFePO4 Battery Support 恒流充电、恒压充电、涓流充电、自动再充电、充电终止、可编程充电电流、过放保护、Overcurrent Protection、Short-Circuit  Protection、过压保护 DSBGA-8(1.1x1.6) Battery Management ROHS",
+    "dataManualUrl": "https://www.ti.com/cn/lit/gpn/bq25180"
+   }
+  ],
+  "TPS62840": [
+   {
+    "componentCode": "C2071139",
+    "componentModelEn": "TPS62840YBGR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-6(1x1.5)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 1,
+    "canPresaleNumber": -216,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.1739
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.9753
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.8776
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.6969
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.6383
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.6073
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-tps62840ybgr_C2071139.html",
+    "urlSuffix": "TexasInstruments-TPS62840YBGR/C2071139",
+    "describe": "-40℃~+125℃@(TJ) 1 1.8MHz 1.8V~3.3V 1.8V~6.5V 60nA 750mA Adjustable Buck Built-in Overcurrent Protection、Light load efficient mode、Output discharge、Cycle-by-cycle current limiting Step-down type Yes DSBGA-6(1x1.5) DC-DC Converters ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303012000_Texas-Instruments-TPS62840YBGR_C2071139.pdf"
+   },
+   {
+    "componentCode": "C2071859",
+    "componentModelEn": "TPS62840DLCR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "VSON-8(1.5x2)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": -220,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 4.3014
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 3.7788
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 3.4679
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 3.152
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.815
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.7499
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-tps62840dlcr_C2071859.html",
+    "urlSuffix": "TexasInstruments-TPS62840DLCR/C2071859",
+    "describe": "-40℃~+125℃@(TJ) 1 1.8MHz 1.8V~3.3V 1.8V~6.5V 60nA 750mA Adjustable Buck Built-in Overcurrent Protection、Light load efficient mode、Output discharge、Cycle-by-cycle current limiting Step-down type Yes VSON-8(1.5x2) DC-DC Converters ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2302221230_Texas-Instruments-TPS62840DLCR_C2071859.pdf"
+   }
+  ],
+  "TPS628438": [
+   {
+    "componentCode": "C18197908",
+    "componentModelEn": "TPS628438YKAR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-6(0.6x1)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 21,
+    "canPresaleNumber": 17,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.5008
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 2.2012
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 2.0498
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 1.8447
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.7714
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.7405
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": null,
+    "urlSuffix": "TexasInstruments-TPS628438YKAR/C18197908",
+    "describe": "-40℃~+125℃ 1 1.5MHz 1.8V~3.6V 1.8V~5.5V 275nA 600mA Adjustable Buck Built-in Step-down type Yes DSBGA-6(0.6x1) DC-DC Converters ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C38060243",
+    "componentModelEn": "TPS628438DRLR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-563",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 4471,
+    "canPresaleNumber": 3772,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.1446
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.0111
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.8874
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.7929
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.7555
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.7359
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://lcsc.com/product-detail/voltage-regulators-linear-low-drop-out-ldo-regulators_texas-instruments-tps628438drlr_C38060243.html",
+    "urlSuffix": "TexasInstruments-TPS628438DRLR/C38060243",
+    "describe": "-40℃~+125℃ 1 1.8V~3.6V 275nA 5.5V 600mA Adjustable Positive Under Voltage Lockout、Over Current Protection、Over Temperature Protection、Soft Start、Enable SOT-563 DC-DC Converters ROHS",
+    "dataManualUrl": "https://www.ti.com.cn/cn/lit/gpn/TPS62843"
+   },
+   {
+    "componentCode": "C9900169350",
+    "componentModelEn": "TPS628438DRLR",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "SOT-563-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "isBuyComponent": "0",
+    "noBuyReason": "This product is no longer manufactured.",
+    "lcscGoodsUrl": null,
+    "urlSuffix": "JLCPCBAssembly-TPS628438DRLR/C9900169350",
+    "describe": "SOT-563-6 SMT ROHS",
+    "dataManualUrl": null
+   }
+  ],
+  "TLV62568": [
+   {
+    "componentCode": "C9900146329",
+    "componentModelEn": "TLV62568DRV",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "isBuyComponent": "0",
+    "noBuyReason": "This product is no longer manufactured.",
+    "lcscGoodsUrl": null,
+    "urlSuffix": "JLCPCBAssembly-TLV62568DRV/C9900146329",
+    "describe": "SOT-23-5 New Arrivals ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C163219",
+    "componentModelEn": "TLV62568DBVR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 16408,
+    "canPresaleNumber": 15815,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0746
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.059
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0508
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0442
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0419
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0403
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://lcsc.com/product-detail/DC-DC-Converters_Texas-Instruments-TLV62568DBVR_C163219.html",
+    "urlSuffix": "TexasInstruments-TLV62568DBVR/C163219",
+    "describe": "-40℃~+125℃@(TJ) 1 1.5MHz 1A 2.5V~5.5V 35uA 600mV~5.5V Adjustable Buck Buck Built-in Yes SOT-23-5 DC-DC Converters ROHS",
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/1912111437_Texas-Instruments-TLV62568DBVR_C163219.pdf"
+   },
+   {
+    "componentCode": "C398370",
+    "componentModelEn": "TLV62568DRLR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-563",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 3673,
+    "canPresaleNumber": 3638,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.4347
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.3517
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.3159
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.2719
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.2524
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.241
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-tlv62568drlr_C398370.html",
+    "urlSuffix": "TexasInstruments-TLV62568DRLR/C398370",
+    "describe": "-40℃~+125℃@(TJ) 1 1.5MHz 1A 2.5V~5.5V 35uA 600mV~5.5V Adjustable Buck Buck Built-in Yes SOT-563 DC-DC Converters ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_Texas-Instruments-TLV62568DRLR_C398370.pdf"
+   },
+   {
+    "componentCode": "C139376",
+    "componentModelEn": "TLV62568DRLT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SO-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.8108
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.5601
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 249,
+      "productPrice": 0.4022
+     },
+     {
+      "startNumber": 250,
+      "endNumber": 499,
+      "productPrice": 0.2426
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.1694
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.1384
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-tlv62568drlt_C139376.html",
+    "urlSuffix": "TexasInstruments-TLV62568DRLT/C139376",
+    "describe": "-40℃~+125℃@(TJ) 1 1.5MHz 1A 2.5V~5.5V 600mV~5.5V Adjustable Buck Buck Built-in Yes SO-6 DC-DC Converters ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809072322_Texas-Instruments-TLV62568DRLT_C139376.pdf"
+   },
+   {
+    "componentCode": "C2864104",
+    "componentModelEn": "TLV62568DBVT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1026
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 249,
+      "productPrice": 0.0782
+     },
+     {
+      "startNumber": 250,
+      "endNumber": 499,
+      "productPrice": 0.0619
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.0456
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.0456
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.0456
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-tlv62568dbvt_C2864104.html",
+    "urlSuffix": "TexasInstruments-TLV62568DBVT/C2864104",
+    "describe": "-40℃~+125℃@(TJ) 1 1.5MHz 1A 2.5V~5.5V 600mV~5.5V Adjustable Buck Buck Built-in Yes SOT-23-5 DC-DC Converters ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302212330_Texas-Instruments-TLV62568DBVT_C2864104.pdf"
+   },
+   {
+    "componentCode": "C398368",
+    "componentModelEn": "TLV62568PDRLR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-563",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 6450,
+    "canPresaleNumber": 6020,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2373
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1863
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1614
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1393
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1331
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1295
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-tlv62568pdrlr_C398368.html",
+    "urlSuffix": "TexasInstruments-TLV62568PDRLR/C398368",
+    "describe": "-40℃~+125℃@(TJ) 1 1.5MHz 1A 2.5V~5.5V 35uA 600mV~5.5V Adjustable Buck Buck Built-in Yes SOT-563 DC-DC Converters ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121942_Texas-Instruments-TLV62568PDRLR_C398368.pdf"
+   },
+   {
+    "componentCode": "C398369",
+    "componentModelEn": "TLV62568PDDCR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-23-THIN-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 81,
+    "canPresaleNumber": 76,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.243
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1907
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1653
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1425
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1363
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1326
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-tlv62568pddcr_C398369.html",
+    "urlSuffix": "TexasInstruments-TLV62568PDDCR/C398369",
+    "describe": "-40℃~+125℃@(TJ) 1 1.5MHz 1A 2.5V~5.5V 35uA 600mV~5.5V Adjustable Buck Buck Built-in Yes SOT-23-THIN-6 DC-DC Converters ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Texas-Instruments-TLV62568PDDCR_C398369.pdf"
+   },
+   {
+    "componentCode": "C398372",
+    "componentModelEn": "TLV62568ADRLR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-563",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 66,
+    "canPresaleNumber": -82,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2343
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1933
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1757
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1537
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.144
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1381
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-tlv62568adrlr_C398372.html",
+    "urlSuffix": "TexasInstruments-TLV62568ADRLR/C398372",
+    "describe": "-40℃~+125℃@(TJ) 1 1.5MHz 1A 2.5V~5.5V 600mV~5.5V Adjustable Buck Buck Built-in Yes SOT-563 DC-DC Converters ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2009141633_Texas-Instruments-TLV62568ADRLR_C398372.pdf"
+   },
+   {
+    "componentCode": "C2071019",
+    "componentModelEn": "TLV62568PDDCT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "TSOT-23-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.1417
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.1383
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.1358
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 0.1336
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 0.1336
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 0.1336
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-tlv62568pddct_C2071019.html",
+    "urlSuffix": "TexasInstruments-TLV62568PDDCT/C2071019",
+    "describe": "-40℃~+125℃@(TJ) 1 1.5MHz 1A 2.5V~5.5V 35uA 600mV~5.5V Adjustable Buck Buck Built-in Yes TSOT-23-6 DC-DC Converters ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303012000_Texas-Instruments-TLV62568PDDCT_C2071019.pdf"
+   },
+   {
+    "componentCode": "C2071481",
+    "componentModelEn": "TLV62568ADRLT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-563",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.3312
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.3312
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 249,
+      "productPrice": 0.3312
+     },
+     {
+      "startNumber": 250,
+      "endNumber": 499,
+      "productPrice": 0.1282
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.1238
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.1215
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-tlv62568adrlt_C2071481.html",
+    "urlSuffix": "TexasInstruments-TLV62568ADRLT/C2071481",
+    "describe": "-40℃~+125℃@(TJ) 1 1.5MHz 1A 2.5V~5.5V 600mV~5.5V Adjustable Buck Buck Built-in Yes SOT-563 DC-DC Converters ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303011930_Texas-Instruments-TLV62568ADRLT_C2071481.pdf"
+   },
+   {
+    "componentCode": "C2071727",
+    "componentModelEn": "TLV62568PDRLT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-563-6",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.1332
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 1.1332
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 249,
+      "productPrice": 1.1332
+     },
+     {
+      "startNumber": 250,
+      "endNumber": 499,
+      "productPrice": 0.438
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4234
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.4152
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-tlv62568pdrlt_C2071727.html",
+    "urlSuffix": "TexasInstruments-TLV62568PDRLT/C2071727",
+    "describe": "-40℃~+125℃@(TJ) 1 1.5MHz 1A 2.5V~5.5V 600mV~5.5V Adjustable Buck Buck Built-in Yes SOT-563-6 DC-DC Converters ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302221230_Texas-Instruments-TLV62568PDRLT_C2071727.pdf"
+   },
+   {
+    "componentCode": "C398371",
+    "componentModelEn": "TLV62568APDRLR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-563",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 458,
+    "canPresaleNumber": 456,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2099
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1729
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1487
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.129
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.12
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1148
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-tlv62568apdrlr_C398371.html",
+    "urlSuffix": "TexasInstruments-TLV62568APDRLR/C398371",
+    "describe": "-40℃~+125℃@(TJ) 1 1.5MHz 1A 2.5V~5.5V 600mV~5.5V Adjustable Buck Buck Built-in Yes SOT-563 DC-DC Converters ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Texas-Instruments-TLV62568APDRLR_C398371.pdf"
+   },
+   {
+    "componentCode": "C2071896",
+    "componentModelEn": "TLV62568APDRLT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "SOT-563",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 230,
+    "canPresaleNumber": 230,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.9281
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.7408
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 249,
+      "productPrice": 0.6464
+     },
+     {
+      "startNumber": 250,
+      "endNumber": 499,
+      "productPrice": 0.552
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4966
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.4673
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-tlv62568apdrlt_C2071896.html",
+    "urlSuffix": "TexasInstruments-TLV62568APDRLT/C2071896",
+    "describe": "-40℃~+125℃@(TJ) 1 1.5MHz 1A 2.5V~5.5V 600mV~5.5V Adjustable Buck Buck Built-in Yes SOT-563 DC-DC Converters ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302221230_Texas-Instruments-TLV62568APDRLT_C2071896.pdf"
+   },
+   {
+    "componentCode": "C49208504",
+    "componentModelEn": "MSTLV62568DBVR",
+    "componentBrandEn": "MSKSEMI",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 1392,
+    "canPresaleNumber": 1391,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1267
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0994
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0857
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0754
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0673
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0632
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": null,
+    "urlSuffix": "MSKSEMI-MSTLV62568DBVR/C49208504",
+    "describe": "-40℃~+85℃@(TA) 2.6V~5.5V 2A 2MHz 80uA Adjustable Buck Buck Built-in Yes SOT-23-5 DC-DC Converters ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C52205266",
+    "componentModelEn": "TLV62568DBVR-TP",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOT-23-5",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 1437,
+    "canPresaleNumber": 1437,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0806
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0635
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0549
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0484
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0434
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0408
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": null,
+    "urlSuffix": "TECHPUBLIC-TLV62568DBVRTP/C52205266",
+    "describe": "-40℃~+85℃ 1 1.5A 1.5MHz 2.5V~6V 40uA Adjustable Buck Built-in Overcurrent Protection、Light load efficient mode、Cable compensation Step-down type Yes SOT-23-5 DC-DC Converters ROHS",
+    "dataManualUrl": null
+   }
+  ],
+  "TPS22916": [
+   {
+    "componentCode": "C2150095",
+    "componentModelEn": "TPS22916BYFPR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4(0.7x0.7)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 10,
+    "canPresaleNumber": 4,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1701
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1303
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1134
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.092
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0826
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0769
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/power-distribution-switches_texas-instruments-tps22916byfpr_C2150095.html",
+    "urlSuffix": "TexasInstruments-TPS22916BYFPR/C2150095",
+    "describe": "-40℃~+85℃ 1 1V~5.5V 60mΩ Active High Load Switch DSBGA-4(0.7x0.7) Power Distribution Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302221230_Texas-Instruments-TPS22916BYFPR_C2150095.pdf"
+   },
+   {
+    "componentCode": "C2680319",
+    "componentModelEn": "TPS22916CYFPR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4(0.7x0.7)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 27,
+    "canPresaleNumber": -25,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3957
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.3143
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2785
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.2296
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.2101
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.197
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/power-distribution-switches_texas-instruments-tps22916cyfpr_C2680319.html",
+    "urlSuffix": "TexasInstruments-TPS22916CYFPR/C2680319",
+    "describe": "-40℃~+85℃ 1 1V~5.5V 2A 60mΩ Active High Load Switch Output discharge function、Soft-start、Reverse current blocking DSBGA-4(0.7x0.7) Power Distribution Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303011100_Texas-Instruments-TPS22916CYFPR_C2680319.pdf"
+   },
+   {
+    "componentCode": "C2680360",
+    "componentModelEn": "TPS22916BYFPT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4(0.7x0.7)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 53,
+    "canPresaleNumber": 52,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.6493
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.4702
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 249,
+      "productPrice": 1.3432
+     },
+     {
+      "startNumber": 250,
+      "endNumber": 499,
+      "productPrice": 1.2276
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.1739
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.1511
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/power-distribution-switches_texas-instruments-tps22916byfpt_C2680360.html",
+    "urlSuffix": "TexasInstruments-TPS22916BYFPT/C2680360",
+    "describe": "-40℃~+85℃ 1 1V~5.5V 2A 60mΩ Active High Load Switch Output discharge function、Soft-start、Reverse current blocking DSBGA-4(0.7x0.7) Power Distribution Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220830_Texas-Instruments-TPS22916BYFPT_C2680360.pdf"
+   },
+   {
+    "componentCode": "C2680456",
+    "componentModelEn": "TPS22916CYFPT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4(0.7x0.7)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 1,
+    "canPresaleNumber": -5,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2863
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 249,
+      "productPrice": 0.2229
+     },
+     {
+      "startNumber": 250,
+      "endNumber": 499,
+      "productPrice": 0.1959
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.162
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.1471
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.1379
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/power-distribution-switches_texas-instruments-tps22916cyfpt_C2680456.html",
+    "urlSuffix": "TexasInstruments-TPS22916CYFPT/C2680456",
+    "describe": "-40℃~+85℃ 1 1V~5.5V 2A 60mΩ Active High Load Switch Output discharge function、Soft-start、Reverse current blocking DSBGA-4(0.7x0.7) Power Distribution Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303011100_Texas-Instruments-TPS22916CYFPT_C2680456.pdf"
+   },
+   {
+    "componentCode": "C2655476",
+    "componentModelEn": "TPS22916CNYFPR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4(0.7x0.7)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 2975,
+    "canPresaleNumber": 1577,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.6822
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.5731
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.5178
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.4624
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4299
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.4136
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/power-distribution-switches_texas-instruments-tps22916cnyfpr_C2655476.html",
+    "urlSuffix": "TexasInstruments-TPS22916CNYFPR/C2655476",
+    "describe": "-40℃~+85℃ 1 1V~5.5V 2A 60mΩ Active High Load Switch DSBGA-4(0.7x0.7) Power Distribution Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302221030_Texas-Instruments-TPS22916CNYFPR_C2655476.pdf"
+   },
+   {
+    "componentCode": "C3230033",
+    "componentModelEn": "TPS22916BLYFPR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 727,
+    "canPresaleNumber": 723,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.4608
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.3615
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.3126
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.2703
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.2589
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.2508
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/power-distribution-switches_texas-instruments-tps22916blyfpr_C3230033.html",
+    "urlSuffix": "TexasInstruments-TPS22916BLYFPR/C3230033",
+    "describe": "-40℃~+85℃ 1 1V~5.5V 2A 60mΩ Active Low Load Switch DSBGA-4 Power Distribution Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220500_Texas-Instruments-TPS22916BLYFPR_C3230033.pdf"
+   },
+   {
+    "componentCode": "C3230035",
+    "componentModelEn": "TPS22916CNLYFPR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 3288,
+    "canPresaleNumber": 3282,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.4901
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.3957
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.3566
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.3061
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.2833
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.2703
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/power-distribution-switches_texas-instruments-tps22916cnlyfpr_C3230035.html",
+    "urlSuffix": "TexasInstruments-TPS22916CNLYFPR/C3230035",
+    "describe": "-40℃~+85℃ 1 1V~5.5V 2A 60mΩ Active Low Load Switch DSBGA-4 Power Distribution Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302282200_Texas-Instruments-TPS22916CNLYFPR_C3230035.pdf"
+   },
+   {
+    "componentCode": "C2149791",
+    "componentModelEn": "TPS22916CLYFPR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4(0.7x0.7)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.2345
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.2296
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.2264
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 0.2231
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 0.2231
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 0.2231
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/power-distribution-switches_texas-instruments-tps22916clyfpr_C2149791.html",
+    "urlSuffix": "TexasInstruments-TPS22916CLYFPR/C2149791",
+    "describe": "-40℃~+85℃ 1 1V~5.5V 60mΩ Active Low Load Switch DSBGA-4(0.7x0.7) Power Distribution Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121700_Texas-Instruments-TPS22916CLYFPR_C2149791.pdf"
+   },
+   {
+    "componentCode": "C2150097",
+    "componentModelEn": "TPS22916CLYFPT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4(0.7x0.7)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.3123
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 1.3123
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 249,
+      "productPrice": 1.3123
+     },
+     {
+      "startNumber": 250,
+      "endNumber": 499,
+      "productPrice": 0.508
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4901
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.482
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/power-distribution-switches_texas-instruments-tps22916clyfpt_C2150097.html",
+    "urlSuffix": "TexasInstruments-TPS22916CLYFPT/C2150097",
+    "describe": "-40℃~+85℃ 1 1V~5.5V 60mΩ Active Low Load Switch DSBGA-4(0.7x0.7) Power Distribution Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303011900_Texas-Instruments-TPS22916CLYFPT_C2150097.pdf"
+   },
+   {
+    "componentCode": "C2872294",
+    "componentModelEn": "TPS22916CNYFPT",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.635
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.635
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 249,
+      "productPrice": 0.635
+     },
+     {
+      "startNumber": 250,
+      "endNumber": 499,
+      "productPrice": 0.2459
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.2377
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.2329
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/power-distribution-switches_texas-instruments-tps22916cnyfpt_C2872294.html",
+    "urlSuffix": "TexasInstruments-TPS22916CNYFPT/C2872294",
+    "describe": "-40℃~+85℃ 1 1V~5.5V 200mΩ 2A Active High Load Switch DSBGA-4 Power Distribution Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2302220030_Texas-Instruments-TPS22916CNYFPT_C2872294.pdf"
+   }
+  ],
+  "MMICT390200012": [
+   {
+    "componentCode": "C3171752",
+    "componentModelEn": "MMICT390200012",
+    "componentBrandEn": "TDK InvenSense",
+    "componentSpecificationEn": "LGA-5(3.5x2.7)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 4650,
+    "canPresaleNumber": 4093,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.5532
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.2895
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.1446
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.9818
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.9085
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.876
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/mems-microphones_tdk-invensense-mmict390200012_C3171752.html",
+    "urlSuffix": "TDKInvenSense-MMICT390200012/C3171752",
+    "describe": "-32dB -40℃~+85℃ 0.98mm 1.65V~3.63V 2.65mm 3.5mm 64dB 650uA Omnidirectional Omnidirectional pickup LGA-5(3.5x2.7) MEMS Microphones ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401291125_TDK-InvenSense-MMICT390200012_C3171752.pdf"
+   }
+  ],
+  "MDBT53": [
+   {
+    "componentCode": "C9900285023",
+    "componentModelEn": "mdbt53",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "LGA-65",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "isBuyComponent": "0",
+    "noBuyReason": "This product is no longer manufactured.",
+    "lcscGoodsUrl": null,
+    "urlSuffix": "JLCPCBAssembly-mdbt53/C9900285023",
+    "describe": "LGA-65 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C5355663",
+    "componentModelEn": "MDBT53-1M",
+    "componentBrandEn": "RAYTAC",
+    "componentSpecificationEn": "LGA-65",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": -3,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 14.9279
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 14.5697
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 14.5697
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 14.5697
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 14.5697
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 14.5697
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/bluetooth-modules_raytac-mdbt53-1m_C5355663.html",
+    "urlSuffix": "RAYTAC-MDBT531M/C5355663",
+    "describe": "-40℃~+105℃ -98dBm 1.7V~5.5V 240m 3dBm 5.1mA、11.3mA 6.7mA Bluetooth 5.2 Encryption function、Mesh networking GPIO、PWM、SPI、UART、USB、I2C、DMA nRF5340 LGA-65 Bluetooth Modules ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411271956_RAYTAC-MDBT53-1M_C5355663.pdf"
+   },
+   {
+    "componentCode": "C5768063",
+    "componentModelEn": "MDBT53-U1M",
+    "componentBrandEn": "RAYTAC",
+    "componentSpecificationEn": "SMD-65P",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 24.1705
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 24.1705
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 24.1705
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 9.6448
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 9.3224
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 9.1629
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://lcsc.com/product-detail/bluetooth-modules_raytac-mdbt53-u1m_C5768063.html",
+    "urlSuffix": "RAYTAC-MDBT53U1M/C5768063",
+    "describe": "Encryption function、Mesh networking SMD-65P Bluetooth Modules ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411220521_RAYTAC-MDBT53-U1M_C5768063.pdf"
+   },
+   {
+    "componentCode": "C5796572",
+    "componentModelEn": "MDBT53-P1M",
+    "componentBrandEn": "RAYTAC",
+    "componentSpecificationEn": "SMD-65P",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 9.8451
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 9.609
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 9.609
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 9.609
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 9.609
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 9.609
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/bluetooth-modules_raytac-mdbt53-p1m_C5796572.html",
+    "urlSuffix": "RAYTAC-MDBT53P1M/C5796572",
+    "describe": "Encryption function、Mesh networking SMD-65P Bluetooth Modules ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401161718_RAYTAC-MDBT53-P1M_C5796572.pdf"
+   },
+   {
+    "componentCode": "C6300378",
+    "componentModelEn": "MDBT53V-1M",
+    "componentBrandEn": "RAYTAC",
+    "componentSpecificationEn": "SMD-39P",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 24.2894
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 24.2894
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 24.2894
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 9.692
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 9.692
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 9.692
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://lcsc.com/product-detail/bluetooth-modules_raytac-mdbt53v-1m_C6300378.html",
+    "urlSuffix": "RAYTAC-MDBT53V1M/C6300378",
+    "describe": "Encryption function、Mesh networking SMD-39P Bluetooth Modules ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411272203_RAYTAC-MDBT53V-1M_C6300378.pdf"
+   },
+   {
+    "componentCode": "C48945897",
+    "componentModelEn": "MDBT531MND",
+    "componentBrandEn": "RAYTAC",
+    "componentSpecificationEn": "SMD",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": null,
+    "urlSuffix": "RAYTAC-MDBT531MND/C48945897",
+    "describe": "SMD SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C5670193",
+    "componentModelEn": "MDBT53V-P1M",
+    "componentBrandEn": "RAYTAC",
+    "componentSpecificationEn": "SMD-39P",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 26.668
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 26.668
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 26.668
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 10.6412
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 10.6412
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 10.6412
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/bluetooth-modules_raytac-mdbt53v-p1m_C5670193.html",
+    "urlSuffix": "RAYTAC-MDBT53VP1M/C5670193",
+    "describe": "Encryption function、Mesh networking SMD-39P Bluetooth Modules ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411272203_RAYTAC-MDBT53V-P1M_C5670193.pdf"
+   },
+   {
+    "componentCode": "C17421132",
+    "componentModelEn": "MDBT53V-DB-40",
+    "componentBrandEn": "RAYTAC",
+    "componentSpecificationEn": "-",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 51.6379
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 51.6379
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 51.6379
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 20.6034
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 20.6034
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 20.6034
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/bluetooth-modules_raytac-mdbt53v-db-40_C17421132.html",
+    "urlSuffix": "RAYTAC-MDBT53V_DB40/C17421132",
+    "describe": "Encryption function、Mesh networking - Bluetooth Modules ROHS",
+    "dataManualUrl": ""
+   },
+   {
+    "componentCode": "C17626490",
+    "componentModelEn": "MDBT53-DB-U40",
+    "componentBrandEn": "RAYTAC",
+    "componentSpecificationEn": "-",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 51.6379
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 51.6379
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 51.6379
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 20.6034
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 20.6034
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 20.6034
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/modules_raytac-mdbt53-db-u40_C17626490.html",
+    "urlSuffix": "RAYTAC-MDBT53_DBU40/C17626490",
+    "describe": "Sleep wake-up function - Modules ROHS",
+    "dataManualUrl": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,1128 @@
+{
+ "queried_at": "2026-12-20T22:02:14+0900",
+ "results": {
+  "TPS22916CYFPR": [
+   {
+    "componentCode": "C2680319",
+    "componentModelEn": "TPS22916CYFPR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4(0.7x0.7)",
+    "componentLibraryType": "expand",
+    "stockCount": 27,
+    "canPresaleNumber": -25,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3957
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.3143
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2785
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.2296
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.2101
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.197
+     }
+    ],
+    "describe": "-40℃~+85℃ 1 1V~5.5V 2A 60mΩ Active High Load Switch Output discharge function、Soft-start、Reverse current blocking DSBGA-4(0.7x0.7) Power Distribution Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303011100_Texas-Instruments-TPS22916CYFPR_C2680319.pdf"
+   }
+  ],
+  "ESD9B6.0ST5G": [],
+  "ESD 0402 6V unidirectional TVS": [
+   {
+    "componentCode": "C3713993",
+    "componentModelEn": "TVS505/TR",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "Plugin",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 16.53
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 16.53
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 16.53
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 6.3968
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 6.1721
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 6.0614
+     }
+    ],
+    "describe": "500W 53.7A@8/20us 5V 6V 9.3V TVS Unidirectional 插件 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": ""
+   },
+   {
+    "componentCode": "C5311022",
+    "componentModelEn": "TPTVS0593D3",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "DFN2x2-3",
+    "componentLibraryType": "expand",
+    "stockCount": 6054,
+    "canPresaleNumber": 6051,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0925
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0811
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0754
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0712
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0624
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0606
+     }
+    ],
+    "describe": "-55℃~+125℃ 1 1uA 21V 280A 5.8kW 5V 6V 800pF ESD IEC 61000-4-2 Unidirectional DFN2x2-3 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2301061009_TECH-PUBLIC-TPTVS0593D3_C5311022.pdf"
+   },
+   {
+    "componentCode": "C18723426",
+    "componentModelEn": "PTVS6V0S1UR",
+    "componentBrandEn": "FUXINSEMI",
+    "componentSpecificationEn": "SOD-123",
+    "componentLibraryType": "expand",
+    "stockCount": 10393,
+    "canPresaleNumber": 10324,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0473
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0378
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0333
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0287
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0259
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0245
+     }
+    ],
+    "describe": "-55℃~+150℃ 38.8A@10/1000us 400W@10/1000us 500uA 6V 7V 9.2V IEC 61000-4-2 Single-channel TVS Unidirectional SOD-123 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401151102_FUXINSEMI-PTVS6V0S1UR_C18723426.pdf"
+   },
+   {
+    "componentCode": "C49207148",
+    "componentModelEn": "TVS6.0SMBP6",
+    "componentBrandEn": "SSGSEMI",
+    "componentSpecificationEn": "SMB",
+    "componentLibraryType": "expand",
+    "stockCount": 2901,
+    "canPresaleNumber": 2898,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0769
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0613
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0535
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0476
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0429
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0406
+     }
+    ],
+    "describe": "-55℃~+150℃ 10.3V 58.3A 600W@10/1000us 6V 7.37V 800uA Single-channel TVS Unidirectional SMB ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C3708052",
+    "componentModelEn": "TVS305SME3",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "插件,D2xL3.9mm",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 25.7026
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 25.7026
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 25.7026
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 9.9476
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 9.5976
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 9.425
+     }
+    ],
+    "describe": "-65℃~+175℃ 150W 17A 50uA 5V 6V 8.7V TVS Unidirectional 插件,D2xL3.9mm ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": ""
+   },
+   {
+    "componentCode": "C2922753",
+    "componentModelEn": "KPTVS6V0S1UR",
+    "componentBrandEn": "KUU",
+    "componentSpecificationEn": "SOD-123FL",
+    "componentLibraryType": "expand",
+    "stockCount": 7270,
+    "canPresaleNumber": 7222,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.037
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0292
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0248
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0209
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0186
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0175
+     }
+    ],
+    "describe": "-55℃~+150℃ 1 10.3V 19.4A 200W 400uA 6V 7.37V TVS Unidirectional SOD-123FL ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2111221930_KUU-KPTVS6V0S1UR_C2922753.pdf"
+   },
+   {
+    "componentCode": "C5186024",
+    "componentModelEn": "PTVSHC2EN5VU",
+    "componentBrandEn": "Slkor(SLKORMICRO Elec.)",
+    "componentSpecificationEn": "DFN1610-2L",
+    "componentLibraryType": "expand",
+    "stockCount": 125,
+    "canPresaleNumber": 118,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.06
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0476
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0412
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0344
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0307
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0289
+     }
+    ],
+    "describe": "1 1.8kW 1uA 6.5V 6V ESD Unidirectional DFN1610-2L ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210091830_Slkor-SLKORMICRO-Elec--PTVSHC2EN5VU_C5186024.pdf"
+   },
+   {
+    "componentCode": "C22435112",
+    "componentModelEn": "PTVSHC2EN5VU",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "DFN1610-2",
+    "componentLibraryType": "expand",
+    "stockCount": 690,
+    "canPresaleNumber": 685,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0746
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.059
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0512
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0453
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0408
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0383
+     }
+    ],
+    "describe": "-55℃~+125℃ 1.2kW@8/20us 110A@8/20us 11V 1uA 400pF 5V 6V IEC 61000-4-2、IEC 61000-4-5 Single-channel TVS Unidirectional DFN1610-2 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2405210914_TECH-PUBLIC-PTVSHC2EN5VU_C22435112.pdf"
+   },
+   {
+    "componentCode": "C49207040",
+    "componentModelEn": "TVS6.0SMAP4",
+    "componentBrandEn": "SSGSEMI",
+    "componentSpecificationEn": "SMA",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.0798
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.0798
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.0798
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.0318
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.0308
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0303
+     }
+    ],
+    "describe": "-55℃~+150℃ 1 10.3V 38.8A 400W@10/1000us 6V 7.37V 800uA TVS Unidirectional SMA ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C19077980",
+    "componentModelEn": "BNPTVS6V0S1UR",
+    "componentBrandEn": "BORN",
+    "componentSpecificationEn": "SOD-123FL",
+    "componentLibraryType": "expand",
+    "stockCount": 3135,
+    "canPresaleNumber": 3135,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0541
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0429
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0372
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0329
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0295
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0277
+     }
+    ],
+    "describe": "1 15V 180A@8/20us 2.7kW@8/20us 2.9nF 50uA 6.4V 6V IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 TVS Unidirectional SOD-123FL ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2310241354_BORN-BNPTVS6V0S1UR_C19077980.pdf"
+   },
+   {
+    "componentCode": "C42416227",
+    "componentModelEn": "CTLTVS5-4-HXY",
+    "componentBrandEn": "HXY MOSFET",
+    "componentSpecificationEn": "DFN2510-10L",
+    "componentLibraryType": "expand",
+    "stockCount": 5,
+    "canPresaleNumber": 5,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2438
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1913
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.169
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.141
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1285
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.121
+     }
+    ],
+    "describe": "-55℃~+125℃ 0.5pF 150W 1uA 4A 5V 6V 8.5V ESD Four channels IEC 61000-4-2、IEC 61000-4-5 Unidirectional DFN2510-10L ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2412181730_HXY-MOSFET-CTLTVS5-4-HXY_C42416227.pdf"
+   },
+   {
+    "componentCode": "C20236203",
+    "componentModelEn": "PTVS6V0P1UP-QX",
+    "componentBrandEn": "Nexperia",
+    "componentSpecificationEn": "SOD-128",
+    "componentLibraryType": "expand",
+    "stockCount": 124,
+    "canPresaleNumber": 124,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.4698
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 2.097
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.8626
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 1.6216
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 1.5142
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 1.467
+     }
+    ],
+    "describe": "-55℃~+150℃ 10.3V 400uA 58.3A@10/1000us 600W 6V 7.02V Single-channel TVS Unidirectional SOD-128 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2401240906_Nexperia-PTVS6V0P1UP-QX_C20236203.pdf"
+   },
+   {
+    "componentCode": "C30602438",
+    "componentModelEn": "PTVS3V3S1UR-MS",
+    "componentBrandEn": "MSKSEMI",
+    "componentSpecificationEn": "SOD-123W",
+    "componentLibraryType": "expand",
+    "stockCount": 2223,
+    "canPresaleNumber": 2193,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0994
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0798
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0701
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0627
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0482
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0453
+     }
+    ],
+    "describe": "-55℃~+125℃ 200uA 3.3V 400W@10/1000us 50A@10/1000us 6V 8V Single-channel TVS Unidirectional SOD-123W ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2408090957_MSKSEMI-PTVS3V3S1UR-MS_C30602438.pdf"
+   },
+   {
+    "componentCode": "C42435894",
+    "componentModelEn": "PTVS3V3S1UR-FS",
+    "componentBrandEn": "FUXINSEMI",
+    "componentSpecificationEn": "SOD-123",
+    "componentLibraryType": "expand",
+    "stockCount": 669,
+    "canPresaleNumber": 664,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.072
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0572
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0497
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0442
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0375
+     }
+    ],
+    "describe": "1 3.3V 400W@10/1000us 47A 500uA 6V 8.5V IEC 61000-4-2 TVS Unidirectional SOD-123 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C49207260",
+    "componentModelEn": "TVS6.0SMCP15",
+    "componentBrandEn": "SSGSEMI",
+    "componentSpecificationEn": "SMC",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.2741
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.2741
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.2741
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.1095
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.1057
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.1039
+     }
+    ],
+    "describe": "-65℃~+150℃ 1 1.5kW@10/1000us 10.3V 145.7A@10/1000us 6V 7.37V 800uA TVS Unidirectional SMC ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C49207372",
+    "componentModelEn": "TVS6.0SMCP30",
+    "componentBrandEn": "SSGSEMI",
+    "componentSpecificationEn": "SMC",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.3986
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.3986
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.3986
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.1591
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.1537
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.1511
+     }
+    ],
+    "describe": "-55℃~+150℃ 1 10.3V 291.3A 3kW@10/1000us 6V 7.37V 800uA TVS Unidirectional SMC ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C294622",
+    "componentModelEn": "PTVS6V0S1UR,115",
+    "componentBrandEn": "Nexperia",
+    "componentSpecificationEn": "SOD-123W",
+    "componentLibraryType": "expand",
+    "stockCount": 2443,
+    "canPresaleNumber": 2404,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3418
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.268
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2363
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.1969
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.1793
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.1687
+     }
+    ],
+    "describe": "10.3V 38.8A 400W 5uA 6.67V 6V IEC 61000-4-2 Single-channel TVS Unidirectional SOD-123W ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Nexperia-PTVS6V0S1UR-115_C294622.pdf"
+   },
+   {
+    "componentCode": "C3707856",
+    "componentModelEn": "TVS505SME3/TR",
+    "componentBrandEn": "Microchip Tech",
+    "componentSpecificationEn": "Plugin",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 18.5048
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 18.5048
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 18.5048
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 7.162
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 6.9096
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 6.7859
+     }
+    ],
+    "describe": "500W 53.7A 5V 6V 9.3V TVS Unidirectional 插件 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": ""
+   },
+   {
+    "componentCode": "C553460",
+    "componentModelEn": "PTVS6V0S1UTR,115",
+    "componentBrandEn": "Nexperia",
+    "componentSpecificationEn": "SOD-123W",
+    "componentLibraryType": "expand",
+    "stockCount": 802,
+    "canPresaleNumber": 798,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.5259
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.4103
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.3615
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.2996
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.2719
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.2557
+     }
+    ],
+    "describe": "-55℃~+185℃ 10.3V 38.8A 400W 400uA 6.67V 6V IEC 61000-4-2 Single-channel TVS Unidirectional SOD-123W ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2006111314_Nexperia-PTVS6V0S1UTR-115_C553460.pdf"
+   },
+   {
+    "componentCode": "C462970",
+    "componentModelEn": "TVS8501V5MUT5G",
+    "componentBrandEn": "onsemi",
+    "componentSpecificationEn": "UDFN-2(1x1.6)",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.0876
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.8857
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.7848
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.6855
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.6252
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.5943
+     }
+    ],
+    "describe": "-65℃~+150℃ 100nA 11.5V 16pF 5V 6V 70A@8/20us IEC 61000-4-2、IEC 61000-4-5 Single-channel TVS Unidirectional UDFN-2(1x1.6) ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/1912271631_onsemi-TVS8501V5MUT5G_C462970.pdf"
+   },
+   {
+    "componentCode": "C2444027",
+    "componentModelEn": "PTVS6V0S1UR/8X",
+    "componentBrandEn": "Nexperia",
+    "componentSpecificationEn": "SOD-123W",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.0935
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.0743
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.0647
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.0575
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.0575
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0575
+     }
+    ],
+    "describe": "38.8V 400W@10/1000us 400uA 43.8A@10/1000us 6V 7.02V IEC 61000-4-2 Single-channel TVS Unidirectional SOD-123W ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2304140030_Nexperia-PTVS6V0S1UR-8X_C2444027.pdf"
+   },
+   {
+    "componentCode": "C553458",
+    "componentModelEn": "PTVS6V0P1UP,115",
+    "componentBrandEn": "Nexperia",
+    "componentSpecificationEn": "SOD-128",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.578
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.4673
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.4136
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.3582
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.3582
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.3582
+     }
+    ],
+    "describe": "-55℃~+150℃ 10.3V 58.3A 5uA 6.67V 600W 6V IEC 61000-4-2 Single-channel TVS Unidirectional SOD-128 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Nexperia-PTVS6V0P1UP-115_C553458.pdf"
+   },
+   {
+    "componentCode": "C20236204",
+    "componentModelEn": "PTVS6V0P1UTP-QX",
+    "componentBrandEn": "Nexperia",
+    "componentSpecificationEn": "SOD-128",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.3444
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.3444
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.3444
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.1375
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.1329
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.1306
+     }
+    ],
+    "describe": "10.3V 58.3A@10/1000us 5uA 600W@10/1000us 6V 7.02V IEC 61000-4-2 TVS Unidirectional SOD-128 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2401240906_Nexperia-PTVS6V0P1UTP-QX_C20236204.pdf"
+   },
+   {
+    "componentCode": "C20236205",
+    "componentModelEn": "PTVS6V0S1UTR-QX",
+    "componentBrandEn": "Nexperia",
+    "componentSpecificationEn": "SOD-123W",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.2646
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.2646
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.2646
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.1057
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.1021
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.1003
+     }
+    ],
+    "describe": "-55℃~+185℃ 1 400W 400uA 6V 7.02V TVS Unidirectional SOD-123W ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2401240906_Nexperia-PTVS6V0S1UTR-QX_C20236205.pdf"
+   },
+   {
+    "componentCode": "C553459",
+    "componentModelEn": "PTVS6V0P1UTP,115",
+    "componentBrandEn": "Nexperia",
+    "componentSpecificationEn": "SOD-128",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.1495
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.0371
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.9818
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.9264
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.8776
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.8613
+     }
+    ],
+    "describe": "10.3V 400uA 58.3A 6.67V 600W 6V IEC 61000-4-2 Single-channel TVS Unidirectional SOD-128 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Nexperia-PTVS6V0P1UTP-115_C553459.pdf"
+   }
+  ]
+ }
+}

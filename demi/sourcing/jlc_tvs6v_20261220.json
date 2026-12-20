@@ -1,0 +1,5340 @@
+{
+ "queried_at": "2026-12-20T22:15:07+0900",
+ "results": {
+  "ESD SOD-923 6V": [
+   {
+    "componentCode": "C20930",
+    "componentModelEn": "RLSD92A051C",
+    "componentBrandEn": "RUILON(Shenzhen Ruilongyuan Elec)",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 2600,
+    "canPresaleNumber": 2594,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0528
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0427
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0377
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0338
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 7999,
+      "productPrice": 0.0264
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": -1,
+      "productPrice": 0.025
+     }
+    ],
+    "describe": "13.5pF 1uA 5V 6V 7A@8/20us 9V Bidirectional ESD IEC 61000-4-2 SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2309271415_RUILON-Shenzhen-Ruilongyuan-Elec-RLSD92A051C_C20930.pdf"
+   },
+   {
+    "componentCode": "C110701",
+    "componentModelEn": "PESDNC9D3V3U",
+    "componentBrandEn": "Shanghai Prisemi Elec",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 11,
+    "canPresaleNumber": 10,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0268
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0211
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0178
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 7999,
+      "productPrice": 0.0159
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 15999,
+      "productPrice": 0.0159
+     },
+     {
+      "startNumber": 16000,
+      "endNumber": -1,
+      "productPrice": 0.0159
+     }
+    ],
+    "describe": "1 1uA 3.3V 37pF 60W@8/20us 6V 7A 9.5V ESD IEC 61000-4-2、IEC 61000-4-4 Unidirectional SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1808011856_Shanghai-Prisemi-Elec-PESDNC9D3V3U_C110701.pdf"
+   },
+   {
+    "componentCode": "C151980",
+    "componentModelEn": "BSD9C051V",
+    "componentBrandEn": "BORN",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 4317,
+    "canPresaleNumber": 4211,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0298
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0235
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0199
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 7999,
+      "productPrice": 0.0178
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 15999,
+      "productPrice": 0.0159
+     },
+     {
+      "startNumber": 16000,
+      "endNumber": -1,
+      "productPrice": 0.0149
+     }
+    ],
+    "describe": "100W@8/20us 15V 15pF 1uA 5A@8/20us 5V 6V Bidirectional IEC 61000-4-2、IEC 61000-4-4 Single-channel TVS SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809211322_BORN-BSD9C051V_C151980.pdf"
+   },
+   {
+    "componentCode": "C384849",
+    "componentModelEn": "ESD9D5C",
+    "componentBrandEn": "Leiditech",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 4999,
+    "canPresaleNumber": 4991,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0421
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0341
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0302
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0272
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 7999,
+      "productPrice": 0.0227
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": -1,
+      "productPrice": 0.0215
+     }
+    ],
+    "describe": "11.6V 150W@8/20us 15pF 1uA 5A 5V 6V ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_Leiditech-ESD9D5C_C384849.pdf"
+   },
+   {
+    "componentCode": "C434879",
+    "componentModelEn": "RLSD92A051LC",
+    "componentBrandEn": "RUILON(Shenzhen Ruilongyuan Elec)",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 8044,
+    "canPresaleNumber": 8015,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0616
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0491
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0427
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0381
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 7999,
+      "productPrice": 0.0342
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": -1,
+      "productPrice": 0.0324
+     }
+    ],
+    "describe": "-55℃~+125℃ 0.7pF 150W@8/20us 1A@8/20us 1uA 5V 6V 9.8V TVS SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108191430_RUILON-Shenzhen-Ruilongyuan-Elec-RLSD92A051LC_C434879.pdf"
+   },
+   {
+    "componentCode": "C508179",
+    "componentModelEn": "D5V0F1U2S9-7",
+    "componentBrandEn": "Diodes Incorporated",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 144,
+    "canPresaleNumber": 126,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.5113
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.4022
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.355
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.298
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.2719
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.2557
+     }
+    ],
+    "describe": "0.5pF 1 1.5A@8/20us 100nA 12V 5.5V 6V IEC 61000-4-2 TVS Unidirectional SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2004082233_Diodes-Incorporated-D5V0F1U2S9-7_C508179.pdf"
+   },
+   {
+    "componentCode": "C526506",
+    "componentModelEn": "D5V0F1U2S9Q-7",
+    "componentBrandEn": "Diodes Incorporated",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 3,
+    "canPresaleNumber": 3,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1269
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1248
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1235
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.122
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.122
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.122
+     }
+    ],
+    "describe": "-55℃~+150℃ 0.5pF 1 1.5A@8/20us 100nA 12V 5.5V 6V IEC 61000-4-2 TVS SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210281030_Diodes-Incorporated-D5V0F1U2S9Q-7_C526506.pdf"
+   },
+   {
+    "componentCode": "C782864",
+    "componentModelEn": "ULC9L5V",
+    "componentBrandEn": "Leiditech",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 7994,
+    "canPresaleNumber": 7994,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0404
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0321
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0281
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.025
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 7999,
+      "productPrice": 0.0225
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": -1,
+      "productPrice": 0.0214
+     }
+    ],
+    "describe": "0.6pF 1 15V 500nA 5V 6V 75W@8/20us IEC 61000-4-5 SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2010161808_Leiditech-ULC9L5V_C782864.pdf"
+   },
+   {
+    "componentCode": "C1974491",
+    "componentModelEn": "DF2S6.8MFS,L3M",
+    "componentBrandEn": "TOSHIBA",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 1869,
+    "canPresaleNumber": 1805,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2884
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2236
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1957
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.1611
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.1458
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.1365
+     }
+    ],
+    "describe": "15V 3A 45W 500nA 5V 6V ESD IEC 61000-4-2 Single-channel SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201300300_TOSHIBA-DF2S6-8MFS-L3M_C1974491.pdf"
+   },
+   {
+    "componentCode": "C2886055",
+    "componentModelEn": "CPDQR5V0U-HF",
+    "componentBrandEn": "Comchip",
+    "componentSpecificationEn": "SOD-923F",
+    "componentLibraryType": "expand",
+    "stockCount": 5,
+    "canPresaleNumber": 5,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0502
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0401
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0351
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0311
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.024
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0225
+     }
+    ],
+    "describe": "-40℃~+125℃ 1 12.5V 130pF 15A@8/20us 180W@8/20us 200nA 5V 6V ESD IEC 61000-4-2 Unidirectional SOD-923F ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2205111516_Comchip-CPDQR5V0U-HF_C2886055.pdf"
+   },
+   {
+    "componentCode": "C5126793",
+    "componentModelEn": "SENC9D5V1BA",
+    "componentBrandEn": "ElecSuper",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 213,
+    "canPresaleNumber": 213,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0184
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0144
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 7999,
+      "productPrice": 0.0122
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 23999,
+      "productPrice": 0.0109
+     },
+     {
+      "startNumber": 24000,
+      "endNumber": 47999,
+      "productPrice": 0.0098
+     },
+     {
+      "startNumber": 48000,
+      "endNumber": -1,
+      "productPrice": 0.0092
+     }
+    ],
+    "describe": "1 10V 1uA 5V 6A 6V Bidirectional ESD SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2208171800_ElecSuper-SENC9D5V1BA_C5126793.pdf"
+   },
+   {
+    "componentCode": "C5180229",
+    "componentModelEn": "ESD9B5.0ST5G-ES",
+    "componentBrandEn": "ElecSuper",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 2574,
+    "canPresaleNumber": 2111,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0149
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0122
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0106
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 7999,
+      "productPrice": 0.0097
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 15999,
+      "productPrice": 0.0088
+     },
+     {
+      "startNumber": 16000,
+      "endNumber": -1,
+      "productPrice": 0.0084
+     }
+    ],
+    "describe": "-40℃~+125℃ 1 10V 15pF 1uA 5V 60W 6A 6V Bidirectional ESD IEC 61000-4-2 SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2209191800_ElecSuper-ESD9B5-0ST5G-ES_C5180229.pdf"
+   },
+   {
+    "componentCode": "C5199180",
+    "componentModelEn": "ESD9L5.0ST5G-ES",
+    "componentBrandEn": "ElecSuper",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 75176,
+    "canPresaleNumber": 71462,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0237
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0186
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0157
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.014
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0125
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0117
+     }
+    ],
+    "describe": "-40℃~+125℃ 0.5pF 1 12V 1uA 45W 4A 5V 6V ESD IEC 61000-4-2 Unidirectional SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210171700_ElecSuper-ESD9L5-0ST5G-ES_C5199180.pdf"
+   },
+   {
+    "componentCode": "C5199213",
+    "componentModelEn": "ESD9B5V-ES",
+    "componentBrandEn": "ElecSuper",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 556,
+    "canPresaleNumber": 556,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.018
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.014
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.0118
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.0105
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.0093
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0087
+     }
+    ],
+    "describe": "-40℃~+125℃ 1 10V 15pF 1uA 5V 60W 6A 6V Bidirectional ESD IEC 61000-4-2 SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210171700_ElecSuper-ESD9B5V-ES_C5199213.pdf"
+   },
+   {
+    "componentCode": "C5247940",
+    "componentModelEn": "WE05D9-B",
+    "componentBrandEn": "Wayon",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 75229,
+    "canPresaleNumber": 68153,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0316
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.025
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0212
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0189
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0155
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0144
+     }
+    ],
+    "describe": "1 10V、12V 200nA 5A@8/20us 5V 6V 80W@8/20us 8pF、9.6pF IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 TVS SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2211041800_Wayon-WE05D9-B_C5247940.pdf"
+   },
+   {
+    "componentCode": "C6423769",
+    "componentModelEn": "TT0501MCX",
+    "componentBrandEn": "Shenzhen JingYang",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 10000,
+    "canPresaleNumber": 10000,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0289
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0256
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.024
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0227
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0217
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0212
+     }
+    ],
+    "describe": "-55℃~+125℃ 100nA 15V 15pF 5V 6V Bidirectional IEC 61000-4-2、IEC 61000-4-4 Single-channel TVS SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2405091032_Shenzhen-JingYang-TT0501MCX_C6423769.pdf"
+   },
+   {
+    "componentCode": "C22390026",
+    "componentModelEn": "ESD9B5.0ST5G",
+    "componentBrandEn": "DOWO",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 28181,
+    "canPresaleNumber": 25997,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0206
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0165
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 7999,
+      "productPrice": 0.0141
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 23999,
+      "productPrice": 0.0118
+     },
+     {
+      "startNumber": 24000,
+      "endNumber": 47999,
+      "productPrice": 0.0106
+     },
+     {
+      "startNumber": 48000,
+      "endNumber": -1,
+      "productPrice": 0.0099
+     }
+    ],
+    "describe": "-55℃~+150℃ 15pF 500nA 5V 6V 70W@8/20us 8A@8/20us 8V Bidirectional IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 Single-channel TVS SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2404251445_DOWO-ESD9B5-0ST5G_C22390026.pdf"
+   },
+   {
+    "componentCode": "C29779760",
+    "componentModelEn": "ESD9L5.0ST5G",
+    "componentBrandEn": "DOWO",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 8202,
+    "canPresaleNumber": 8064,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.023
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0175
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0143
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 7999,
+      "productPrice": 0.0125
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 15999,
+      "productPrice": 0.0117
+     },
+     {
+      "startNumber": 16000,
+      "endNumber": -1,
+      "productPrice": 0.0108
+     }
+    ],
+    "describe": "-55℃~+125℃ 0.5pF 100W@8/20us 1uA 20V 4.5A@8/20us 5V 6V ESD IEC 61000-4-2、IEC 61000-4-5 Single-channel Unidirectional SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2407161653_DOWO-ESD9L5-0ST5G_C29779760.pdf"
+   },
+   {
+    "componentCode": "C41409285",
+    "componentModelEn": "RSB6.8CMGJT2N-ES",
+    "componentBrandEn": "ElecSuper",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 7733,
+    "canPresaleNumber": 7732,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0235
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0188
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.016
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 7999,
+      "productPrice": 0.0144
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 15999,
+      "productPrice": 0.012
+     },
+     {
+      "startNumber": 16000,
+      "endNumber": -1,
+      "productPrice": 0.0113
+     }
+    ],
+    "describe": "-40℃~+125℃ 100W 10A 10V 15pF 1uA 5V 6V Bidirectional ESD IEC 61000-4-2 Single-channel SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2504101957_ElecSuper-RSB6-8CMGJT2N-ES_C41409285.pdf"
+   },
+   {
+    "componentCode": "C42413889",
+    "componentModelEn": "H5VND9U",
+    "componentBrandEn": "hongjiacheng",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 6465,
+    "canPresaleNumber": 6465,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0479
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0393
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0346
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 7999,
+      "productPrice": 0.0316
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 15999,
+      "productPrice": 0.0292
+     },
+     {
+      "startNumber": 16000,
+      "endNumber": -1,
+      "productPrice": 0.0279
+     }
+    ],
+    "describe": "-55℃~+150℃ 1 10A@8/20us 150W@8/20us 15V 5V 6V 80nA 90pF ESD IEC 61000-4-2、IEC 61000-4-5 Unidirectional SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C52976692",
+    "componentModelEn": "ESD9D5.0C",
+    "componentBrandEn": "YTL",
+    "componentSpecificationEn": "SOD-923",
+    "componentLibraryType": "expand",
+    "stockCount": 8000,
+    "canPresaleNumber": 8000,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0211
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0163
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0137
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 7999,
+      "productPrice": 0.0121
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 15999,
+      "productPrice": 0.0107
+     },
+     {
+      "startNumber": 16000,
+      "endNumber": -1,
+      "productPrice": 0.01
+     }
+    ],
+    "describe": "13.5pF 1uA 5V 6V 7A@8/20us 9V Bidirectional IEC 61000-4-2 TVS SOD-923 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C883095",
+    "componentModelEn": "BSMD0603-050-6V",
+    "componentBrandEn": "BHFUSE",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "expand",
+    "stockCount": 88309,
+    "canPresaleNumber": 87188,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.057
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0442
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0377
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 3999,
+      "productPrice": 0.0328
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.0289
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": -1,
+      "productPrice": 0.0269
+     }
+    ],
+    "describe": "-40℃~+85℃ 1.05mm 1.15mm 1.85mm 100ms 100mΩ 1A 40A 500mA 500mW 6V 800mΩ 0603 Resettable Fuses ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2305121423_BHFUSE-BSMD0603-050-6V_C883095.pdf"
+   },
+   {
+    "componentCode": "C883106",
+    "componentModelEn": "BSMD0805-035-6V",
+    "componentBrandEn": "BHFUSE",
+    "componentSpecificationEn": "0805",
+    "componentLibraryType": "expand",
+    "stockCount": 23816,
+    "canPresaleNumber": 23728,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0486
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0375
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0321
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0279
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0246
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.023
+     }
+    ],
+    "describe": "-40℃~+85℃ 1.1mm 1.2Ω 1.5mm 100ms 2.2mm 200mΩ 350mA 40A 500mW 6V 750mA 0805 Resettable Fuses ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2305121423_BHFUSE-BSMD0805-035-6V_C883106.pdf"
+   },
+   {
+    "componentCode": "C883108",
+    "componentModelEn": "BSMD0805-050-6V",
+    "componentBrandEn": "BHFUSE",
+    "componentSpecificationEn": "0805",
+    "componentLibraryType": "expand",
+    "stockCount": 37446,
+    "canPresaleNumber": 37137,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0494
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0381
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0326
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0284
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0251
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0233
+     }
+    ],
+    "describe": "-40℃~+85℃ 1.1mm 1.5mm 100ms 100mΩ 1A 2.2mm 40A 500mA 500mW 6V 850mΩ 0805 Resettable Fuses ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2305121423_BHFUSE-BSMD0805-050-6V_C883108.pdf"
+   },
+   {
+    "componentCode": "C883110",
+    "componentModelEn": "BSMD0805-075-6V",
+    "componentBrandEn": "BHFUSE",
+    "componentSpecificationEn": "0805",
+    "componentLibraryType": "expand",
+    "stockCount": 69503,
+    "canPresaleNumber": 69474,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0492
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.038
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0324
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 3999,
+      "productPrice": 0.0284
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.025
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": -1,
+      "productPrice": 0.0233
+     }
+    ],
+    "describe": "-40℃~+85℃ 1.1mm 1.5A 1.5mm 2.2mm 200ms 385mΩ 40A 500mW 6V 70mΩ 750mA 0805 Resettable Fuses ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2203021130_BHFUSE-BSMD0805-075-6V_C883110.pdf"
+   }
+  ],
+  "TVS SOD-923 6V bidirectional": [
+   {
+    "componentCode": "C918847",
+    "componentModelEn": "PTVSUC3D5VB",
+    "componentBrandEn": "Shanghai Prisemi Elec",
+    "componentSpecificationEn": "SOD-323",
+    "componentLibraryType": "expand",
+    "stockCount": 3134,
+    "canPresaleNumber": 3075,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0531
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0425
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0373
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0334
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0302
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0287
+     }
+    ],
+    "describe": "1 1.2pF 1uA 23.6V 240W@8/20us 5V 6V Bidirectional IEC 61000-4-2、IEC 61000-4-4 TVS SOD-323 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2012181842_Shanghai-Prisemi-Elec-PTVSUC3D5VB_C918847.pdf"
+   },
+   {
+    "componentCode": "C41408025",
+    "componentModelEn": "PTVSLC3D5VB",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOD-323",
+    "componentLibraryType": "expand",
+    "stockCount": 2908,
+    "canPresaleNumber": 2888,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0292
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0285
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0281
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0277
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0277
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0277
+     }
+    ],
+    "describe": "-55℃~+125℃ 0.6pF 200nA 20V 350W@8/20us 5V 6V Bidirectional IEC 61000-4-2、IEC 61000-4-4 Single-channel TVS SOD-323 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2412061752_TECH-PUBLIC-PTVSLC3D5VB_C41408025.pdf"
+   },
+   {
+    "componentCode": "C22439811",
+    "componentModelEn": "HPTVSUC3D5VB",
+    "componentBrandEn": "HXY MOSFET",
+    "componentSpecificationEn": "SOD-323",
+    "componentLibraryType": "expand",
+    "stockCount": 65,
+    "canPresaleNumber": 26,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0657
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.053
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0466
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0417
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.038
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.036
+     }
+    ],
+    "describe": "-40℃~+125℃ 100W@8/20us 100nA 1pF 25V 4A 5V 6V Bidirectional ESD IEC 61000-4-2、IEC 61000-4-4 Single-channel SOD-323 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2405241132_HXY-MOSFET-HPTVSUC3D5VB_C22439811.pdf"
+   },
+   {
+    "componentCode": "C22440202",
+    "componentModelEn": "HCFTVS5V0BULC",
+    "componentBrandEn": "HXY MOSFET",
+    "componentSpecificationEn": "DFN1006-2L",
+    "componentLibraryType": "expand",
+    "stockCount": 2100,
+    "canPresaleNumber": 2033,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.115
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0909
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0788
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0699
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0626
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.059
+     }
+    ],
+    "describe": "-55℃~+150℃ 0.5pF 100W@8/20us 100nA 25V 4A 5V 6V Bidirectional IEC 61000-4-2、IEC 61000-4-4 Single-channel TVS DFN1006-2L ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2405241136_HXY-MOSFET-HCFTVS5V0BULC_C22440202.pdf"
+   },
+   {
+    "componentCode": "C52976471",
+    "componentModelEn": "PTVSHC3D4V5B-GK",
+    "componentBrandEn": "GOODWORK",
+    "componentSpecificationEn": "SOD-323",
+    "componentLibraryType": "expand",
+    "stockCount": 2805,
+    "canPresaleNumber": 2803,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0492
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0394
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0346
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.031
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0281
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0266
+     }
+    ],
+    "describe": "-40℃~+85℃ 160A 18V 2.8kW 4.5V 480pF 500nA 6V Bidirectional ESD IEC 61000-4-2 SOD-323 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C49207094",
+    "componentModelEn": "TVS6.0SMAP4-B",
+    "componentBrandEn": "SSGSEMI",
+    "componentSpecificationEn": "SMA",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.0798
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.0798
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.0798
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.0318
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.0308
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0303
+     }
+    ],
+    "describe": "-55℃~+150℃ 1 10.3V 38.8A 400W@10/1000us 6V 7.37V 800uA Bidirectional TVS SMA ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C49207204",
+    "componentModelEn": "TVS6.0SMBP6-B",
+    "componentBrandEn": "SSGSEMI",
+    "componentSpecificationEn": "SMB",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.0997
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.0997
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.0997
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.0398
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.0385
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0378
+     }
+    ],
+    "describe": "-55℃~+150℃ 1 10.3V 58.3A 600W@10/1000us 6V 7.37V 800uA Bidirectional TVS SMB ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C49207316",
+    "componentModelEn": "TVS6.0SMCP15-B",
+    "componentBrandEn": "SSGSEMI",
+    "componentSpecificationEn": "SMC",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.2741
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.2741
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.2741
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.1095
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.1057
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.1039
+     }
+    ],
+    "describe": "-65℃~+150℃ 1 1.5kW@10/1000us 10.3V 145.7A@10/1000us 6V 7.37V 800uA Bidirectional TVS SMC ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C49207428",
+    "componentModelEn": "TVS6.0SMCP30-B",
+    "componentBrandEn": "SSGSEMI",
+    "componentSpecificationEn": "SMC",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.3986
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.3986
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.3986
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.1591
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.1537
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.1511
+     }
+    ],
+    "describe": "-55℃~+150℃ 1 10.3V 291.3A 3kW@10/1000us 6V 7.37V 800uA Bidirectional TVS SMC ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C22464593",
+    "componentModelEn": "PTVS4V5D1BLYL-ES",
+    "componentBrandEn": "ElecSuper",
+    "componentSpecificationEn": "DFN1006-2L",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0156
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0153
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0151
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 2039,
+      "productPrice": 0.0149
+     },
+     {
+      "startNumber": 2040,
+      "endNumber": 2079,
+      "productPrice": 0.0149
+     },
+     {
+      "startNumber": 2080,
+      "endNumber": -1,
+      "productPrice": 0.0149
+     }
+    ],
+    "describe": "-40℃~+125℃ 1 12V 15A 180W@8/20us 1uA 30pF 5V 6V Bidirectional ESD IEC 61000-4-2 DFN1006-2L ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2409051528_ElecSuper-PTVS4V5D1BLYL-ES_C22464593.pdf"
+   },
+   {
+    "componentCode": "C25503822",
+    "componentModelEn": "HCTLTVS5V0B TR PBFREE",
+    "componentBrandEn": "HXY MOSFET",
+    "componentSpecificationEn": "DFN0603-2L",
+    "componentLibraryType": "expand",
+    "stockCount": 1977,
+    "canPresaleNumber": 1977,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0702
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0556
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0481
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0427
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 14999,
+      "productPrice": 0.0383
+     },
+     {
+      "startNumber": 15000,
+      "endNumber": -1,
+      "productPrice": 0.036
+     }
+    ],
+    "describe": "-40℃~+125℃ 12V 1uA 2.5A 30W@8/20us 3pF 5V 6V Bidirectional ESD IEC 61000-4-2 Single-channel DFN0603-2L ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2407151531_HXY-MOSFET-HCTLTVS5V0B-TR-PBFREE_C25503822.pdf"
+   }
+  ],
+  "ESD 0402 6V": [
+   {
+    "componentCode": "C55372427",
+    "componentModelEn": "ASMD0402SL010-6V",
+    "componentBrandEn": "Shenzhen JDT Fuse",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 10000,
+    "canPresaleNumber": 10000,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.158
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1251
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1111
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0935
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0857
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.081
+     }
+    ],
+    "describe": "-40℃~+85℃ 0.65mm 0.75mm 1.25mm 100mA 150mΩ 1s 3.5Ω 300mA 40A 500mW 6V 0402 Resettable Fuses ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C55372428",
+    "componentModelEn": "ASMD0402SL020-6V",
+    "componentBrandEn": "Shenzhen JDT Fuse",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 9995,
+    "canPresaleNumber": 9995,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.158
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1251
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1111
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0935
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0857
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.081
+     }
+    ],
+    "describe": "0402 Resettable Fuses ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C55372429",
+    "componentModelEn": "ASMD0402SL035-6V",
+    "componentBrandEn": "Shenzhen JDT Fuse",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 10000,
+    "canPresaleNumber": 10000,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.158
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1251
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1111
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0935
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0857
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.081
+     }
+    ],
+    "describe": "0402 Resettable Fuses ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C55372430",
+    "componentModelEn": "ASMD0402SL050-6V",
+    "componentBrandEn": "Shenzhen JDT Fuse",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 9915,
+    "canPresaleNumber": 9915,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.158
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1251
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1111
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0935
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0857
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.081
+     }
+    ],
+    "describe": "0402 Resettable Fuses ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C117554",
+    "componentModelEn": "RCLAMP0521PATCT",
+    "componentBrandEn": "SEMTECH",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 17779,
+    "canPresaleNumber": 16614,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0929
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0754
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0666
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0601
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0487
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0461
+     }
+    ],
+    "describe": "-55℃~+125℃@(Tj) 0.5pF 1 100W 25V 25nA 4A 5V 6V Bidirectional ESD IEC 61000-4-2 0402 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1806141115_SEMTECH-RCLAMP0521PATCT_C117554.pdf"
+   },
+   {
+    "componentCode": "C157518",
+    "componentModelEn": "0402L020SLKR",
+    "componentBrandEn": "Littelfuse",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 16,
+    "canPresaleNumber": 16,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 3.4353
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 3.3604
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 3.3099
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 3.2611
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 3.2611
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 3.2611
+     }
+    ],
+    "describe": "-40℃~+85℃ 100mΩ、100mΩ、100mΩ 1s 200mA、200mA、200mA 40A、40A、40A 500mA、500mA、500mA 6V、6V、6V 0402 Resettable Fuses ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C157519",
+    "componentModelEn": "0402L035SLKR",
+    "componentBrandEn": "Littelfuse",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 5226,
+    "canPresaleNumber": 5215,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2428
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1977
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1784
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.1542
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.1435
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.1371
+     }
+    ],
+    "describe": "-40℃~+85℃ 100ms 350mA 500mW 50A 50mΩ 6V 700mA 700mΩ 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Littelfuse-0402L035SLKR_C157519.pdf"
+   },
+   {
+    "componentCode": "C206938",
+    "componentModelEn": "0402L050SLKR",
+    "componentBrandEn": "Littelfuse",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 12431,
+    "canPresaleNumber": 12403,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2327
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1863
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1664
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.1417
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.1306
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.1239
+     }
+    ],
+    "describe": "-40℃~+85℃ 100ms 1A 400mΩ 40mΩ 500mA 500mW 50A 6V 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1810262112_Littelfuse-0402L050SLKR_C206938.pdf"
+   },
+   {
+    "componentCode": "C523822",
+    "componentModelEn": "SMD0402P020SLR",
+    "componentBrandEn": "PTTC(Polytronics Tech)",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 906,
+    "canPresaleNumber": 892,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.3319
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.2664
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.2384
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.2034
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.1878
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.1784
+     }
+    ],
+    "describe": "-40℃~+85℃ 0.65mm 0.6mm 1.15mm 1.25Ω 100mΩ 1s 200mA 40A 500mA 500mW 6V 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2005041632_PTTC-Polytronics-Tech-SMD0402P020SLR_C523822.pdf"
+   },
+   {
+    "componentCode": "C914085",
+    "componentModelEn": "BSMD0402L-020",
+    "componentBrandEn": "BHFUSE",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 9766,
+    "canPresaleNumber": 9705,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2348
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1806
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1573
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.1283
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.1155
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.1077
+     }
+    ],
+    "describe": "-40℃~+85℃ 0.65mm 0.6mm 1.15mm 1.25Ω 100mΩ 1s 200mA 40A 500mA 500mW 6V 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2305121424_BHFUSE-BSMD0402L-020_C914085.pdf"
+   },
+   {
+    "componentCode": "C914086",
+    "componentModelEn": "BSMD0402L-035",
+    "componentBrandEn": "BHFUSE",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 24293,
+    "canPresaleNumber": 24031,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2348
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1806
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1573
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.1283
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.1155
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.1077
+     }
+    ],
+    "describe": "-40℃~+85℃ 0.65mm 0.6mm 1.15mm 100ms 350mA 40A 500mW 50mΩ 6V 700mA 700mΩ 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2305121424_BHFUSE-BSMD0402L-035_C914086.pdf"
+   },
+   {
+    "componentCode": "C914087",
+    "componentModelEn": "BSMD0402L-050",
+    "componentBrandEn": "BHFUSE",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 11480,
+    "canPresaleNumber": 11226,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2348
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1806
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1573
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.1283
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.1155
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.1077
+     }
+    ],
+    "describe": "-40℃~+85℃ 0.65mm 0.6mm 1.15mm 100ms 1A 400mΩ 40A 40mΩ 500mA 500mW 6V 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2305121424_BHFUSE-BSMD0402L-050_C914087.pdf"
+   },
+   {
+    "componentCode": "C960018",
+    "componentModelEn": "BSMD0402L-010",
+    "componentBrandEn": "BHFUSE",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 10976,
+    "canPresaleNumber": 10670,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.2361
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1816
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1581
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.129
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.1161
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.1083
+     }
+    ],
+    "describe": "-40℃~+85℃ 0.65mm 0.6mm 1.15mm 100mA 150mΩ 1s 2Ω 300mA 40A 500mW 6V 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2305121424_BHFUSE-BSMD0402L-010_C960018.pdf"
+   },
+   {
+    "componentCode": "C1512042",
+    "componentModelEn": "0402L100SLKR",
+    "componentBrandEn": "Littelfuse",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 2,
+    "canPresaleNumber": 1,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 3.9465
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 3.857
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 3.7967
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 3.7365
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 3.7365
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 3.7365
+     }
+    ],
+    "describe": "-40℃~+85℃ 1A 200ms 250mΩ 2A 30mΩ 40A 500mW 6V 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Littelfuse-0402L100SLKR_C1512042.pdf"
+   },
+   {
+    "componentCode": "C2153781",
+    "componentModelEn": "MF-ASML035/6-2",
+    "componentBrandEn": "BOURNS",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 4,
+    "canPresaleNumber": 4,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.6916
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.6558
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.6314
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 1.607
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 1.607
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 1.607
+     }
+    ],
+    "describe": "-40℃~+85℃ 0.65mm 0.6mm 1.15mm 100ms 350mA 500mW 50A 50mΩ 6V 700mA 850mΩ 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_BOURNS-MF-ASML035-6-2_C2153781.pdf"
+   },
+   {
+    "componentCode": "C2153843",
+    "componentModelEn": "0402L010SLKR",
+    "componentBrandEn": "Littelfuse",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 55,
+    "canPresaleNumber": 52,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3195
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2547
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2268
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.1922
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.1767
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.1674
+     }
+    ],
+    "describe": "-40℃~+85℃ 100mA 150mΩ 1s 2Ω 300mA 40A 500mW 6V 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Littelfuse-0402L010SLKR_C2153843.pdf"
+   },
+   {
+    "componentCode": "C3029033",
+    "componentModelEn": "RCLAMP0521P.TCT-MS",
+    "componentBrandEn": "MSKSEMI",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 80568,
+    "canPresaleNumber": 79100,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0207
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0168
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0146
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0107
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.0095
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0089
+     }
+    ],
+    "describe": "0.25pF 100W@8/20us 100nA 25V 4A 5V 6V Bidirectional IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 TVS 0402 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210272130_MSKSEMI-RCLAMP0521P-TCT-MS_C3029033.pdf"
+   },
+   {
+    "componentCode": "C5358567",
+    "componentModelEn": "BSMD0402L-075",
+    "componentBrandEn": "BHFUSE",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 10796,
+    "canPresaleNumber": 10778,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.235
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1808
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1575
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.1285
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.1155
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.1078
+     }
+    ],
+    "describe": "-40℃~+85℃ 0.65mm 0.6mm 1.15mm 1.5A 100ms 300mΩ 30mΩ 40A 500mW 6V 750mA 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2305121423_BHFUSE-BSMD0402L-075_C5358567.pdf"
+   },
+   {
+    "componentCode": "C18198351",
+    "componentModelEn": "0402L010SL6SR",
+    "componentBrandEn": "LUTE",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 8029,
+    "canPresaleNumber": 8018,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1059
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0968
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0922
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0888
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.086
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0847
+     }
+    ],
+    "describe": "-40℃~+85℃ 0.65mm 0.6mm 1.15mm 100mA 150mΩ 1s 2Ω 300mA 40A 500mW 6V 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309211851_LUTE-0402L010SL6SR_C18198351.pdf"
+   },
+   {
+    "componentCode": "C18198352",
+    "componentModelEn": "0402L020SL6SR",
+    "componentBrandEn": "LUTE",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 17503,
+    "canPresaleNumber": 17494,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0966
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.088
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0837
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0805
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0779
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0767
+     }
+    ],
+    "describe": "-40℃~+85℃ 0.65mm 0.6mm 1.15mm 1.25Ω 100mΩ 1s 200mA 40A 500mA 500mW 6V 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2403051430_LUTE-0402L020SL6SR_C18198352.pdf"
+   },
+   {
+    "componentCode": "C18198354",
+    "componentModelEn": "0402L050SL6SR",
+    "componentBrandEn": "LUTE",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 19345,
+    "canPresaleNumber": 19333,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1609
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1313
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1187
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.1029
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0958
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0917
+     }
+    ],
+    "describe": "-40℃~+85℃ 0.65mm 0.6mm 1.15mm 100ms 1A 400mΩ 40A 40mΩ 500mA 500mW 6V 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2403051430_LUTE-0402L050SL6SR_C18198354.pdf"
+   },
+   {
+    "componentCode": "C22465622",
+    "componentModelEn": "BSMD0402L-010C",
+    "componentBrandEn": "BHFUSE",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 26010,
+    "canPresaleNumber": 25994,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1345
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1041
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0888
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0774
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0683
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0635
+     }
+    ],
+    "describe": "-40℃~+85℃ 0.65mm 1.15mm 100mA 150mΩ 1mm 2.8Ω 300mA 40A 500mW 500ms 6V 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2409301532_BHFUSE-BSMD0402L-010C_C22465622.pdf"
+   },
+   {
+    "componentCode": "C28316520",
+    "componentModelEn": "SMD0402P010SLR",
+    "componentBrandEn": "PTTC(Polytronics Tech)",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 9244,
+    "canPresaleNumber": 9242,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1303
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1135
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1065
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0976
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0937
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0912
+     }
+    ],
+    "describe": "-40℃~+85℃ 0.65mm 0.6mm 1.15mm 100mA 150mΩ 1s 2Ω 300mA 40A 500mW 6V 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2407111638_PTTC-Polytronics-Tech-SMD0402P010SLR_C28316520.pdf"
+   },
+   {
+    "componentCode": "C42441131",
+    "componentModelEn": "KASML010",
+    "componentBrandEn": "KUU",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 7330,
+    "canPresaleNumber": 7086,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0445
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0351
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0303
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0269
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.024
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0227
+     }
+    ],
+    "describe": "-40℃~+85℃ 0.65mm 0.75mm 1.25mm 100mA 150mΩ 1s 2Ω 300mA 40A 500mW 6V 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2501131900_KUU-KASML010_C42441131.pdf"
+   },
+   {
+    "componentCode": "C48391568",
+    "componentModelEn": "SMD0402P035SLR",
+    "componentBrandEn": "PTTC(Polytronics Tech)",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 7201,
+    "canPresaleNumber": 7201,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1414
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1243
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1169
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.1078
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.1038
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.1013
+     }
+    ],
+    "describe": "-40℃~+85℃ 100ms 350mA 40A 500mW 50mΩ 6V 700mA 700mΩ 0402 Resettable Fuses ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2504181040_PTTC-Polytronics-Tech-SMD0402P035SLR_C48391568.pdf"
+   }
+  ],
+  "ESD SOD-882 6V": [
+   {
+    "componentCode": "C45961",
+    "componentModelEn": "PESD5V0F1BL,315",
+    "componentBrandEn": "Nexperia",
+    "componentSpecificationEn": "DFN1006-2",
+    "componentLibraryType": "expand",
+    "stockCount": 41979,
+    "canPresaleNumber": 41115,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0662
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.052
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0448
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0394
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0347
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0326
+     }
+    ],
+    "describe": "-40℃~+125℃ 0.4pF 15V 1nA 2.5A@8/20us 5.5V 6V Bidirectional ESD IEC 61000-4-2 Single-channel DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2407241031_Nexperia-PESD5V0F1BL-315_C45961.pdf"
+   },
+   {
+    "componentCode": "C48260",
+    "componentModelEn": "TPD1E10B06DPYR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "X1-SON-2(0.6x1)",
+    "componentLibraryType": "expand",
+    "stockCount": 929,
+    "canPresaleNumber": -3724,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.06
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0517
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0471
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0445
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0421
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0408
+     }
+    ],
+    "describe": "-40℃~+125℃ 1 100nA 12pF 14V 5.5V 6A@8/20us 6V 90W@8/20us Bidirectional ESD IEC 61000-4-2 X1-SON-2(0.6x1) ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809050228_Texas-Instruments-TPD1E10B06DPYR_C48260.pdf"
+   },
+   {
+    "componentCode": "C87026",
+    "componentModelEn": "PLR0521-T710",
+    "componentBrandEn": "ProTek Devices",
+    "componentSpecificationEn": "DFN1006-2L",
+    "componentLibraryType": "expand",
+    "stockCount": 1281,
+    "canPresaleNumber": 1279,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0671
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0538
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0469
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0421
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.038
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.036
+     }
+    ],
+    "describe": "0.4pF 1 1uA 20V 5V 6V 80W@8/20us Bidirectional IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 TVS DFN1006-2L ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2202140030_ProTek-Devices-PLR0521-T710_C87026.pdf"
+   },
+   {
+    "componentCode": "C126835",
+    "componentModelEn": "SP1005-01ETG",
+    "componentBrandEn": "Littelfuse",
+    "componentSpecificationEn": "SOD-882",
+    "componentLibraryType": "expand",
+    "stockCount": 8704,
+    "canPresaleNumber": 8621,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0849
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0663
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.057
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0502
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0447
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0419
+     }
+    ],
+    "describe": "-40℃~+125℃ 100nA 15.6V 30pF 6V 8.5V 8A@8/20us Bidirectional IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 TVS SOD-882 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Littelfuse-SP1005-01ETG_C126835.pdf"
+   },
+   {
+    "componentCode": "C126836",
+    "componentModelEn": "SP1007-01ETG",
+    "componentBrandEn": "Littelfuse",
+    "componentSpecificationEn": "SOD-882",
+    "componentLibraryType": "expand",
+    "stockCount": 4789,
+    "canPresaleNumber": 4787,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.067
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0536
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0469
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0421
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.038
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.036
+     }
+    ],
+    "describe": "100nA 13.1V 2A@8/20us 5pF 6V 8.5V Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 SOD-882 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1806112325_Littelfuse-SP1007-01ETG_C126836.pdf"
+   },
+   {
+    "componentCode": "C152023",
+    "componentModelEn": "BDFN2C051V40",
+    "componentBrandEn": "BORN",
+    "componentSpecificationEn": "DFN1006-2L",
+    "componentLibraryType": "expand",
+    "stockCount": 14542,
+    "canPresaleNumber": 13722,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0393
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0315
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0276
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0246
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0215
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "11V 18A@8/20us 1uA 200W@8/20us 34pF 5V 6V Bidirectional ESD IEC 61000-4-2、IEC 61000-4-4 Single-channel DFN1006-2L ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809211322_BORN-BDFN2C051V40_C152023.pdf"
+   },
+   {
+    "componentCode": "C152024",
+    "componentModelEn": "BDFN2C051V",
+    "componentBrandEn": "BORN",
+    "componentSpecificationEn": "DFN1006-2L",
+    "componentLibraryType": "expand",
+    "stockCount": 19388,
+    "canPresaleNumber": 16569,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.031
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0245
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0207
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0186
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0163
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0153
+     }
+    ],
+    "describe": "100W@8/20us 100nA 10pF 17V 5.5A@8/20us 5V 6V Bidirectional IEC 61000-4-2、IEC 61000-4-4 Single-channel TVS DFN1006-2L ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809211345_BORN-BDFN2C051V_C152024.pdf"
+   },
+   {
+    "componentCode": "C152025",
+    "componentModelEn": "BDFN2C051RF2",
+    "componentBrandEn": "BORN",
+    "componentSpecificationEn": "DFN1006-2L",
+    "componentLibraryType": "expand",
+    "stockCount": 12701,
+    "canPresaleNumber": 11798,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0489
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0394
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0347
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0313
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0259
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0245
+     }
+    ],
+    "describe": "-55℃~+125℃ 0.2pF 100nA 15V 3A@8/20us 5V 6V Bidirectional IEC 61000-4-2、IEC 61000-4-4 Single-channel TVS DFN1006-2L ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809211345_BORN-BDFN2C051RF2_C152025.pdf"
+   },
+   {
+    "componentCode": "C152026",
+    "componentModelEn": "BDFN2C051L",
+    "componentBrandEn": "BORN",
+    "componentSpecificationEn": "DFN1006-2L",
+    "componentLibraryType": "expand",
+    "stockCount": 21782,
+    "canPresaleNumber": 21348,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0368
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0289
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0245
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0219
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0196
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0184
+     }
+    ],
+    "describe": "1.5pF 100W@8/20us 11V 3A@8/20us 500nA 5V 6V Bidirectional ESD IEC 61000-4-2、IEC 61000-4-4 Single-channel DFN1006-2L ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809211322_BORN-BDFN2C051L_C152026.pdf"
+   },
+   {
+    "componentCode": "C152029",
+    "componentModelEn": "BDFN2A051U",
+    "componentBrandEn": "BORN",
+    "componentSpecificationEn": "DFN1006-2L",
+    "componentLibraryType": "expand",
+    "stockCount": 9300,
+    "canPresaleNumber": 9287,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0416
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0338
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0298
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0269
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0197
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0186
+     }
+    ],
+    "describe": "-55℃~+125℃ 0.5pF 12.5V 1A 1uA 5.5V 6V IEC 61000-4-2、IEC 61000-4-4 Single-channel TVS Unidirectional DFN1006-2L ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809211322_BORN-BDFN2A051U_C152029.pdf"
+   },
+   {
+    "componentCode": "C154523",
+    "componentModelEn": "ESDAXLC6-1BT2",
+    "componentBrandEn": "STMicroelectronics",
+    "componentSpecificationEn": "SOD-882T",
+    "componentLibraryType": "expand",
+    "stockCount": 220,
+    "canPresaleNumber": 135,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1319
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1096
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0985
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0902
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0836
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0802
+     }
+    ],
+    "describe": "-40℃~+150℃ 0.4pF 1 1.3A@8/20us 17V 3V 40W@8/20us 6V 70nA Bidirectional IEC 61000-4-2 TVS SOD-882T ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1806121848_STMicroelectronics-ESDAXLC6-1BT2_C154523.pdf"
+   },
+   {
+    "componentCode": "C172421",
+    "componentModelEn": "LESD8LL5.0CT5G",
+    "componentBrandEn": "LRC",
+    "componentSpecificationEn": "SOD-882",
+    "componentLibraryType": "expand",
+    "stockCount": 465253,
+    "canPresaleNumber": 464263,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0188
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0152
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0133
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0099
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.0089
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0083
+     }
+    ],
+    "describe": "0.3pF 20V 4A 500pA 5V 6V 80W ESD IEC 61000-4-2 SOD-882 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2006171913_LRC-LESD8LL5-0CT5G_C172421.pdf"
+   },
+   {
+    "componentCode": "C172423",
+    "componentModelEn": "LESD8LL5.0T5G",
+    "componentBrandEn": "LRC",
+    "componentSpecificationEn": "SOD-882",
+    "componentLibraryType": "expand",
+    "stockCount": 50228,
+    "canPresaleNumber": 50090,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0191
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0157
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0138
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0096
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.0087
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0081
+     }
+    ],
+    "describe": "0.5pF 12V、20V 4A 500nA 5V 6V IEC 61000-4-2 TVS Unidirectional SOD-882 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809071723_LRC-LESD8LL5-0T5G_C172423.pdf"
+   },
+   {
+    "componentCode": "C172424",
+    "componentModelEn": "LESD8LS5.0CT5G",
+    "componentBrandEn": "LRC",
+    "componentSpecificationEn": "SOD-882",
+    "componentLibraryType": "expand",
+    "stockCount": 9197,
+    "canPresaleNumber": 9124,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0414
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0339
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0298
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0274
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0184
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0173
+     }
+    ],
+    "describe": "0.4pF 18.4V 1uA 2.5A 5V 6V Bidirectional ESD IEC 61000-4-2 SOD-882 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809071723_LRC-LESD8LS5-0CT5G_C172424.pdf"
+   },
+   {
+    "componentCode": "C207270",
+    "componentModelEn": "SP1003-01ETG",
+    "componentBrandEn": "Littelfuse",
+    "componentSpecificationEn": "SOD-882",
+    "componentLibraryType": "expand",
+    "stockCount": 8532,
+    "canPresaleNumber": 7355,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0702
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0552
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0479
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0424
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0378
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0357
+     }
+    ],
+    "describe": "-40℃~+125℃ 100nA 12V 30pF 5V 6V 7A@8/20us ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 Unidirectional SOD-882 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809131548_Littelfuse-SP1003-01ETG_C207270.pdf"
+   },
+   {
+    "componentCode": "C207283",
+    "componentModelEn": "SP3031-01ETG",
+    "componentBrandEn": "Littelfuse",
+    "componentSpecificationEn": "SOD-882",
+    "componentLibraryType": "expand",
+    "stockCount": 11312,
+    "canPresaleNumber": 11246,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1267
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0994
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0855
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0753
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0671
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0629
+     }
+    ],
+    "describe": "0.8pF 1 1uA 5A@8/20us 5V 6V 7.5V IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 TVS Unidirectional SOD-882 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1806020721_Littelfuse-SP3031-01ETG_C207283.pdf"
+   },
+   {
+    "componentCode": "C284958",
+    "componentModelEn": "LESD8LS5.0T5G",
+    "componentBrandEn": "LRC",
+    "componentSpecificationEn": "SOD-882",
+    "componentLibraryType": "expand",
+    "stockCount": 64,
+    "canPresaleNumber": 57,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0188
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0148
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0125
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0112
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.01
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0094
+     }
+    ],
+    "describe": "0.5pF 16.4V 1uA 2.5A@8/20us 5V 6V ESD IEC 61000-4-2 SOD-882 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809301719_LRC-LESD8LS5-0T5G_C284958.pdf"
+   },
+   {
+    "componentCode": "C304452",
+    "componentModelEn": "PJSD05CFN2",
+    "componentBrandEn": "PANJIT International",
+    "componentSpecificationEn": "DFN1006-2L",
+    "componentLibraryType": "expand",
+    "stockCount": 8,
+    "canPresaleNumber": 8,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0393
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0308
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0266
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0233
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 7999,
+      "productPrice": 0.0207
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": -1,
+      "productPrice": 0.0194
+     }
+    ],
+    "describe": "11V、14V 18A@8/20us 1uA 200W@8/20us 5V 60pF、70pF 6V Bidirectional ESD IEC 61000-4-2 DFN1006-2L ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1811141152_PANJIT-International-PJSD05CFN2_C304452.pdf"
+   },
+   {
+    "componentCode": "C316040",
+    "componentModelEn": "ESD9B5.0ST5G-N",
+    "componentBrandEn": "BORN",
+    "componentSpecificationEn": "DFN1006-2",
+    "componentLibraryType": "expand",
+    "stockCount": 56486,
+    "canPresaleNumber": 46298,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0227
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0178
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0151
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0135
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0104
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0096
+     }
+    ],
+    "describe": "13V 1uA 5A@8/20us 5V 65W@8/20us 6V 8pF Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 Single-channel DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1811061031_BORN-ESD9B5-0ST5G-N_C316040.pdf"
+   },
+   {
+    "componentCode": "C343991",
+    "componentModelEn": "SP3030-01ETG",
+    "componentBrandEn": "BORN",
+    "componentSpecificationEn": "DFN1006-2L",
+    "componentLibraryType": "expand",
+    "stockCount": 1032,
+    "canPresaleNumber": 1024,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0394
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0308
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0261
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0232
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0206
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0193
+     }
+    ],
+    "describe": "-55℃~+125℃ 0.5pF 12.5V 1uA 5V 6V IEC 61000-4-2、IEC 61000-4-4 Single-channel TVS DFN1006-2L ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_BORN-SP3030-01ETG_C343991.pdf"
+   },
+   {
+    "componentCode": "C384839",
+    "componentModelEn": "ESDA05CP",
+    "componentBrandEn": "Leiditech",
+    "componentSpecificationEn": "DFN1006-2",
+    "componentLibraryType": "expand",
+    "stockCount": 10032,
+    "canPresaleNumber": 9787,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0453
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0375
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0336
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0307
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0282
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0271
+     }
+    ],
+    "describe": "-55℃~+125℃ 12.5V 15pF 500nA 5V 6V 80W@8/20us ESD IEC 61000-4-2、IEC 61000-4-5 DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2012141705_Leiditech-ESDA05CP_C384839.pdf"
+   },
+   {
+    "componentCode": "C384841",
+    "componentModelEn": "ULC0511CDN",
+    "componentBrandEn": "Leiditech",
+    "componentSpecificationEn": "X1-DFN1006-2",
+    "componentLibraryType": "expand",
+    "stockCount": 15666,
+    "canPresaleNumber": 15355,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0575
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0453
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0393
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0347
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.031
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0292
+     }
+    ],
+    "describe": "0.35pF 1uA 30V 3A 5V 6V IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 TVS X1-DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_Leiditech-ULC0511CDN_C384841.pdf"
+   },
+   {
+    "componentCode": "C406231",
+    "componentModelEn": "PESD5V0V1BL-N",
+    "componentBrandEn": "BORN",
+    "componentSpecificationEn": "DFN1006-2",
+    "componentLibraryType": "expand",
+    "stockCount": 24311,
+    "canPresaleNumber": 24057,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0254
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0206
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.018
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0163
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0123
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0115
+     }
+    ],
+    "describe": "13V 1uA 5A 5V 65W@8/20us 6V 8pF Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 Single-channel DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_BORN-PESD5V0V1BL-N_C406231.pdf"
+   },
+   {
+    "componentCode": "C429856",
+    "componentModelEn": "D5V0L1B2LP-7B",
+    "componentBrandEn": "Diodes Incorporated",
+    "componentSpecificationEn": "DFN1006-2",
+    "componentLibraryType": "expand",
+    "stockCount": 1,
+    "canPresaleNumber": 1,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0339
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0266
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0224
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0199
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.017
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0158
+     }
+    ],
+    "describe": "1 100nA 14V 15pF 5V 6A@8/20us 6V 84W ESD IEC 61000-4-2 DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_Diodes-Incorporated-D5V0L1B2LP-7B_C429856.pdf"
+   },
+   {
+    "componentCode": "C444970",
+    "componentModelEn": "DRTR5V0U1LP-7B",
+    "componentBrandEn": "Diodes Incorporated",
+    "componentSpecificationEn": "DFN1006-2",
+    "componentLibraryType": "expand",
+    "stockCount": 1063,
+    "canPresaleNumber": 1044,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1329
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1095
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0977
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.0889
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0819
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0784
+     }
+    ],
+    "describe": "-65℃~+150℃ 1 100nA 10V 1pF 5.5V 5A@8/20us 6V ESD IEC 61000-4-2 Unidirectional DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_Diodes-Incorporated-DRTR5V0U1LP-7B_C444970.pdf"
+   }
+  ],
+  "ESD9X6": [],
+  "ESD5Z6.0": [
+   {
+    "componentCode": "C475687",
+    "componentModelEn": "ESD5Z6.0",
+    "componentBrandEn": "Shikues",
+    "componentSpecificationEn": "SOD-523",
+    "componentLibraryType": "expand",
+    "stockCount": 394,
+    "canPresaleNumber": 382,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0207
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0173
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0109
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 23999,
+      "productPrice": 0.0098
+     },
+     {
+      "startNumber": 24000,
+      "endNumber": 50999,
+      "productPrice": 0.0087
+     },
+     {
+      "startNumber": 51000,
+      "endNumber": -1,
+      "productPrice": 0.0082
+     }
+    ],
+    "describe": "-55℃~+150℃ 1 181W 1uA 20.5V 6.8V 6V 70pF 8.8A@8/20us ESD IEC 61000-4-2、IEC 61000-4-4 Unidirectional SOD-523 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2001131004_Shikues-ESD5Z6-0_C475687.pdf"
+   },
+   {
+    "componentCode": "C5764358",
+    "componentModelEn": "ESD5Z6.0",
+    "componentBrandEn": "YFW",
+    "componentSpecificationEn": "SOD-523",
+    "componentLibraryType": "expand",
+    "stockCount": 2972,
+    "canPresaleNumber": 2972,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0367
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0287
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0243
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0212
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0188
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0176
+     }
+    ],
+    "describe": "10nA 181W@8/20us 20.5V 6.8V 6V 70pF 8.8A@8/20us ESD IEC 61000-4-2、IEC 61000-4-4 SOD-523 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404081710_YFW-ESD5Z6-0_C5764358.pdf"
+   },
+   {
+    "componentCode": "C49437732",
+    "componentModelEn": "ESD5Z6.0",
+    "componentBrandEn": "GOODWORK",
+    "componentSpecificationEn": "SOD-523",
+    "componentLibraryType": "expand",
+    "stockCount": 7446,
+    "canPresaleNumber": 7375,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0186
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0146
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0124
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 29999,
+      "productPrice": 0.0111
+     },
+     {
+      "startNumber": 30000,
+      "endNumber": 44999,
+      "productPrice": 0.01
+     },
+     {
+      "startNumber": 45000,
+      "endNumber": -1,
+      "productPrice": 0.0094
+     }
+    ],
+    "describe": "-55℃~+150℃ 100W 18.8V 1mA 47pF 5.8A 6V 7.5V ESD Unidirectional SOD-523 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C2890111",
+    "componentModelEn": "PESD5Z6.0",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOD-523",
+    "componentLibraryType": "expand",
+    "stockCount": 1524,
+    "canPresaleNumber": 1503,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0269
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0215
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0186
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0152
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0137
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0129
+     }
+    ],
+    "describe": "150W@8/20us 200nA 20V 55pF 6.8V 6V ESD IEC 61000-4-2、IEC 61000-4-4 SOD-523 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2109031030_TECH-PUBLIC-PESD5Z6-0_C2890111.pdf"
+   },
+   {
+    "componentCode": "C82323",
+    "componentModelEn": "ESD5Z6.0T1G",
+    "componentBrandEn": "onsemi",
+    "componentSpecificationEn": "SOD-523",
+    "componentLibraryType": "expand",
+    "stockCount": 58094,
+    "canPresaleNumber": 55887,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0427
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0336
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.029
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0254
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0228
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0214
+     }
+    ],
+    "describe": "-55℃~+150℃ 1 10nA 12.4V 181W@8/20us 6.8V 6V 70pF 8.8A ESD IEC 61000-4-2、IEC 61000-4-4 Unidirectional SOD-523 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1811032002_onsemi-ESD5Z6-0T1G_C82323.pdf"
+   },
+   {
+    "componentCode": "C896225",
+    "componentModelEn": "ESD5Z6.0T5G",
+    "componentBrandEn": "onsemi",
+    "componentSpecificationEn": "SOD-523",
+    "componentLibraryType": "expand",
+    "stockCount": 1,
+    "canPresaleNumber": -2,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.043
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0421
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0416
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 509,
+      "productPrice": 0.0409
+     },
+     {
+      "startNumber": 510,
+      "endNumber": 519,
+      "productPrice": 0.0409
+     },
+     {
+      "startNumber": 520,
+      "endNumber": -1,
+      "productPrice": 0.0409
+     }
+    ],
+    "describe": "10nA 181W 20.5V 6.8V 6V 70pF 8.8A@8/20us ESD IEC 61000-4-2、IEC 61000-4-4 SOD-523 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210202101_onsemi-ESD5Z6-0T5G_C896225.pdf"
+   },
+   {
+    "componentCode": "C2836368",
+    "componentModelEn": "MSPESD5Z6.0",
+    "componentBrandEn": "MSKSEMI",
+    "componentSpecificationEn": "SOD-523",
+    "componentLibraryType": "expand",
+    "stockCount": 2219,
+    "canPresaleNumber": 2201,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0297
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0235
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0201
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0163
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0145
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0135
+     }
+    ],
+    "describe": "10pF 181W 20.5V 500nA 6.8V 6V 8.8A ESD IEC 61000-4-2 Unidirectional SOD-523 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2202131900_MSKSEMI-MSPESD5Z6-0_C2836368.pdf"
+   },
+   {
+    "componentCode": "C2890110",
+    "componentModelEn": "ESD5Z6.0T1G",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOD-523",
+    "componentLibraryType": "expand",
+    "stockCount": 2752,
+    "canPresaleNumber": 2718,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0233
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0183
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0155
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0138
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0123
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0115
+     }
+    ],
+    "describe": "150W@8/20us 200nA 20V 55pF 6.8V 6V ESD IEC 61000-4-2、IEC 61000-4-4 SOD-523 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2109031030_TECH-PUBLIC-ESD5Z6-0T1G_C2890110.pdf"
+   },
+   {
+    "componentCode": "C56259029",
+    "componentModelEn": "ESD5Z6.0T1G",
+    "componentBrandEn": "BORN",
+    "componentSpecificationEn": "SOD-523",
+    "componentLibraryType": "expand",
+    "stockCount": 3502,
+    "canPresaleNumber": 3396,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0225
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0176
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 4999,
+      "productPrice": 0.0149
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0133
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0119
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0112
+     }
+    ],
+    "describe": "SOD-523 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C42400702",
+    "componentModelEn": "SESD5Z6.0T1G",
+    "componentBrandEn": "JSMSEMI",
+    "componentSpecificationEn": "SOD-523",
+    "componentLibraryType": "expand",
+    "stockCount": 602,
+    "canPresaleNumber": 539,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.015
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0116
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0099
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 23999,
+      "productPrice": 0.0088
+     },
+     {
+      "startNumber": 24000,
+      "endNumber": 50999,
+      "productPrice": 0.0079
+     },
+     {
+      "startNumber": 51000,
+      "endNumber": -1,
+      "productPrice": 0.0073
+     }
+    ],
+    "describe": "SOD-523 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C461166",
+    "componentModelEn": "PESD5Z6.0,115",
+    "componentBrandEn": "Nexperia",
+    "componentSpecificationEn": "SC-79",
+    "componentLibraryType": "expand",
+    "stockCount": 10774,
+    "canPresaleNumber": 10761,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1275
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1002
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0865
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0762
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0679
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0639
+     }
+    ],
+    "describe": "-65℃~+150℃ 10A@8/20us 180W 18V 2nA 6.8V 6V 78pF ESD IEC 61000-4-2、IEC 61000-4-5 Single-channel Unidirectional SC-79 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Nexperia-PESD5Z6-0-115_C461166.pdf"
+   },
+   {
+    "componentCode": "C896547",
+    "componentModelEn": "SZESD5Z6.0T5G",
+    "componentBrandEn": "onsemi",
+    "componentSpecificationEn": "SOD-523",
+    "componentLibraryType": "expand",
+    "stockCount": 38,
+    "canPresaleNumber": 33,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.5976
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.4787
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.4185
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.3599
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.324
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.3045
+     }
+    ],
+    "describe": "-55℃~+150℃ 10nA 181W 20.5V 6.8V 6V 70pF 8.8A IEC 61000-4-2、IEC 61000-4-4 TVS SOD-523 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210202101_onsemi-SZESD5Z6-0T5G_C896547.pdf"
+   },
+   {
+    "componentCode": "C3008121",
+    "componentModelEn": "ESD5Z6.0T1G-MS",
+    "componentBrandEn": "MSKSEMI",
+    "componentSpecificationEn": "SOD-523",
+    "componentLibraryType": "expand",
+    "stockCount": 95,
+    "canPresaleNumber": 64,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0228
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0189
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0128
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 23999,
+      "productPrice": 0.0115
+     },
+     {
+      "startNumber": 24000,
+      "endNumber": 50999,
+      "productPrice": 0.0103
+     },
+     {
+      "startNumber": 51000,
+      "endNumber": -1,
+      "productPrice": 0.0097
+     }
+    ],
+    "describe": "20.5V 200W 500nA 6.8V 6V 8.8A ESD IEC 61000-4-2 Unidirectional SOD-523 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2210272130_MSKSEMI-ESD5Z6-0T1G-MS_C3008121.pdf"
+   }
+  ],
+  "PESD5V0": [
+   {
+    "componentCode": "C9900283066",
+    "componentModelEn": "PESD5V0",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "SOD-323",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "SOD-323 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C712143",
+    "componentModelEn": "PESD5V0S",
+    "componentBrandEn": "Applied Power",
+    "componentSpecificationEn": "SOD-323",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0305
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0235
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0196
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0173
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0152
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0141
+     }
+    ],
+    "describe": "-55℃~+125℃ 1 100W@8/20us 13V 18pF 200nA 5V 8A@8/20us 8V Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5 SOD-323 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2008121140_Applied-Power-PESD5V0S_C712143.pdf"
+   },
+   {
+    "componentCode": "C712145",
+    "componentModelEn": "PESD5V0L",
+    "componentBrandEn": "Applied Power",
+    "componentSpecificationEn": "DFN1006-2",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0196
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0152
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0128
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0108
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.0095
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0088
+     }
+    ],
+    "describe": "-55℃~+125℃ 1 100W@8/20us 13V 18pF 200nA 5V 8A@8/20us 8V Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5 DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2008121140_Applied-Power-PESD5V0L_C712145.pdf"
+   },
+   {
+    "componentCode": "C970024",
+    "componentModelEn": "TPESD5V0D5",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOD-523",
+    "componentLibraryType": "expand",
+    "stockCount": 133564,
+    "canPresaleNumber": 130775,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0219
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0175
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.014
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 23999,
+      "productPrice": 0.0125
+     },
+     {
+      "startNumber": 24000,
+      "endNumber": 50999,
+      "productPrice": 0.0112
+     },
+     {
+      "startNumber": 51000,
+      "endNumber": -1,
+      "productPrice": 0.0105
+     }
+    ],
+    "describe": "-55℃~+125℃ 100pF 150W@8/20us 200nA 5V 6V 9V、15V ESD IEC 61000-4-2、IEC 61000-4-4 SOD-523 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2012110207_TECH-PUBLIC-TPESD5V0D5_C970024.pdf"
+   },
+   {
+    "componentCode": "C2827621",
+    "componentModelEn": "TPESD5V0K5",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOT-363",
+    "componentLibraryType": "expand",
+    "stockCount": 2643,
+    "canPresaleNumber": 2642,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0528
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0425
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0373
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.03
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0269
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0253
+     }
+    ],
+    "describe": "100nA 10A@8/20us 12V 200W@8/20us 5V 6V 80pF ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 SOT-363 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2105241943_TECH-PUBLIC-TPESD5V0K5_C2827621.pdf"
+   },
+   {
+    "componentCode": "C2827653",
+    "componentModelEn": "TPESD5V0J4",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOT-353-5",
+    "componentLibraryType": "expand",
+    "stockCount": 2975,
+    "canPresaleNumber": 2975,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0676
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0539
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0471
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0419
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0378
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0357
+     }
+    ],
+    "describe": "100nA 14V 150W@8/20us 30pF、60pF 5V 9V ESD IEC 61000-4-2、IEC 61000-4-4 SOT-353-5 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2105241940_TECH-PUBLIC-TPESD5V0J4_C2827653.pdf"
+   },
+   {
+    "componentCode": "C12319",
+    "componentModelEn": "PESD5V0L6U",
+    "componentBrandEn": "Nexperia",
+    "componentSpecificationEn": "TSSOP-8_3.0x3.0x0.65P",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.1365
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.8222
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.7652
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.7066
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.6806
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1999,
+      "productPrice": 0.6692
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.6594
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.6529
+     }
+    ],
+    "describe": "10V 1A@8/20us 5V @ (Max) 6.4V TSSOP-8-3.0mm ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": ""
+   },
+   {
+    "componentCode": "C252432",
+    "componentModelEn": "PESD5V0L4UG",
+    "componentBrandEn": "Yenji Elec",
+    "componentSpecificationEn": "SOT-353",
+    "componentLibraryType": "expand",
+    "stockCount": 4,
+    "canPresaleNumber": 4,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1025
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0829
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0732
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0658
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0658
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0658
+     }
+    ],
+    "describe": "10V 5V 6.1V 8A Bidirectional ESD SOT-353 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809281716_Yenji-Elec-PESD5V0L4UG_C252432.pdf"
+   },
+   {
+    "componentCode": "C343998",
+    "componentModelEn": "PESD5V0S2BT",
+    "componentBrandEn": "BORN",
+    "componentSpecificationEn": "SOT-23",
+    "componentLibraryType": "expand",
+    "stockCount": 18730,
+    "canPresaleNumber": 17812,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0707
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0574
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0507
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0362
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0323
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0302
+     }
+    ],
+    "describe": "120pF 16V 2 20A 300W@8/20us 500nA 5V 6V ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 Unidirectional SOT-23 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_BORN-PESD5V0S2BT_C343998.pdf"
+   },
+   {
+    "componentCode": "C2687118",
+    "componentModelEn": "PESD5V0L1BA",
+    "componentBrandEn": "UMW(Youtai Semiconductor Co., Ltd.)",
+    "componentSpecificationEn": "SOD-323",
+    "componentLibraryType": "expand",
+    "stockCount": 328508,
+    "canPresaleNumber": 327562,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0209
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.016
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0133
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0117
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0103
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0095
+     }
+    ],
+    "describe": "-55℃~+150℃ 140pF 15V 1uA 30A@8/20us 550W@8/20us 5V 6V Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 Single-channel SOD-323 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2403121140_UMW-Youtai-Semiconductor-Co---Ltd--PESD5V0L1BA_C2687118.pdf"
+   },
+   {
+    "componentCode": "C2687128",
+    "componentModelEn": "PESD5V0S1BB",
+    "componentBrandEn": "UMW(Youtai Semiconductor Co., Ltd.)",
+    "componentSpecificationEn": "SOD-523",
+    "componentLibraryType": "expand",
+    "stockCount": 814,
+    "canPresaleNumber": 794,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0155
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0117
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0097
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 23999,
+      "productPrice": 0.0084
+     },
+     {
+      "startNumber": 24000,
+      "endNumber": 50999,
+      "productPrice": 0.0073
+     },
+     {
+      "startNumber": 51000,
+      "endNumber": -1,
+      "productPrice": 0.0067
+     }
+    ],
+    "describe": "12A@8/20us 130W@8/20us 14V 35pF 5V 5nA 9.5V ESD IEC 61000-4-2、IEC 61000-4-5 SOD-523 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2311091738_UMW-Youtai-Semiconductor-Co---Ltd--PESD5V0S1BB_C2687128.pdf"
+   },
+   {
+    "componentCode": "C2687130",
+    "componentModelEn": "PESD5V0S2BT",
+    "componentBrandEn": "UMW(Youtai Semiconductor Co., Ltd.)",
+    "componentSpecificationEn": "SOT-23",
+    "componentLibraryType": "expand",
+    "stockCount": 23401,
+    "canPresaleNumber": 23208,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.039
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0295
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0243
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0211
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0183
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0168
+     }
+    ],
+    "describe": "120pF 16V 2 20A@8/20us 300W@8/20us 500nA 5V 7V Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 SOT-23 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311091738_UMW-Youtai-Semiconductor-Co---Ltd--PESD5V0S2BT_C2687130.pdf"
+   },
+   {
+    "componentCode": "C2827663",
+    "componentModelEn": "PESD5V0U1BL",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "DFN1006-2",
+    "componentLibraryType": "expand",
+    "stockCount": 9168,
+    "canPresaleNumber": 8569,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0243
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0191
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0161
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0143
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0128
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.012
+     }
+    ],
+    "describe": "10V 1pF 200nA 5V 6V Bidirectional ESD IEC 61000-4-4 DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2205090916_TECH-PUBLIC-PESD5V0U1BL_C2827663.pdf"
+   },
+   {
+    "componentCode": "C2827691",
+    "componentModelEn": "PESD5V0L1BA",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOD-323",
+    "componentLibraryType": "expand",
+    "stockCount": 48716,
+    "canPresaleNumber": 48221,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.039
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.03
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0251
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0215
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0189
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0175
+     }
+    ],
+    "describe": "-55℃~+125℃ 1 100nA 20A 300W@8/20us 35pF 5V 7V 9V Bidirectional ESD IEC 61000-4-2 SOD-323 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108132230_TECH-PUBLIC-PESD5V0L1BA_C2827691.pdf"
+   },
+   {
+    "componentCode": "C2827694",
+    "componentModelEn": "PESD5V0S1BA",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOD-323",
+    "componentLibraryType": "expand",
+    "stockCount": 980594,
+    "canPresaleNumber": 971885,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0357
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0268
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0228
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0219
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0206
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0199
+     }
+    ],
+    "describe": "-55℃~+125℃ 1 100nA 20A 300W 5V 7V 9V Bidirectional ESD IEC 61000-4-2 SOD-323 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108132230_TECH-PUBLIC-PESD5V0S1BA_C2827694.pdf"
+   },
+   {
+    "componentCode": "C2827735",
+    "componentModelEn": "PESD5V0V1BL",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "DFN1006-2",
+    "componentLibraryType": "expand",
+    "stockCount": 14536,
+    "canPresaleNumber": 14183,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0115
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0091
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0077
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0065
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.0058
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0054
+     }
+    ],
+    "describe": "11V 12pF 5V 72W@8/20us 7A@8/20us 8.4V 80nA ESD IEC 61000-4-2、IEC 61000-4-5 DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312211724_TECH-PUBLIC-PESD5V0V1BL_C2827735.pdf"
+   },
+   {
+    "componentCode": "C2831528",
+    "componentModelEn": "PESD5V0L5UY",
+    "componentBrandEn": "UMW(Youtai Semiconductor Co., Ltd.)",
+    "componentSpecificationEn": "SOT-363",
+    "componentLibraryType": "expand",
+    "stockCount": 2983,
+    "canPresaleNumber": 2955,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0548
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0437
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0381
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0307
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0274
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0258
+     }
+    ],
+    "describe": "12V 19pF 2.5A@8/20us 25W@8/20us 25nA 5V 6.4V ESD IEC 61000-4-2、IEC 61000-4-5 Unidirectional SOT-363 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311091738_UMW-Youtai-Semiconductor-Co---Ltd--PESD5V0L5UY_C2831528.pdf"
+   },
+   {
+    "componentCode": "C2841440",
+    "componentModelEn": "PESD5V0S2BT",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOT-23",
+    "componentLibraryType": "expand",
+    "stockCount": 913,
+    "canPresaleNumber": 876,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0429
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0342
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0298
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0256
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.023
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0217
+     }
+    ],
+    "describe": "10A@8/20us 10V 5V 6.4V 60nA 7pF、15pF ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 SOT-23 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2202132030_TECH-PUBLIC-PESD5V0S2BT_C2841440.pdf"
+   },
+   {
+    "componentCode": "C2858724",
+    "componentModelEn": "PESD5V0L2BT",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOT-23",
+    "componentLibraryType": "expand",
+    "stockCount": 89756,
+    "canPresaleNumber": 88305,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0492
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0385
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0329
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0289
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0256
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.024
+     }
+    ],
+    "describe": "-55℃~+125℃ 10A 10V 2 5V 60nA 7pF、15pF 8.6V Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 SOT-23 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311200928_TECH-PUBLIC-PESD5V0L2BT_C2858724.pdf"
+   },
+   {
+    "componentCode": "C2905622",
+    "componentModelEn": "PESD5V0U2BT",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOT-23",
+    "componentLibraryType": "expand",
+    "stockCount": 25233,
+    "canPresaleNumber": 24611,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0435
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0351
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0307
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0261
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0235
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0222
+     }
+    ],
+    "describe": "2 2.5pF 5V 60nA 9V Bidirectional ESD IEC 61000-4-5 SOT-23 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2110250930_TECH-PUBLIC-PESD5V0U2BT_C2905622.pdf"
+   },
+   {
+    "componentCode": "C2912530",
+    "componentModelEn": "PESD5V0S1UB",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOD-523",
+    "componentLibraryType": "expand",
+    "stockCount": 9555,
+    "canPresaleNumber": 9364,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0266
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0212
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0183
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0145
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.013
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0121
+     }
+    ],
+    "describe": "100pF 150W@8/20us 15V 200nA 5V 6V ESD IEC 61000-4-2、IEC 61000-4-4 SOD-523 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2111021630_TECH-PUBLIC-PESD5V0S1UB_C2912530.pdf"
+   },
+   {
+    "componentCode": "C2912542",
+    "componentModelEn": "PESD5V0L1UA",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "SOD-323",
+    "componentLibraryType": "expand",
+    "stockCount": 2945,
+    "canPresaleNumber": 2932,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0351
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0272
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.023
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0188
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0165
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0153
+     }
+    ],
+    "describe": "-55℃~+125℃ 1 160pF 20V 25A@8/20us 350W@8/20us 500nA 5V 6V ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 SOD-323 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2205090916_TECH-PUBLIC-PESD5V0L1UA_C2912542.pdf"
+   },
+   {
+    "componentCode": "C2912556",
+    "componentModelEn": "PESD5V0S1BL",
+    "componentBrandEn": "TECH PUBLIC",
+    "componentSpecificationEn": "DFN1006-2(0402)",
+    "componentLibraryType": "expand",
+    "stockCount": 51496,
+    "canPresaleNumber": 49564,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0165
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0131
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0113
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0097
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.0087
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0081
+     }
+    ],
+    "describe": "-55℃~+125℃ 10V 15pF 5V 8.4V 80W@8/20us 80nA 8A@8/20us ESD IEC 61000-4-2、IEC 61000-4-5 DFN1006-2(0402) ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2111021630_TECH-PUBLIC-PESD5V0S1BL_C2912556.pdf"
+   },
+   {
+    "componentCode": "C2922476",
+    "componentModelEn": "PESD5V0G1BL",
+    "componentBrandEn": "WEIDA",
+    "componentSpecificationEn": "DFN1006-2",
+    "componentLibraryType": "expand",
+    "stockCount": 7785,
+    "canPresaleNumber": 7785,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0133
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0103
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0087
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0077
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.0069
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0064
+     }
+    ],
+    "describe": "-55℃~+125℃ 100nA 10V 15pF 5V 8.4V 80W@8/20us 8A@8/20us ESD IEC 61000-4-2、IEC 61000-4-5 DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2111221830_WEIDA-PESD5V0G1BL_C2922476.pdf"
+   },
+   {
+    "componentCode": "C2922477",
+    "componentModelEn": "PESD5V0S1BL",
+    "componentBrandEn": "WEIDA",
+    "componentSpecificationEn": "DFN1006-2",
+    "componentLibraryType": "expand",
+    "stockCount": 64,
+    "canPresaleNumber": 63,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0136
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0106
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.009
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0078
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.007
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.0065
+     }
+    ],
+    "describe": "-55℃~+125℃ 100nA 10V 15pF 5V 6.5V 80W@8/20us 8A@8/20us IEC 61000-4-2、IEC 61000-4-5 DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2111221830_WEIDA-PESD5V0S1BL_C2922477.pdf"
+   }
+  ]
+ }
+}

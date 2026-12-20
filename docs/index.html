@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demi Clip — records your whole day, so you never decide when to press record</title>
+<meta name="description" content="Demi Clip is a clip-on, all-day audio logger built around an nRF5340 module, two PDM microphones and a microSD card, on a 33 × 33 mm four-layer board. The design is finished; it has not been built or tested.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <span class="mark">Demi Clip</span>
+  <nav>
+    <a href="#inside">Inside</a>
+    <a href="#wear">Wearing it</a>
+    <a href="#board">Board</a>
+    <a href="#status">Status</a>
+    <a href="https://github.com/Fialuxe/demi-clip">GitHub</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Records your whole day, so you never decide when to press record.</h1>
+  <p class="lead">A clip-on audio log for time blocking: your voice and the sounds around you, saved to a microSD card. No app account, no monthly fee.</p>
+  <figure>
+    <div class="stage"><img src="media/hero.webp" width="2042" height="528" alt="Three case concepts side by side at one scale: a graphite clip case, an olive tag on a lug, and a navy pocket case with a light band and a front clip"></div>
+    <figcaption><span class="tag">Concept renders</span> <span class="note">Three of the four case concepts at one scale: Clip, Tag and Pocket. Each body is 37.2 × 37.2 × 11.95 mm. Printable, but not yet printed or test-fitted.</span></figcaption>
+  </figure>
+  <ul class="facts">
+    <li><b>33 × 33 mm</b> board</li>
+    <li><b>2</b> microphones</li>
+    <li><b>microSD</b> storage</li>
+    <li><b>nRF5340</b> Bluetooth</li>
+    <li><b>Designed</b>, not yet built</li>
+  </ul>
+</div>
+
+<section id="inside">
+  <p class="eyebrow">Inside</p>
+  <h2>Six parts, stacked 12 mm deep.</h2>
+  <p class="intro">The board rests on rails in the back shell, and the front cover clamps it from above. The battery sits behind the board, and a small pad ties it to the temperature sensor. The board is the real design. The case shown is concept A, made from the same files as its STL download below; the other concepts share everything inside.</p>
+
+  <div class="scrolly" id="opening">
+    <div class="sticky">
+      <figure class="seq">
+        <img id="seq" src="media/explode/f_35.webp" width="1050" height="1350" alt="Exploded view, top to bottom: front cover with side button, circuit board, thermal pad, battery, back shell. Scrolling opens the case from closed to fully apart.">
+        <!--EXPLODE-->
+      <svg class="callouts" viewBox="0 0 1050 1350" aria-hidden="true">
+      <g class="callout"><line x1="102.0" y1="266.5" x2="311.0" y2="266.5"/><circle class="dot" cx="317.0" cy="266.5" r="4.8"/><circle cx="82.5" cy="266.5" r="19.5"/><text x="82.5" y="267.5">1</text></g>
+      <g class="callout"><line x1="102.0" y1="480.3" x2="343.1" y2="480.3"/><circle class="dot" cx="349.1" cy="480.3" r="4.8"/><circle cx="82.5" cy="480.3" r="19.5"/><text x="82.5" y="481.3">2</text></g>
+      <g class="callout"><line x1="102.0" y1="601.1" x2="533.2" y2="601.1"/><circle class="dot" cx="539.2" cy="601.1" r="4.8"/><circle cx="82.5" cy="601.1" r="19.5"/><text x="82.5" y="602.1">3</text></g>
+      <g class="callout"><line x1="102.0" y1="659.2" x2="392.2" y2="659.2"/><circle class="dot" cx="398.2" cy="659.2" r="4.8"/><circle cx="82.5" cy="659.2" r="19.5"/><text x="82.5" y="660.2">4</text></g>
+      <g class="callout"><line x1="102.0" y1="809.0" x2="312.7" y2="809.0"/><circle class="dot" cx="318.7" cy="809.0" r="4.8"/><circle cx="82.5" cy="809.0" r="19.5"/><text x="82.5" y="810.0">5</text></g>
+      <g class="callout"><line x1="102.0" y1="1170.2" x2="283.9" y2="1170.2"/><circle class="dot" cx="289.9" cy="1170.2" r="4.8"/><circle cx="82.5" cy="1170.2" r="19.5"/><text x="82.5" y="1171.2">6</text></g>
+      </svg>
+      <!--/EXPLODE-->
+        <figcaption class="note"><span class="tag">Concept render</span> Board from the KiCad design; case, cell and pad are concept parts.</figcaption>
+      </figure>
+      <ol class="parts">
+        <li><span class="n">1</span><span class="name">Front cover</span><span class="dim">37.2 × 37.2 × 3.85 mm, plus a 1.2 mm lip · concept</span><span class="role">Two 0.8 mm microphone ports, an LED window, and a flexing tab in the side wall that presses the button.</span></li>
+        <li><span class="n">2</span><span class="name">Circuit board</span><span class="dim">33 × 33 × 0.8 mm · from the design</span><span class="role">56 parts on both sides. Tallest: the module (1.85 mm) on the front, the microSD socket (1.42 mm) on the back.</span></li>
+        <li><span class="n">3</span><span class="name">Thermal pad</span><span class="dim">4.5 × 4.5 × 1.1 mm</span><span class="role">Connects the battery to the temperature sensor, so charging stops if the cell gets too hot or too cold.</span></li>
+        <li><span class="n">4</span><span class="name">Battery</span><span class="dim">30 × 20 × 5 mm · 502030 size</span><span class="role">About 250 mAh is typical for this size; no cell has been chosen. Placed 1.85 mm clear of the antenna strip and 0.75 mm clear of the charging pads.</span></li>
+        <li><span class="n">5</span><span class="name">Back shell</span><span class="dim">37.2 × 37.2 × 8.1 mm · concept</span><span class="role">The microSD slot opens at the seam. A dock's spring pins reach the charging pads through four 2 mm holes.</span></li>
+        <li><span class="n">6</span><span class="name">Clip</span><span class="dim">12 × 28.2 mm leaf, 1.8 mm gap · concept</span><span class="role">Holds a shirt edge between itself and the back. Printed in PETG for now.</span></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="stack">
+        <h3>Section through the module, to scale</h3>
+        <span class="note">Every layer is a nominal or assumed value. The 12 mm total is a sum, not a measurement.</span>
+        <!--STACK-->
+      <svg viewBox="0 0 1064 295" role="img" aria-label="Cross-section of Demi Clip drawn to scale, 11.95 mm in total">
+        <rect x="10.0" y="16.0" width="36.0" height="239.0" fill="#cdc8bf"/>
+        <rect x="718.0000000000001" y="16.0" width="36.0" height="239.0" fill="#cdc8bf"/>
+        <rect x="10.0" y="16.0" width="744.0" height="24.0" fill="#cdc8bf"/>
+        <line x1="760.0" y1="28.0" x2="780.0" y2="28.0" stroke="#8a8c91" stroke-width="1"/>
+        <text x="786.0" y="32.5">1.2 mm <tspan class="mut">Front wall</tspan></text>
+        <rect x="287.0" y="40.0" width="190.0" height="37.0" fill="#a9acb0"/>
+        <line x1="760.0" y1="58.5" x2="780.0" y2="58.5" stroke="#8a8c91" stroke-width="1"/>
+        <text x="786.0" y="63.0">1.85 mm <tspan class="mut">Module and front parts</tspan></text>
+        <rect x="52.0" y="77.0" width="660.0" height="16.0" fill="#2f6b4f"/>
+        <line x1="760.0" y1="85.0" x2="780.0" y2="85.0" stroke="#8a8c91" stroke-width="1"/>
+        <text x="786.0" y="89.5">0.8 mm <tspan class="mut">Board</tspan></text>
+        <line x1="760.0" y1="109.0" x2="780.0" y2="109.0" stroke="#8a8c91" stroke-width="1"/>
+        <text x="786.0" y="113.5">1.6 mm <tspan class="mut">Back parts and gap (microSD socket 1.42)</tspan></text>
+        <rect x="82.0" y="125.0" width="600.0" height="100.0" rx="6" fill="#b9bec6"/>
+        <line x1="760.0" y1="175.0" x2="780.0" y2="175.0" stroke="#8a8c91" stroke-width="1"/>
+        <text x="786.0" y="179.5">5 mm <tspan class="mut">Battery, 502030 size</tspan></text>
+        <rect x="10.0" y="225.0" width="744.0" height="30.0" fill="#cdc8bf"/>
+        <line x1="760.0" y1="240.0" x2="780.0" y2="240.0" stroke="#8a8c91" stroke-width="1"/>
+        <text x="786.0" y="244.5">1.5 mm <tspan class="mut">Back wall and tolerance</tspan></text>
+        <text x="10.0" y="283.0" class="mut">Total 11.95 mm, case 37.2 mm wide. Section through the module; scale 1 mm = 20 px.</text>
+        </svg>
+      <!--/STACK-->
+  </div>
+</section>
+
+<section id="board">
+  <p class="eyebrow">The board</p>
+  <h2>Four layers, both sides, nothing exotic.</h2>
+  <p class="intro">Rendered straight from the KiCad design, with no retouching. Parts with no 3D model in KiCad (the module, the microphones, the microSD socket) appear as bare pads.</p>
+  <div class="boards">
+    <figure><img src="media/board-top.png" width="1600" height="1600" alt="Front of the routed board: module pads at the top, power parts at the lower right, side button on the right edge"><figcaption>Front: module, power, button, LEDs</figcaption></figure>
+    <figure><img src="media/board-bottom.png" width="1600" height="1600" alt="Back of the routed board: microphones at the top corners, flash memory at left, microSD socket at the bottom, pogo pads at lower right"><figcaption>Back: microphones, flash, microSD, charging pads</figcaption></figure>
+  </div>
+  <dl class="spec">
+    <div><dt>Size</dt><dd>33 × 33 mm</dd></div>
+    <div><dt>Layers</dt><dd>4 · signal / GND / 3.3 V / signal</dd></div>
+    <div><dt>Thickness</dt><dd>0.8 mm</dd></div>
+    <div><dt>Assembly</dt><dd>Both sides</dd></div>
+    <div><dt>Parts</dt><dd>56 placed · 33 unique</dd></div>
+    <div><dt>Smallest part</dt><dd>0402</dd></div>
+    <div><dt>Tracks / gaps</dt><dd>0.10 / 0.10 mm</dd></div>
+    <div><dt>Vias</dt><dd>0.3 / 0.5 mm, through only</dd></div>
+    <div><dt>Radio</dt><dd>nRF5340 module (MDBT53-1M)</dd></div>
+    <div><dt>Microphones</dt><dd>2 × T3902, PDM</dd></div>
+    <div><dt>Storage</dt><dd>microSD + 8 MB flash</dd></div>
+    <div><dt>Charging</dt><dd>BQ25101, ≈ 150 mA (set)</dd></div>
+    <div><dt>Antenna clearance</dt><dd>Full width × 3.7 mm</dd></div>
+    <div><dt>Design checks</dt><dd>DRC 0 · ERC 0</dd></div>
+  </dl>
+</section>
+
+<section id="wear">
+  <p class="eyebrow">Wearing it</p>
+  <h2>Which would you wear?</h2>
+  <p class="intro">The board and the battery fix the body at 37.2 × 37.2 × 11.95 mm. The four concepts differ only in how that body attaches to you, and none has been picked. Each is a complete set of printable parts, checked against the KiCad model: none of its 145,768 vertices touches a case part.</p>
+
+  <div class="concepts">
+    <article>
+      <div class="pair tA"><img src="media/concepts/concept_A_front.webp" width="600" height="600" alt="Concept A, front"><img src="media/concepts/concept_A_back.webp" width="600" height="600" alt="Concept A, back, with the clip"></div>
+      <h3><span class="k">A</span> Clip</h3>
+      <p>A spring clip on the back takes a shirt edge: a pocket rim, a placket, a collar or a bag strap. The microphones are on the front face, so they always face out.</p>
+      <p class="stl">STL: <a href="stl/demi_clip_A_clip_front_cover.stl">front cover</a> · <a href="stl/demi_clip_A_clip_back_shell.stl">back shell</a> · <a href="stl/demi_clip_A_clip_clip.stl">clip</a></p>
+    </article>
+    <article>
+      <div class="pair tB"><img src="media/concepts/concept_B_front.webp" width="600" height="600" alt="Concept B, front"><img src="media/concepts/concept_B_back.webp" width="600" height="600" alt="Concept B, back, with the cord lug"></div>
+      <h3><span class="k">B</span> Tag</h3>
+      <p>Hangs on a cord at the sternum. Nothing to fasten, but it can turn round and face the microphones into your shirt, and the cord rubs.</p>
+      <p class="stl">STL: <a href="stl/demi_clip_B_tag_front_cover.stl">front cover</a> · <a href="stl/demi_clip_B_tag_back_shell.stl">back shell</a></p>
+    </article>
+    <article>
+      <div class="pair tC"><img src="media/concepts/concept_C_front.webp" width="600" height="600" alt="Concept C, front, with a light band and a front clip"><img src="media/concepts/concept_C_back.webp" width="600" height="600" alt="Concept C, back"></div>
+      <h3><span class="k">C</span> Pocket</h3>
+      <p>Rides in a chest pocket like a pen. Only the top 11 mm, which carries the microphones, and the clip show above the rim. It needs a shirt with a pocket, and the LED is hidden.</p>
+      <p class="stl">STL: <a href="stl/demi_clip_C_pocket_front_cover.stl">front cover</a> · <a href="stl/demi_clip_C_pocket_back_shell.stl">back shell</a> · <a href="stl/demi_clip_C_pocket_clip.stl">clip</a> · <a href="stl/demi_clip_C_pocket_band.stl">band</a></p>
+    </article>
+    <article>
+      <div class="pair tD"><img src="media/concepts/concept_D_front.webp" width="600" height="600" alt="Concept D, front, above an ID card sleeve"><img src="media/concepts/concept_D_back.webp" width="600" height="600" alt="Concept D, back"></div>
+      <h3><span class="k">D</span> Badge</h3>
+      <p>Becomes the top of an ID card holder on a lanyard. It looks at home wherever badges are worn, and nowhere else. Like B, it can flip.</p>
+      <p class="stl">STL: <a href="stl/demi_clip_D_badge_front_cover.stl">front cover</a> · <a href="stl/demi_clip_D_badge_back_shell.stl">back shell</a> · <a href="stl/demi_clip_D_badge_sleeve.stl">card sleeve</a></p>
+    </article>
+  </div>
+
+  <figure class="sheet">
+    <img src="media/compare.svg" width="1580" height="870" alt="Front and side views of concepts A to D at one scale, each with the reSpeaker Clip's 35 by 36 by 11.7 mm outline dashed over it">
+    <figcaption class="note">Front and side views at one scale. The dashed line on each is the reSpeaker Clip's published size (35 × 36 × 11.7 mm), for reference: every Demi Clip body is 2.2 mm wider, 1.2 mm taller and 0.25 mm thicker.</figcaption>
+  </figure>
+  <figure class="sheet">
+    <img src="media/worn.svg" width="2080" height="830" alt="Illustration: the four concepts on one body, drawn to scale">
+    <figcaption class="note">Generated illustration, not a photo. One unit is one millimetre throughout. The body uses mean adult dimensions from the AIST anthropometric database (shoulders 397.5 mm, head 238.7 × 161.9 mm); the 115 × 135 mm pocket is assumed.</figcaption>
+  </figure>
+
+  <div class="tablewrap">
+  <table class="compare">
+    <tr><th></th><th>A · Clip</th><th>B · Tag</th><th>C · Pocket</th><th>D · Badge</th></tr>
+    <tr><th>Worn</th><td>Clipped to any shirt edge</td><td>Cord round the neck</td><td>In a chest pocket</td><td>Lanyard with an ID card</td></tr>
+    <tr><th>Depth</th><td>11.95 mm outside the shirt, clip inside</td><td>11.95 mm</td><td>Mostly inside the pocket</td><td>11.95 mm</td></tr>
+    <tr><th>Microphones</th><td>Always face out</td><td>Face in if it turns</td><td>Above the rim</td><td>Face in if it flips</td></tr>
+    <tr><th>Daily use</th><td>Side button, front LED, dock on the back</td><td>Same</td><td>LED hidden in the pocket</td><td>Same as A</td></tr>
+    <tr><th>Rarely</th><td>microSD at the top edge</td><td>Same</td><td>Same</td><td>Same</td></tr>
+    <tr><th>Antenna</th><td>Bottom edge, away from the clip</td><td>Top edge</td><td>Top edge, above the rim</td><td>Top edge</td></tr>
+    <tr><th>Print</th><td>3 parts, clip glued</td><td>2 parts</td><td>4 parts, band and clip glued</td><td>3 parts</td></tr>
+    <tr><th>Open</th><td>Clip force, PETG creep</td><td>Rubbing noise</td><td>Needs a pocket; LED light pipe</td><td>Only suits badge wearers</td></tr>
+  </table>
+  </div>
+
+  <p class="note palette">Colours shown: graphite and warm grey (A), olive and sand (B), navy with a bone band (C), graphite with a frosted sleeve (D). All print in matte PETG.</p>
+</section>
+
+<section>
+  <p class="eyebrow">Not known yet</p>
+  <h2>37 mm across. About 12 mm deep.</h2>
+  <p class="intro">Here is what can't be known until a board exists:</p>
+  <table class="unknown">
+    <tr><th>Battery life</th><td class="empty">Not measured yet</td></tr>
+    <tr><th>Recording quality</th><td class="empty">Not measured yet</td></tr>
+    <tr><th>Weight</th><td class="empty">Not measured yet</td></tr>
+    <tr><th>Thickness</th><td>About 12 mm, estimated from part heights</td></tr>
+    <tr><th>Case</th><td class="empty">Printable concept; not printed or test-fitted yet</td></tr>
+  </table>
+</section>
+
+<section>
+  <p class="eyebrow">Design decisions</p>
+  <h2>What was left out, and why.</h2>
+  <div class="decisions">
+    <article><h3>No Wi-Fi</h3><p>The job is a log, not live transcription. Recordings wait on the card and come off over USB or Bluetooth, which saves a chip, its power and its board space.</p></article>
+    <article><h3>A certified module, not a bare chip</h3><p>The MDBT53-1M carries its own radio approvals, Japan's included. The board only has to keep a 3.7 mm strip clear for the antenna.</p></article>
+    <article><h3>No power-management IC</h3><p>A charger, a 3.3 V buck converter and three load switches do the job of the nPM1300. The card, the microphones and the flash can each be switched fully off.</p></article>
+    <article><h3>Speech-grade audio, on purpose</h3><p>Two PDM microphones share one bus. The aim is speech and the sound of a passing train, not music.</p></article>
+    <article><h3>A plain board any assembler can build</h3><p>Four layers, through-hole vias, nothing smaller than 0402. Every file is generated by a script, so a change is an edit and a rerun.</p></article>
+  </div>
+</section>
+
+<section id="status">
+  <p class="eyebrow">Status</p>
+  <h2>Designed and quoted. Not built.</h2>
+  <p class="intro">This is a personal design project. It isn't for sale and there's nothing to pre-order.</p>
+  <div class="status">
+    <div><div class="k">Design</div><div class="v">Done</div><p>Schematic, layout and routing. All design checks pass.</p></div>
+    <div><div class="k">Quotes</div><div class="v">Received</div><p>Three assemblers, 8 boards. JLCPCB’s is final; PCBWay and NextPCB are still under review.</p></div>
+    <div><div class="k">Manufacturing</div><div class="v no">Not started</div><p>Nothing ordered.</p></div>
+    <div><div class="k">Testing</div><div class="v no">Not started</div><p>Firmware compiles; it hasn't run on hardware.</p></div>
+  </div>
+  <div class="tablewrap">
+  <table class="quotes">
+    <tr><th>Assembler</th><th>Quote for 8 boards</th><th>Conditions (20 Dec 2026)</th></tr>
+    <tr><td>JLCPCB</td><td>$371.19</td><td>PCB $84.45, parts $110.13, assembly $164.11, DHL $12.50 (estimate). Excludes the radio module and its placement.</td></tr>
+    <tr><td>PCBWay</td><td>$198.52 + parts</td><td>Parts priced after their review.</td></tr>
+    <tr><td>NextPCB</td><td>$421.50 + shipping</td><td>Parts included, radio module excluded. Under review.</td></tr>
+  </table>
+  </div>
+  <div class="cta">
+    <a class="btn" href="https://github.com/Fialuxe/demi-clip">Design files on GitHub</a>
+    <span class="note">KiCad project, case STL files, generator scripts, fab files, firmware patch.</span>
+  </div>
+</section>
+
+<footer>
+  <p>Inspired by the <a href="https://github.com/Seeed-Studio/reSpeaker_Clip">reSpeaker Clip</a> by Seeed Studio. Power design after <a href="https://github.com/BasedHardware/omi">Omi</a>.</p>
+  <p>Not affiliated with or endorsed by Seeed Studio. reSpeaker is a trademark of Seeed Technology.</p>
+  <p>MIT License © 2026 Takuma Masuda.</p>
+</footer>
+
+</div>
+<script>
+/* Scroll scrubs through 36 pre-rendered frames. Without JS, or with reduced motion,
+   the last (fully open) frame stays, with its callouts. */
+(function () {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var root = document.getElementById("opening"), img = document.getElementById("seq");
+  var N = 36, src = [], cur = -1, queued = false;
+  for (var i = 0; i < N; i++) {
+    src.push("media/explode/f_" + (i < 10 ? "0" : "") + i + ".webp");
+    new Image().src = src[i];
+  }
+  document.documentElement.classList.add("anim");
+  function update() {
+    queued = false;
+    var r = root.getBoundingClientRect(), span = r.height - innerHeight;
+    var p = span > 0 ? -r.top / span : 1;
+    p = Math.min(1, Math.max(0, (p - 0.08) / 0.8));   /* short hold at both ends */
+    var k = Math.round(p * (N - 1));
+    if (k !== cur) { img.src = src[k]; cur = k; }
+    root.classList.toggle("open", k === N - 1);
+  }
+  function ask() { if (!queued) { queued = true; requestAnimationFrame(update); } }
+  addEventListener("scroll", ask, { passive: true });
+  addEventListener("resize", ask);
+  update();
+})();
+</script>
+</body>
+</html>

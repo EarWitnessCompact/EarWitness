@@ -1,0 +1,727 @@
+{
+ "queried_at": "2026-12-20T16:11:30+0900",
+ "results": {
+  "5031821852": [
+   {
+    "componentCode": "C587953",
+    "componentModelEn": "5031821852",
+    "componentBrandEn": "MOLEX",
+    "componentSpecificationEn": "SMD",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.0404
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.0176
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 1.0013
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 0.985
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 0.985
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 0.985
+     }
+    ],
+    "isBuyComponent": "0",
+    "noBuyReason": "This product is no longer manufactured.",
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/sd-card-memory-card-connector_molex-5031821852_C587953.html",
+    "urlSuffix": "MOLEX-5031821852/C587953",
+    "describe": "1.45mm Connector and Ejector MicroSD Card (TF Card) Push-Push SMD SD Card / Memory Card Connector ROHS",
+    "dataManualUrl": ""
+   },
+   {
+    "componentCode": "C29634707",
+    "componentModelEn": "5031821852.",
+    "componentBrandEn": "MOLEX",
+    "componentSpecificationEn": "-",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 6.667
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 6.667
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 6.667
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 2.6603
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 2.5724
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 2.5285
+     }
+    ],
+    "isBuyComponent": "0",
+    "noBuyReason": "This product is no longer manufactured.",
+    "lcscGoodsUrl": null,
+    "urlSuffix": "MOLEX-5031821852/C29634707",
+    "describe": "- Lack of specifications ROHS",
+    "dataManualUrl": null
+   }
+  ],
+  "DM3D-SF": [
+   {
+    "componentCode": "C719027",
+    "componentModelEn": "DM3D-SF",
+    "componentBrandEn": "HRS(Hirose)",
+    "componentSpecificationEn": "SMD",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 6131,
+    "canPresaleNumber": 5783,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.1511
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.9427
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.8385
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.7343
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.6724
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.6415
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/sd-card-memory-card-connector_hrs-hirose-dm3d-sf_C719027.html",
+    "urlSuffix": "HRS_Hirose-DM3DSF/C719027",
+    "describe": "-25℃~+85℃ 1.55mm Connector and Ejector MicroSD Card (TF Card) No Push-Pull SMD SD Card / Memory Card Connector ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410010230_HRS-Hirose-DM3D-SF_C719027.pdf"
+   },
+   {
+    "componentCode": "C3177037",
+    "componentModelEn": "DM3D-SF(41)",
+    "componentBrandEn": "HRS(Hirose)",
+    "componentSpecificationEn": "-",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 2.592
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 2.592
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 2.592
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 1.0029
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.9688
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.9508
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/sd-card-memory-card-connector_hrs-hirose-dm3d-sf-41_C3177037.html",
+    "urlSuffix": "HRS_Hirose-DM3D_SF_41/C3177037",
+    "describe": "-25℃~+85℃ 1.55mm Connector and Ejector MicroSD Card (TF Card) No Push-Pull - SD Card / Memory Card Connector ROHS",
+    "dataManualUrl": ""
+   }
+  ],
+  "1040310811": [
+   {
+    "componentCode": "C585350",
+    "componentModelEn": "1040310811",
+    "componentBrandEn": "MOLEX",
+    "componentSpecificationEn": "SMD",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 35384,
+    "canPresaleNumber": 34758,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.6643
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.5341
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.4689
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.4038
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.3452
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.324
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/sd-card-memory-card-connector_molex-1040310811_C585350.html",
+    "urlSuffix": "MOLEX-1040310811/C585350",
+    "describe": "-25℃~+85℃ 1.42mm Connector and Ejector MicroSD Card (TF Card) Push-Pull SMD SD Card / Memory Card Connector ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2407081302_MOLEX-1040310811_C585350.pdf"
+   }
+  ],
+  "TF PUSH": [],
+  "microSD push-pull": [],
+  "DST1610A": [
+   {
+    "componentCode": "C93230",
+    "componentModelEn": "DST1610A 32.768KHz",
+    "componentBrandEn": "KDS Daishinku",
+    "componentSpecificationEn": "SMD1610-2P",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.5357
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.4331
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.3875
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.3338
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.2443
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.2296
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/crystals_kds-daishinku-dst1610a-32-768khz_C93230.html",
+    "urlSuffix": "KDSDaishinku-DST1610A_32768KHz/C93230",
+    "describe": "-40℃~+85℃ 32.768kHz Crystal Oscillator ±20ppm SMD1610-2P Crystals ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_KDS-Daishinku-DST1610A-32-768KHz_C93230.pdf"
+   }
+  ],
+  "LQM18PN1R0MFRL": [
+   {
+    "componentCode": "C307603",
+    "componentModelEn": "LQM18PN1R0MFRL",
+    "componentBrandEn": "Murata Electronics",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 11970,
+    "canPresaleNumber": 11931,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1863
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1493
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1336
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.1139
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 3999,
+      "productPrice": 0.1013
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.0961
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/inductors-smd_murata-electronics-lqm18pn1r0mfrl_C307603.html",
+    "urlSuffix": "MurataElectronics-LQM18PN1R0MFRL/C307603",
+    "describe": "100MHz 1uH 250mΩ 950mA Multilayer inductor ±20% 0603 Inductors (SMD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_Murata-Electronics-LQM18PN1R0MFRL_C307603.pdf"
+   }
+  ],
+  "MWSD1608FE100KT": [
+   {
+    "componentCode": "C2836050",
+    "componentModelEn": "MWSD1608FE100KT",
+    "componentBrandEn": "Sunlord",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 3866,
+    "canPresaleNumber": 3768,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0644
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0523
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 2999,
+      "productPrice": 0.0463
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0385
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": 8999,
+      "productPrice": 0.0347
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": -1,
+      "productPrice": 0.0329
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/power-inductors_sunlord-mwsd1608fe100kt_C2836050.html",
+    "urlSuffix": "Sunlord-MWSD1608FE100KT/C2836050",
+    "describe": "1.85Ω 10uH 280mA Consumer grade Wire-wound inductor ±10% 0603 Inductors (SMD) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2405271639_Sunlord-MWSD1608FE100KT_C2836050.pdf"
+   }
+  ],
+  "W25Q64JVXGIQ": [
+   {
+    "componentCode": "C2940195",
+    "componentModelEn": "W25Q64JVXGIQ",
+    "componentBrandEn": "Winbond Elec",
+    "componentSpecificationEn": "XSON-8-EP(4x4)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 4012,
+    "canPresaleNumber": 3898,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 5.3499
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 4.5619
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 4.08
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 101,
+      "productPrice": 3.6779
+     },
+     {
+      "startNumber": 102,
+      "endNumber": 103,
+      "productPrice": 3.6779
+     },
+     {
+      "startNumber": 104,
+      "endNumber": -1,
+      "productPrice": 3.6779
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/nor-flash_winbond-elec-w25q64jvxgiq_C2940195.html",
+    "urlSuffix": "WinbondElec-W25Q64JVXGIQ/C2940195",
+    "describe": "-40℃~+85℃ 100,000 cycles 10uA 133MHz 2.7V~3.6V 20 Years 3ms 64Mbit SPI XSON-8-EP(4x4) NOR FLASH ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121830_Winbond-Elec-W25Q64JVXGIQ_C2940195.pdf"
+   },
+   {
+    "componentCode": "C9900164583",
+    "componentModelEn": "W25Q64JVXGIQ",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "SOP-8-150mil",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "isBuyComponent": "0",
+    "noBuyReason": "This product is no longer manufactured.",
+    "lcscGoodsUrl": null,
+    "urlSuffix": "JLCPCBAssembly-W25Q64JVXGIQ/C9900164583",
+    "describe": "SOP-8-150mil SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C5181316",
+    "componentModelEn": "W25Q64JVXGIQ TR",
+    "componentBrandEn": "Winbond Elec",
+    "componentSpecificationEn": "XSON-8(4x4)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.3579
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 1.3579
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 199,
+      "productPrice": 1.3579
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.5259
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.508
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.4982
+     }
+    ],
+    "isBuyComponent": "0",
+    "noBuyReason": "This product is no longer manufactured.",
+    "lcscGoodsUrl": null,
+    "urlSuffix": "WinbondElec-W25Q64JVXGIQTR/C5181316",
+    "describe": "-40℃~+85℃ 100,000 cycles 10uA 133MHz 2.7V~3.6V 20 Years 3ms 64Mbit SPI XSON-8(4x4) NOR FLASH ROHS",
+    "dataManualUrl": null
+   }
+  ],
+  "P25Q16SH-UXH-IR": [
+   {
+    "componentCode": "C7466821",
+    "componentModelEn": "P25Q16SH-UXH-IR",
+    "componentBrandEn": "PUYA",
+    "componentSpecificationEn": "USON-8(2x3)",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 1854,
+    "canPresaleNumber": 1797,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.4396
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.3468
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.3078
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.2573
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.2361
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.2215
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/nor-flash_puya-p25q16sh-uxh-ir_C7466821.html",
+    "urlSuffix": "PUYA-P25Q16SH_UXHIR/C7466821",
+    "describe": "-40℃~+85℃ 1.5ms 100,000 cycles 10uA 133MHz 16Mbit 16ms 2.3V~3.6V 20 Years 8ms Power-on reset、Hardware Write Protection、Software Write Protection、Write enable latch SPI USON-8(2x3) NOR FLASH ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308011410_PUYA--P25Q16SH-UXH-IR_C7466821.pdf"
+   }
+  ],
+  "TS3819ZJ": [
+   {
+    "componentCode": "C6386917",
+    "componentModelEn": "TS3819ZJ 160gf",
+    "componentBrandEn": "SHOU HAN",
+    "componentSpecificationEn": "SMD",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 27834,
+    "canPresaleNumber": 27782,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1262
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.101
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0883
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0788
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0712
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0675
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/tactile-switches_shou-han-ts3819zj-160gf_C6386917.html",
+    "urlSuffix": "SHOUHAN-TS3819ZJ160gf/C6386917",
+    "describe": "-30℃~+85℃ 1.6N 1.6mm 12V 2.9mm 3.9mm 500,000 cycles 50mA No Rectangular Button SMD(SMT) Tab SPST Surface Mount, Right Angle White With Bracket SMD Tactile Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2305231109_SHOU-HAN-TS3819ZJ-160gf_C6386917.pdf"
+   },
+   {
+    "componentCode": "C7430298",
+    "componentModelEn": "HX TS3819ZJ 160gf",
+    "componentBrandEn": "hanxia",
+    "componentSpecificationEn": "SMD",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1119
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.0885
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0767
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0679
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.0609
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0575
+     }
+    ],
+    "isBuyComponent": "0",
+    "noBuyReason": "This product is no longer manufactured.",
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/tactile-switches_hanxia-hx-ts3819zj-160gf_C7430298.html",
+    "urlSuffix": "hanxia-HX_TS3819ZJ160gf/C7430298",
+    "describe": "-30℃~+80℃ 1.6N 1.6mm 12V 2.9mm 3.9mm 500,000 Cycles 50mA No SMD(SMT) Tab SPST Square Button Surface Mount, Right Angle White With Bracket SMD Tactile Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2306191136_hanxia-HX-TS3819ZJ-160gf_C7430298.pdf"
+   }
+  ],
+  "KH-205580-DZ": [
+   {
+    "componentCode": "C530677",
+    "componentModelEn": "KH-205580-DZ",
+    "componentBrandEn": "Shenzhen Kinghelm Elec",
+    "componentSpecificationEn": "SMD,D=2mm",
+    "componentLibraryType": "expand",
+    "preferredComponentFlag": false,
+    "stockCount": 1328,
+    "canPresaleNumber": 1190,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.191
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.15
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1324
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1999,
+      "productPrice": 0.1106
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.1008
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": -1,
+      "productPrice": 0.095
+     }
+    ],
+    "isBuyComponent": "1",
+    "noBuyReason": null,
+    "lcscGoodsUrl": "https://www.lcsc.com/product-detail/pogo-pin-spring-probe-connector_shenzhen-kinghelm-elec-kh-205580-dz_C530677.html",
+    "urlSuffix": "Shenzhen_KinghelmElec-KH_205580DZ/C530677",
+    "describe": "1P 8mm Brass Gold Pogo Pin SMD,D=2mm Pogo Pin Spring Probe Connector ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404191039_Shenzhen-Kinghelm-Elec-KH-205580-DZ_C530677.pdf"
+   }
+  ]
+ }
+}

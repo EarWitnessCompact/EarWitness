@@ -1,0 +1,95 @@
+{
+ "queried_at": "2026-12-20T22:40:43+0900",
+ "results": {
+  "C2680319": [
+   {
+    "componentCode": "C2680319",
+    "componentModelEn": "TPS22916CYFPR",
+    "componentBrandEn": "Texas Instruments",
+    "componentSpecificationEn": "DSBGA-4(0.7x0.7)",
+    "componentLibraryType": "expand",
+    "stockCount": 27,
+    "canPresaleNumber": -25,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3957
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.3143
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2785
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.2296
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.2101
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.197
+     }
+    ],
+    "describe": "-40℃~+85℃ 1 1V~5.5V 2A 60mΩ Active High Load Switch Output discharge function、Soft-start、Reverse current blocking DSBGA-4(0.7x0.7) Power Distribution Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2303011100_Texas-Instruments-TPS22916CYFPR_C2680319.pdf"
+   }
+  ],
+  "C126835": [
+   {
+    "componentCode": "C126835",
+    "componentModelEn": "SP1005-01ETG",
+    "componentBrandEn": "Littelfuse",
+    "componentSpecificationEn": "SOD-882",
+    "componentLibraryType": "expand",
+    "stockCount": 8704,
+    "canPresaleNumber": 8621,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0849
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0663
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.057
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0502
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0447
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0419
+     }
+    ],
+    "describe": "-40℃~+125℃ 100nA 15.6V 30pF 6V 8.5V 8A@8/20us Bidirectional IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 TVS SOD-882 ESD and Surge Protection (TVS/ESD) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Littelfuse-SP1005-01ETG_C126835.pdf"
+   }
+  ]
+ }
+}

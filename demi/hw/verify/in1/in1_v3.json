@@ -1,0 +1,297 @@
+{
+ "board": "/private/tmp/claude-501/s/547272584697/scratchpad/v3/demi.kicad_pcb",
+ "in1_tracks": [
+  {
+   "net": "LED_R",
+   "mm": 23.6,
+   "class": "static",
+   "what": "LED (static)"
+  },
+  {
+   "net": "LED_G",
+   "mm": 19.6,
+   "class": "static",
+   "what": "LED (static)"
+  },
+  {
+   "net": "EN_SD",
+   "mm": 17.8,
+   "class": "static",
+   "what": "enable (static)"
+  }
+ ],
+ "in1_total_mm": 61.0,
+ "in1_gnd_pieces": 1,
+ "in1_gnd_area_mm2": 865.4,
+ "board_area_mm2": 1081.3,
+ "in1_area_taken_by_tracks_mm2": 31.1,
+ "fast_over_gap": [
+  {
+   "net": "UART_RX",
+   "layer": "B.Cu",
+   "mm_over_gap": 5.46,
+   "what": "UART"
+  },
+  {
+   "net": "NOR_MOSI",
+   "layer": "F.Cu",
+   "mm_over_gap": 4.29,
+   "what": "NOR SPI"
+  },
+  {
+   "net": "SWCLK",
+   "layer": "B.Cu",
+   "mm_over_gap": 3.61,
+   "what": "debug"
+  },
+  {
+   "net": "UART_TX",
+   "layer": "B.Cu",
+   "mm_over_gap": 3.42,
+   "what": "UART"
+  },
+  {
+   "net": "SD_MISO",
+   "layer": "B.Cu",
+   "mm_over_gap": 2.89,
+   "what": "SD SPI"
+  },
+  {
+   "net": "SWDIO",
+   "layer": "B.Cu",
+   "mm_over_gap": 2.83,
+   "what": "debug"
+  },
+  {
+   "net": "SD_MOSI",
+   "layer": "B.Cu",
+   "mm_over_gap": 2.28,
+   "what": "SD SPI"
+  },
+  {
+   "net": "SD_CS",
+   "layer": "F.Cu",
+   "mm_over_gap": 2.07,
+   "what": "SD SPI"
+  },
+  {
+   "net": "NOR_WP",
+   "layer": "B.Cu",
+   "mm_over_gap": 1.89,
+   "what": "NOR SPI"
+  },
+  {
+   "net": "SD_MOSI",
+   "layer": "F.Cu",
+   "mm_over_gap": 1.85,
+   "what": "SD SPI"
+  },
+  {
+   "net": "SD_SCK",
+   "layer": "F.Cu",
+   "mm_over_gap": 1.79,
+   "what": "SD SPI clock"
+  },
+  {
+   "net": "PDM_DIN",
+   "layer": "B.Cu",
+   "mm_over_gap": 1.52,
+   "what": "PDM data"
+  },
+  {
+   "net": "SD_SCK",
+   "layer": "B.Cu",
+   "mm_over_gap": 1.48,
+   "what": "SD SPI clock"
+  },
+  {
+   "net": "NOR_HOLD",
+   "layer": "F.Cu",
+   "mm_over_gap": 1.46,
+   "what": "NOR SPI"
+  },
+  {
+   "net": "USB_DP_C",
+   "layer": "B.Cu",
+   "mm_over_gap": 1.46,
+   "what": "USB FS 12 Mbps"
+  },
+  {
+   "net": "USB_DM_C",
+   "layer": "B.Cu",
+   "mm_over_gap": 1.36,
+   "what": "USB FS 12 Mbps"
+  },
+  {
+   "net": "NOR_SCK",
+   "layer": "B.Cu",
+   "mm_over_gap": 1.36,
+   "what": "NOR SPI clock"
+  },
+  {
+   "net": "PDM_CLK",
+   "layer": "B.Cu",
+   "mm_over_gap": 1.27,
+   "what": "PDM clock ~1-3 MHz"
+  },
+  {
+   "net": "USB_DM",
+   "layer": "F.Cu",
+   "mm_over_gap": 1.11,
+   "what": "USB FS 12 Mbps"
+  },
+  {
+   "net": "NOR_MISO",
+   "layer": "F.Cu",
+   "mm_over_gap": 1.11,
+   "what": "NOR SPI"
+  },
+  {
+   "net": "USB_DM_C",
+   "layer": "F.Cu",
+   "mm_over_gap": 1.06,
+   "what": "USB FS 12 Mbps"
+  },
+  {
+   "net": "PDM_DIN",
+   "layer": "F.Cu",
+   "mm_over_gap": 0.99,
+   "what": "PDM data"
+  },
+  {
+   "net": "USB_DP_C",
+   "layer": "F.Cu",
+   "mm_over_gap": 0.97,
+   "what": "USB FS 12 Mbps"
+  },
+  {
+   "net": "SD_CS",
+   "layer": "B.Cu",
+   "mm_over_gap": 0.97,
+   "what": "SD SPI"
+  },
+  {
+   "net": "NOR_SCK",
+   "layer": "F.Cu",
+   "mm_over_gap": 0.87,
+   "what": "NOR SPI clock"
+  },
+  {
+   "net": "USB_DP",
+   "layer": "F.Cu",
+   "mm_over_gap": 0.81,
+   "what": "USB FS 12 Mbps"
+  },
+  {
+   "net": "SWDIO",
+   "layer": "F.Cu",
+   "mm_over_gap": 0.75,
+   "what": "debug"
+  },
+  {
+   "net": "UART_TX",
+   "layer": "F.Cu",
+   "mm_over_gap": 0.73,
+   "what": "UART"
+  },
+  {
+   "net": "NOR_WP",
+   "layer": "F.Cu",
+   "mm_over_gap": 0.7,
+   "what": "NOR SPI"
+  },
+  {
+   "net": "SD_SCK_MCU",
+   "layer": "F.Cu",
+   "mm_over_gap": 0.62,
+   "what": "SD SPI clock"
+  },
+  {
+   "net": "SD_MISO",
+   "layer": "F.Cu",
+   "mm_over_gap": 0.59,
+   "what": "SD SPI"
+  },
+  {
+   "net": "NOR_CS",
+   "layer": "B.Cu",
+   "mm_over_gap": 0.49,
+   "what": "NOR SPI"
+  },
+  {
+   "net": "SD_SCK_MCU",
+   "layer": "B.Cu",
+   "mm_over_gap": 0.49,
+   "what": "SD SPI clock"
+  },
+  {
+   "net": "NOR_MOSI",
+   "layer": "B.Cu",
+   "mm_over_gap": 0.49,
+   "what": "NOR SPI"
+  },
+  {
+   "net": "NOR_HOLD",
+   "layer": "B.Cu",
+   "mm_over_gap": 0.49,
+   "what": "NOR SPI"
+  },
+  {
+   "net": "SWCLK",
+   "layer": "F.Cu",
+   "mm_over_gap": 0.49,
+   "what": "debug"
+  },
+  {
+   "net": "UART_RX",
+   "layer": "F.Cu",
+   "mm_over_gap": 0.49,
+   "what": "UART"
+  },
+  {
+   "net": "NOR_CS",
+   "layer": "F.Cu",
+   "mm_over_gap": 0.49,
+   "what": "NOR SPI"
+  },
+  {
+   "net": "PDM_CLK",
+   "layer": "F.Cu",
+   "mm_over_gap": 0.49,
+   "what": "PDM clock ~1-3 MHz"
+  },
+  {
+   "net": "NOR_MISO",
+   "layer": "B.Cu",
+   "mm_over_gap": 0.49,
+   "what": "NOR SPI"
+  },
+  {
+   "net": "XL2",
+   "layer": "F.Cu",
+   "mm_over_gap": 0.24,
+   "what": "32 kHz crystal"
+  },
+  {
+   "net": "DCCD",
+   "layer": "F.Cu",
+   "mm_over_gap": 0.12,
+   "what": "nRF DC/DC switch"
+  },
+  {
+   "net": "DCC",
+   "layer": "F.Cu",
+   "mm_over_gap": 0.12,
+   "what": "nRF DC/DC switch"
+  }
+ ],
+ "in1_in2_overlap": [
+  {
+   "nets": [
+    "EN_MIC",
+    "EN_SD"
+   ],
+   "mm": 1.96
+  }
+ ]
+}

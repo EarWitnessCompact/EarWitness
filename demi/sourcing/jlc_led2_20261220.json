@@ -1,0 +1,938 @@
+{
+ "queried_at": "2026-12-20T21:07:28+0900",
+ "results": {
+  "Green 0402 LED": [
+   {
+    "componentCode": "C9900236608",
+    "componentModelEn": "GreenLED",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "0402 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900236609",
+    "componentModelEn": "GreenLED",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "0402 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900302345",
+    "componentModelEn": "BLUE-GREEN",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "0402 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900037482",
+    "componentModelEn": "Green",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "LED-TH-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "LED-TH-2P New Arrivals ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900041074",
+    "componentModelEn": "green",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "LED-TH-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "LED-TH-2P New Arrivals ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900044166",
+    "componentModelEn": "GREEN",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "LED-TH-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "LED-TH-2P New Arrivals ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900045997",
+    "componentModelEn": "GREEN",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "LED-TH-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "LED-TH-2P New Arrivals ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900060366",
+    "componentModelEn": "Green",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "LED-SMD",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "LED-SMD New Arrivals ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900005854",
+    "componentModelEn": "0402_LEDGreen light",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0003
+     }
+    ],
+    "describe": "0402 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C2874840",
+    "componentModelEn": "F8GREEN",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "LED-TH-2_D9.2-P2.54",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0002
+     }
+    ],
+    "describe": "LED-TH-2_D9.2-P2.54 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900009588",
+    "componentModelEn": "GreenLED",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "LED0805",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0003
+     }
+    ],
+    "describe": "LED0805 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900016838",
+    "componentModelEn": "GreenLED",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "0602",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "0602 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900016840",
+    "componentModelEn": "GreenLED",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "0802",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "0802 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900024243",
+    "componentModelEn": "LEDGreen",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "LED0805",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "LED0805 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900130558",
+    "componentModelEn": "LEDGreen",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "LED3528-G",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "LED3528-G New Arrivals ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900179741",
+    "componentModelEn": "GREENLED",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "Plugin,D=3mm",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "Plugin,D=3mm SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900286321",
+    "componentModelEn": "greenLED",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "0602-G",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "0602-G SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900296385",
+    "componentModelEn": "LEDGREEN",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "Plugin,P=2.54mm",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "插件,P=2.54mm SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900337232",
+    "componentModelEn": "LEDGREEN",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "SMD",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "SMD SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900015880",
+    "componentModelEn": "LED-GREEN",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "SOT-23",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "SOT-23 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900016901",
+    "componentModelEn": "LED4GREEN",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "-",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "- SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900022508",
+    "componentModelEn": "GREEN-LED",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "LED0402",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "LED0402 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900023196",
+    "componentModelEn": "LED,green",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "LED-0603",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "LED-0603 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900024251",
+    "componentModelEn": "Led Green",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "LED_D3.0mm",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "LED_D3.0mm SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900047673",
+    "componentModelEn": "GREEN_LED",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "LED-TH-2P",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "LED-TH-2P New Arrivals ROHS",
+    "dataManualUrl": null
+   }
+  ],
+  "0402 Green": [
+   {
+    "componentCode": "C9900236608",
+    "componentModelEn": "GreenLED",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "0402 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900236609",
+    "componentModelEn": "GreenLED",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "0402 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900302345",
+    "componentModelEn": "BLUE-GREEN",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "0402 SMT ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900005854",
+    "componentModelEn": "0402_LEDGreen light",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0003
+     }
+    ],
+    "describe": "0402 SMT ROHS",
+    "dataManualUrl": null
+   }
+  ],
+  "19-21/GHC": [
+   {
+    "componentCode": "C2986048",
+    "componentModelEn": "19-21/GHC-YR1S2/4T",
+    "componentBrandEn": "Everlight Elec",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "expand",
+    "stockCount": 25057,
+    "canPresaleNumber": 24698,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 19,
+      "productPrice": 0.0238
+     },
+     {
+      "startNumber": 20,
+      "endNumber": 59,
+      "productPrice": 0.0184
+     },
+     {
+      "startNumber": 60,
+      "endNumber": 199,
+      "productPrice": 0.0154
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 999,
+      "productPrice": 0.0135
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1999,
+      "productPrice": 0.012
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": -1,
+      "productPrice": 0.0111
+     }
+    ],
+    "describe": "-40℃~+85℃ 100° 25mA 3.3V 518nm 520nm~535nm 95mW Discrete Diode Green Water Clear 0603 LED Indication - Discrete ROHS",
+    "dataManualUrl": ""
+   },
+   {
+    "componentCode": "C2973113",
+    "componentModelEn": "19-21/GHC-YR1S2/3T",
+    "componentBrandEn": "Everlight Elec",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.059
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0473
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0414
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.037
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0334
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0316
+     }
+    ],
+    "describe": "-40℃~+85℃ 110° 199mcd 20mA 3.3V 518nm 520nm~535nm 95mW Discrete Diode Emerald Green Top-mount Water Clear 0603 LED Indication - Discrete ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2202101201_Everlight-Elec-19-21-GHC-YR1S2-3T_C2973113.pdf"
+   },
+   {
+    "componentCode": "C2986005",
+    "componentModelEn": "19-21/GHC-YP1Q2TY/4T",
+    "componentBrandEn": "Everlight Elec",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "expand",
+    "stockCount": 3406,
+    "canPresaleNumber": 3404,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0357
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0281
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 3999,
+      "productPrice": 0.0238
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.0204
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 19999,
+      "productPrice": 0.0183
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0171
+     }
+    ],
+    "describe": "0603 LED Indication - Discrete ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2211181030_Everlight-Elec-19-21-GHC-YP1Q2TY-4T_C2986005.pdf"
+   },
+   {
+    "componentCode": "C605453",
+    "componentModelEn": "19-21/GHC-YR1S2M/3T",
+    "componentBrandEn": "Everlight Elec",
+    "componentSpecificationEn": "0603",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.0881
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.071
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.0626
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2999,
+      "productPrice": 0.0562
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 5999,
+      "productPrice": 0.051
+     },
+     {
+      "startNumber": 6000,
+      "endNumber": -1,
+      "productPrice": 0.0486
+     }
+    ],
+    "describe": "-40℃~+85℃ 100° 112mcd~285mcd 2.75V~3.95V 20mA 518nm 520nm~535nm 95mW Emerald Green Water Clear 0603 LED Indication - Discrete ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2006161533_Everlight-Elec-19-21-GHC-YR1S2M-3T_C605453.pdf"
+   }
+  ],
+  "LTST-C281KGKT": [
+   {
+    "componentCode": "C160479",
+    "componentModelEn": "LTST-C281KGKT",
+    "componentBrandEn": "Lite-On",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 47369,
+    "canPresaleNumber": 36143,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0508
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0408
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0355
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0318
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0287
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0272
+     }
+    ],
+    "describe": "-30℃~+85℃ 130° 20mA 2V 35mcd 571nm 574nm 75mW Discrete Diode Water Clear Yellow Green 0402 LED Indication - Discrete ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231610_Lite-On-LTST-C281KGKT_C160479.pdf"
+   },
+   {
+    "componentCode": "C364551",
+    "componentModelEn": "LTST-C281KGKT-5A",
+    "componentBrandEn": "Lite-On",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 28649,
+    "canPresaleNumber": 27408,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0443
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0355
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.031
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0277
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.025
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0237
+     }
+    ],
+    "describe": "-30℃~+85℃ 130° 2V 4.5mcd、28mcd 567.5nm~576.5nm 574nm 5mA 75mW Discrete Diode Water Clear Yellow Green 0402 LED Indication - Discrete ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121618_Lite-On-LTST-C281KGKT-5A_C364551.pdf"
+   }
+  ]
+ }
+}
