@@ -37,7 +37,7 @@ header.top nav a:hover { color: var(--fg); }
 .hero .stage { background: radial-gradient(ellipse at 50% 30%, #ffffff 0%, #ebe8e1 75%); border: 1px solid var(--line); border-radius: 20px; padding: clamp(18px, 5vw, 56px) clamp(14px, 4vw, 48px); }
 .hero figure img { width: 100%; }
 .hero figcaption { margin-top: 14px; }
-.hero .stage img { display: block; }
+.hero .stage img { display: block; max-width: 620px; margin: 0 auto; }
 .facts { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 28px; margin: 22px 0 0; padding: 0; list-style: none; font-size: 15px; }
 .facts b { font-variant-numeric: tabular-nums; }
 
@@ -108,22 +108,46 @@ dl.spec dd { margin: 0; font-weight: 600; text-align: right; font-variant-numeri
 footer { border-top: 1px solid var(--line); padding: 34px 0 60px; color: var(--muted); font-size: 14px; }
 footer p { margin: 5px 0; }
 
-/* wearing it */
-.concepts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-.concepts article { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 12px 12px 18px; }
-.concepts article > :not(.pair) { margin-left: 8px; margin-right: 8px; }
-.concepts .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; border-radius: 10px; padding: 8px; }
-.concepts .tA { background: linear-gradient(160deg, #eceeec, #dfe1df); }
-.concepts .tB { background: linear-gradient(160deg, #efede4, #e2dfd2); }
-.concepts .tC { background: linear-gradient(160deg, #e9ecf1, #dde1e8); }
-.concepts .tD { background: linear-gradient(160deg, #ecefef, #dfe4e6); }
-.concepts .pair img { width: 100%; height: auto; display: block; }
-.concepts h3 { margin: 14px 0 6px; font-size: 19px; display: flex; align-items: center; gap: 10px; }
-.concepts h3 .k { width: 28px; height: 28px; border-radius: 8px; background: var(--fg); color: #fff; font-size: 14px; display: grid; place-items: center; }
-.concepts p { margin: 0 0 8px; color: var(--muted); font-size: 15px; }
-.concepts .stl { font-size: 13.5px; margin: 0; }
+/* views and scenes */
+.views { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.views figure, .scenes figure { margin: 0; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+.views img, .scenes img { width: 100%; height: auto; display: block; border-radius: 8px; }
+.views figcaption, .scenes figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+.views figcaption b, .scenes figcaption b { color: var(--fg); font-weight: 650; }
+.scenes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 18px; }
+.scene-note { margin-top: 14px; }
+/* to-scale drawings */
+.scale { margin: 0; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+.scale img { width: 100%; height: auto; display: block; }
+.scale + .scale { margin-top: 18px; }
+.scale figcaption { margin-top: 10px; }
+.dims { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0 36px; margin: 34px 0 0; }
+.dims div { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.dims dt { color: var(--muted); } .dims dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+/* build */
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 0 0 30px; padding: 0; list-style: none; counter-reset: s; }
+.steps li { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 10px 10px 14px; font-size: 14.5px; }
+.steps img { width: 100%; height: auto; display: block; border-radius: 8px; background: #fff; }
+.steps b { display: block; margin: 10px 4px 2px; }
+.steps span { display: block; margin: 0 4px; color: var(--muted); font-size: 13.5px; }
+.links { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.links a { display: block; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; text-decoration: none; color: var(--fg); }
+.links a b { display: block; font-size: 16px; margin-bottom: 4px; }
+.links a span { color: var(--muted); font-size: 14px; }
+.links a:hover { border-color: var(--fg); }
+/* list follows the opening */
+.anim ol.parts li { transition: opacity .3s ease; }
+/* the whole list has to fit beside the sticky picture: on desktop only name and size, the role shows for the part in focus */
+@media (min-width: 821px) {
+  .anim .sticky ol.parts li { padding: 9px 0; }
+  .anim .sticky ol.parts .role { display: none; }
+  .anim .scrolly.open .sticky ol.parts .role { display: block; }
+}
+@media (min-width: 821px) and (max-height: 1000px) {
+  .anim .scrolly.open .sticky ol.parts .role { display: none; }
+}
+.anim .scrolly:not(.open) ol.parts li:not(.on) { opacity: .38; }
 .sheet { margin: 40px 0 0; }
-.palette { margin-top: 22px; }
 .sheet img { width: 100%; height: auto; display: block; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; }
 .sheet figcaption { margin-top: 10px; }
 .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 36px; }
@@ -141,14 +165,15 @@ table.quotes td:nth-child(2) { font-weight: 600; white-space: nowrap; font-varia
   .anim .scrolly { height: auto; }
   .anim .sticky { position: static; height: auto; display: block; }
   .anim .seq { position: sticky; top: 0; z-index: 1; height: 62vh; max-height: none; aspect-ratio: auto; background: var(--bg); box-shadow: 0 30px 0 var(--bg); }
-  .anim .seq figcaption { bottom: -44px; padding-bottom: 8px; background: var(--bg); }
+  .anim .seq figcaption { bottom: -44px; padding-bottom: 8px; background: var(--bg); box-shadow: 0 18px 14px var(--bg); }
   .anim .parts { position: relative; padding: 36px 0 30vh; }
   .status { grid-template-columns: 1fr 1fr; }
   section { padding: 56px 0; }
   .wrap { padding: 0 20px; }
   header.top nav a { margin-left: 14px; }
   header.top nav a:not(:last-child) { display: none; }
-  .concepts { grid-template-columns: 1fr; }
+  .views, .scenes { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: 1fr 1fr; }
   .sheet { overflow-x: auto; }
   .sheet img { min-width: 640px; }
   table.quotes td:nth-child(2) { white-space: normal; }

@@ -1,0 +1,43 @@
+/* Earwitness compact MCUboot overlay (2026-12-21, verification F-01 / F-02).
+ * Applied after boards/seeed/clip/sysbuild/mcuboot.overlay with
+ *   -Dmcuboot_EXTRA_DTC_OVERLAY_FILE=<this file>
+ * Earwitness compact has no nPM1300, no OLED, no I2C, no nRF7002 coex: those Clip nodes
+ * are switched off, so MCUboot no longer drives P0.04/P0.05 (I2C1, Earwitness compact:
+ * VBAT_SENSE / unused), P1.08 (OLED rail, Earwitness compact: LED_R), P1.02/P1.03/P1.09
+ * or the coex pins. SD power for the recovery "erase SD" command is the
+ * TPS22916C load switch on P1.07 (sd_vdd), as in the application.
+ */
+/ {
+	sd_vdd: regulator-sd {
+		compatible = "regulator-fixed";
+		regulator-name = "sd_vdd";
+		enable-gpios = <&gpio1 7 GPIO_ACTIVE_HIGH>;
+		startup-delay-us = <1000>;
+	};
+};
+
+&i2c1 { status = "disabled"; };
+&npm1300 { status = "disabled"; };
+&npm1300_regulators { status = "disabled"; };
+&npm1300_buck1 { status = "disabled"; };
+&npm1300_ldo2 { status = "disabled"; };
+&npm1300_gpio { status = "disabled"; };
+&i2c2 { status = "disabled"; };
+&ch1115 { status = "disabled"; };
+&oled_reg { status = "disabled"; };
+&nrf_radio_coex { status = "disabled"; };
+
+/* W25Q64JV, see trial_earwitness.overlay */
+&spi_flash {
+	jedec-id = [ef 40 17];
+	/delete-property/ sfdp-bfp;
+	/delete-property/ quad-enable-requirements;
+};
+
+/* 2026-12-21: U6 is a TPS22916CN (slow turn-on, no discharge). Give the
+ * W25Q64JV rail time to settle before spi_nor (init priority 80) reads the
+ * JEDEC ID right after this regulator (priority 75). 3 ms is a margin, not
+ * a datasheet figure: the TPS22916CN rise time was not re-read. */
+&flash_vdd {
+	startup-delay-us = <3000>;
+};

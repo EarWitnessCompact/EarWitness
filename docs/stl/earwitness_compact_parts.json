@@ -1,0 +1,38 @@
+{
+ "front_cover": {
+  "size": [
+   59.0,
+   37.2,
+   5.4
+  ],
+  "volume_mm3": 3354.9,
+  "mass_petg_g": 4.26
+ },
+ "back_shell": {
+  "size": [
+   59.0,
+   37.2,
+   3.15
+  ],
+  "volume_mm3": 3120.7,
+  "mass_petg_g": 3.96
+ },
+ "clip": {
+  "size": [
+   6.7,
+   37.4,
+   36.4
+  ],
+  "volume_mm3": 3689.4,
+  "mass_petg_g": 4.69
+ },
+ "keeper": {
+  "size": [
+   36.2,
+   13.0,
+   3.0
+  ],
+  "volume_mm3": 1050.2,
+  "mass_petg_g": 1.33
+ }
+}

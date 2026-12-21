@@ -10,12 +10,12 @@ Blender 4.4 (bpy), Workbench engine.
 Frame: 1 unit = 1 mm. Origin at the centre of the outline, +y up when worn (microphone end),
 +z away from the body. Board bottom face is z = 0.
 
-Shape B1 (demi/fix_20261221 shape study, chosen 2026-12-21): the 33 x 33 mm board on the left,
+Shape B1 (earwitness/fix_20261221 shape study, chosen 2026-12-21): the 33 x 33 mm board on the left,
 the cell beside it on the right, one layer deep.
   outline 59.0 x 37.2 = wall 1.8 + board bay 33.6 + divider 0.8 + cell bay 21.0 + wall 1.8
   thickness 7.0: front wall 1.2, front parts 1.85 (module), board 0.8, back gap 1.75 (J3 1.65
   mated [A]), back wall 1.4. Cell bay: front wall 1.0, cell 4.3 max + 0.4, back wall 1.0... see Z_*.
-Board data (KiCad coordinates, y down, antenna strip y 0..3.75), from demi/hw/gen_pcb.py:
+Board data (KiCad coordinates, y down, antenna strip y 0..3.75), from earwitness/hw/gen_pcb.py:
   mic ports (holes in the board)   (4.2, 5.0), (28.8, 5.0)  -> front ports, 7.1 mm below the top edge
   LEDs D3 / D4                     (4.4, 26.05) / (4.4, 27.45)
   button SW1 TS-1187A (top push)   (30.05, 12.0), 5.1 x 5.1 x 1.5
@@ -318,7 +318,8 @@ def fit(groups, view_dir, w, h, margin=0.06, up="Y"):
     xs = [p.x for p in pts]; ys = [p.y for p in pts]
     cx, cy = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
     sx, sy = max(xs) - min(xs), max(ys) - min(ys)
-    scale = max(sx, sy * w / h) / (1 - 2 * margin)
+    # Blender's ortho_scale spans the longer side of the frame
+    scale = (max(sx, sy * w / h) if w >= h else max(sx * h / w, sy)) / (1 - 2 * margin)
     off = cam.matrix_world.to_3x3() @ Vector((cx, cy, 0))
     return camera(tuple(view_dir * 700 + off), tuple(off), scale, up)
 
@@ -409,7 +410,7 @@ elif MODE == "scenes":
     shoot(f"{out}/ec_scene_keeper.png", 1400, 1000)
 
 elif MODE == "explode":
-    glb, out, N = argv[1], argv[2], int(argv[3])
+    glb, out, N = argv[1], argv[2], int(argv[3])      # N = 0: labels only
     os.makedirs(out, exist_ok=True)
     ps = parts(); brd = board(glb); cell, pad, mags = inner_parts()
     ps["keeper"].location = (0, 0, ZB)          # starts at the back face, moves away
@@ -417,7 +418,7 @@ elif MODE == "explode":
     moves = [("1", "front_cover", ps["front_cover"], (0, 0, 58.0)),
              ("2", "board", brd, (0, 0, 36.0)),
              ("3", "cell", cell, (0, 0, 22.0)),
-             ("4", "pad", pad, (0, 0, 12.0)),
+             ("4", "pad", pad, (-3.0, -10.0, 29.0)),   # out from under the cell, toward the viewer
              ("5", "back_shell", ps["back_shell"], (0, 0, 0)),
              ("6", "magnets", mags[0], (0, 0, -14.0)), ("6", "magnets", mags[1], (0, 0, -14.0)),
              ("7", "clip", ps["clip"], (0, 0, -30.0)),
@@ -442,13 +443,52 @@ elif MODE == "explode":
         group = [m for n_, k_, m, _ in moves if k_ == key]
         a, b = bbox(group)
         pts = [project((x, y, z)) for x in (a.x, b.x) for y in (a.y, b.y) for z in (a.z, b.z)]
-        anc = min(pts, key=lambda p: p[0])
-        labels.append(dict(n=num, key=key, x=round(anc[0], 1), y=round((min(p[1] for p in pts) + max(p[1] for p in pts)) / 2, 1),
+        anc = min(pts, key=lambda p: p[0]); anr = max(pts, key=lambda p: p[0])
+        labels.append(dict(n=num, key=key, x=round(anc[0], 1), xr=round(anr[0], 1),
+                           y=round((min(p[1] for p in pts) + max(p[1] for p in pts)) / 2, 1),
                            size_mm=[round(v, 2) for v in (b - a)]))
     json.dump(dict(w=Wd, h=Hd, labels=labels), open(f"{out}/labels.json", "w"), indent=1)
     for i in range(N):
         pose(i / (N - 1)); shoot(f"{out}/f_{i:02d}.png", Wd, Hd)
     print("EXPLODE done", N)
+
+elif MODE == "steps":
+    # assembly-guide pictures: the same parts, added one stage at a time, from one camera
+    glb, out = argv[1], argv[2]; os.makedirs(out, exist_ok=True)
+    ps = parts(); brd = board(glb); cell, pad, mags = inner_parts()
+    # battery leads (drawn simply): from the cell's lower end, through the divider notch,
+    # under the board's right edge, up to J3
+    wires = []
+    for k, (col, dx) in enumerate((("#c0392b", 0.0), ("#222222", 0.7))):
+        m = mat(f"wire{k}", col)
+        xw = B(32.5, 0)[0] + dx; yj = B(0, 21.0 + 1.5 - dx)[1]; xc = XC - 4 + dx * 2
+        zw = (-1.45 + k * 0.05, -0.85 + k * 0.05)
+        wires += [box("w", xc - 0.3, xc + 0.3, CELL_Y[0] - 1.6 - dx, CELL_Y[0] + 0.1, *zw, m),
+                  box("w", xw - 0.3, xc + 0.3, CELL_Y[0] - 1.6 - dx, CELL_Y[0] - 1.0 - dx, *zw, m),
+                  box("w", xw - 0.3, xw + 0.3, CELL_Y[0] - 1.6 - dx, yj, *zw, m)]
+    stages = [
+        ("step1_magnets", [ps["back_shell"]] + mags),
+        ("step2_board", [ps["back_shell"], brd] + mags),
+        ("step3_cell", [ps["back_shell"], brd, cell, pad] + mags + wires),
+        ("step4_closed", [ps["front_cover"], ps["back_shell"], brd, cell, pad] + mags + wires),
+    ]
+    allobj = [ps["front_cover"], ps["back_shell"], brd, cell, pad] + mags + wires
+    ps["clip"].hide_render = True; ps["keeper"].hide_render = True
+    fit([[ps["back_shell"], ps["front_cover"]]], Vector((0.32, -0.55, 0.77)).normalized(), 1400, 1000, margin=0.05)
+    for name, show in stages:
+        for o in allobj:
+            vis = o in show
+            o.hide_render = not vis
+            for c in o.children_recursive: c.hide_render = not vis
+        shoot(f"{out}/{name}.png", 1400, 1000)
+    # the two ways to wear it, from the back
+    for o in allobj:
+        o.hide_render = False
+        for c in o.children_recursive: c.hide_render = False
+    ps["clip"].hide_render = False
+    fit([[ps["back_shell"], ps["clip"]]], BACK_DIR, 1400, 1000, margin=0.06)
+    shoot(f"{out}/step5_clip.png", 1400, 1000)
+    print("STEPS done")
 
 elif MODE == "check":
     from mathutils.bvhtree import BVHTree

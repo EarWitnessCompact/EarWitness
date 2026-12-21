@@ -1,4 +1,4 @@
-"""Demi Clip case concepts A-D: printable parts, STL export and quick renders.
+"""Earwitness compact case concepts A-D: printable parts, STL export and quick renders.
 Blender 4.4, Workbench engine (no ray tracing; a frame takes about a second).
 
   Blender -b --factory-startup -P concepts.py -- renders <outdir>
@@ -8,7 +8,7 @@ Blender 4.4, Workbench engine (no ray tracing; a frame takes about a second).
 The pictures and the STL files are made from the same meshes.
 
 Frame: 1 unit = 1 mm. Origin at the case centre, +y up when worn, +z away from the body.
-Board data (demi/hw/pcb/demi.kicad_pcb, KiCad coordinates, y down, antenna strip y 0..3.75):
+Board data (earwitness/hw/pcb/earwitness.kicad_pcb, KiCad coordinates, y down, antenna strip y 0..3.75):
   mic ports (holes in the board)  (4.2, 5.0), (28.8, 5.0)
   status LEDs D3 / D4             (4.4, 26.05) / (4.4, 27.45)
   side switch SW1 (EVQPUC02K)     right edge, y 8.1..16.0, actuator to x 33.22
@@ -19,7 +19,7 @@ Board data (demi/hw/pcb/demi.kicad_pcb, KiCad coordinates, y down, antenna strip
   battery plug J3 (Molex 78171-0002) back face, x 25.4..30.6, y 26.6..32.5
   NTC RT1 + 4.5 mm gap pad        (16.2, 12.8)
   cell EEMB LP402030, max 31 x 20.5 x 4.3 window x 1.0..32.0, y 5.5..26.5 (fix_20261221)
-Stack (demi_circuit_20261220.md 4.4): front wall 1.2, front parts 1.85, board 0.8,
+Stack (earwitness_circuit_20261220.md 4.4): front wall 1.2, front parts 1.85, board 0.8,
   back gap 1.6, cell 5.0, back wall 1.5  -> 11.95 mm. Board bottom face is z = 0.
   2026-12-21: the cell is 4.3 max (LP402030), so 0.88 mm is left under the microSD socket.
 """
@@ -346,7 +346,7 @@ elif MODE == "stl":
             lo, hi = bbox([o]); o.location -= Vector((0, 0, lo.z)); bpy.context.view_layer.update()
             bpy.ops.object.select_all(action="DESELECT"); o.select_set(True)
             bpy.context.view_layer.objects.active = o
-            path = f"{out}/demi_clip_{k}_{CONCEPTS[k]['name'].lower()}_{n}.stl"
+            path = f"{out}/earwitness_compact_{k}_{CONCEPTS[k]['name'].lower()}_{n}.stl"
             bpy.ops.wm.stl_export(filepath=path, export_selected_objects=True, apply_modifiers=True)
             lo, hi = bbox([o])
             bm = bmesh.new(); bm.from_mesh(o.data)
