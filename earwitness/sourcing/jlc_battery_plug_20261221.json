@@ -1,0 +1,484 @@
+{
+ "queried_at": "2026-12-21T13:53:48+0000",
+ "results": {
+  "781720002": [
+   {
+    "componentCode": "C338929",
+    "componentModelEn": "A1201H-2P",
+    "componentBrandEn": "CJT(Changjiang Connectors)",
+    "componentSpecificationEn": "P=1.2mm",
+    "componentLibraryType": "expand",
+    "stockCount": 10,
+    "canPresaleNumber": 10,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0359
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 999,
+      "productPrice": 0.0279
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1999,
+      "productPrice": 0.0235
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0209
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0186
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0175
+     }
+    ],
+    "describe": "-40℃~+105℃ 1 1.2mm 1x2P 2 Black Non-Latching PA66 UL94V-0 Without Fins P=1.2mm Housings (Wire To Board / Wire To Wire ) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_CJT-Changjiang-Connectors-A1201H-2P_C338929.pdf"
+   },
+   {
+    "componentCode": "C5292532",
+    "componentModelEn": "HDGC1202H-2P",
+    "componentBrandEn": "HDGC",
+    "componentSpecificationEn": "P=1.2mm",
+    "componentLibraryType": "expand",
+    "stockCount": 1155,
+    "canPresaleNumber": 1155,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.032
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0248
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0209
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0178
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0157
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0146
+     }
+    ],
+    "describe": "1 1.2mm 1x2P 2 Black Male Non-Latching PA66 Pico-EZmate(MX 1.2) UL94V-0 Without Fins P=1.2mm Housings (Wire To Board / Wire To Wire ) ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2212011530_HDGC-HDGC1202H-2P_C5292532.pdf"
+   },
+   {
+    "componentCode": "C22438479",
+    "componentModelEn": "IPCW120H12LB060",
+    "componentBrandEn": "INCP",
+    "componentSpecificationEn": "P=1.2mm",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0342
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 999,
+      "productPrice": 0.0269
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1999,
+      "productPrice": 0.023
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0206
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0185
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0173
+     }
+    ],
+    "describe": "-25℃~+85℃ 1 1.2mm 1x2P 2 Black LCP Non-Latching UL94V-0 Without Fins P=1.2mm Housings (Wire To Board / Wire To Wire ) ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2407181722_INCP-IPCW120H12LB060_C22438479.pdf"
+   },
+   {
+    "componentCode": "C505024",
+    "componentModelEn": "781720002",
+    "componentBrandEn": "MOLEX",
+    "componentSpecificationEn": "P=1.2mm",
+    "componentLibraryType": "expand",
+    "stockCount": 39170,
+    "canPresaleNumber": 39170,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0465
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0422
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0401
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0386
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0373
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0367
+     }
+    ],
+    "describe": "-40℃~+105℃ 1 1.2mm 1x2P 2 Black Non-Latching Pico-EZmate(MX 1.2) UL94V-0 P=1.2mm Housings (Wire To Board / Wire To Wire ) ROHS",
+    "dataManualUrl": ""
+   }
+  ],
+  "781720410": [
+   {
+    "componentCode": "C338934",
+    "componentModelEn": "A1201-GP",
+    "componentBrandEn": "CJT(Changjiang Connectors)",
+    "componentSpecificationEn": "-",
+    "componentLibraryType": "expand",
+    "stockCount": 10089,
+    "canPresaleNumber": 10089,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0271
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0211
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 14999,
+      "productPrice": 0.0176
+     },
+     {
+      "startNumber": 15000,
+      "endNumber": 29999,
+      "productPrice": 0.0155
+     },
+     {
+      "startNumber": 30000,
+      "endNumber": 44999,
+      "productPrice": 0.0137
+     },
+     {
+      "startNumber": 45000,
+      "endNumber": -1,
+      "productPrice": 0.0128
+     }
+    ],
+    "describe": "0.63mm 28~32 50V Gold Phosphor bronze - Housing Contact ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_CJT-Changjiang-Connectors-A1201-GP_C338934.pdf"
+   },
+   {
+    "componentCode": "C5292537",
+    "componentModelEn": "HDGC1202-T",
+    "componentBrandEn": "HDGC",
+    "componentSpecificationEn": "-",
+    "componentLibraryType": "expand",
+    "stockCount": 8250,
+    "canPresaleNumber": 8250,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0199
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0155
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 4999,
+      "productPrice": 0.013
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 19999,
+      "productPrice": 0.0115
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 39999,
+      "productPrice": 0.0098
+     },
+     {
+      "startNumber": 40000,
+      "endNumber": -1,
+      "productPrice": 0.0091
+     }
+    ],
+    "describe": "0.7mm 30~36 Gold Phosphor bronze - Housing Contact ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2212011530_HDGC-HDGC1202-T_C5292537.pdf"
+   },
+   {
+    "componentCode": "C22438480",
+    "componentModelEn": "IPCW120TF1P0T6A",
+    "componentBrandEn": "INCP",
+    "componentSpecificationEn": "-",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0243
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0189
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.016
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0142
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0127
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0118
+     }
+    ],
+    "describe": "- Housing Contact ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2405231102_INCP-IPCW120TF1P0T6A_C22438480.pdf"
+   },
+   {
+    "componentCode": "C505105",
+    "componentModelEn": "781720410",
+    "componentBrandEn": "MOLEX",
+    "componentSpecificationEn": "-",
+    "componentLibraryType": "expand",
+    "stockCount": 12250,
+    "canPresaleNumber": 12250,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0745
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0616
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0553
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0505
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 29999,
+      "productPrice": 0.0447
+     },
+     {
+      "startNumber": 30000,
+      "endNumber": -1,
+      "productPrice": 0.0427
+     }
+    ],
+    "describe": "0.055~0.089 0.6mm~0.7mm 28~30 50V Copper alloy Gold Pico-EZmate(MX 1.2) - Housing Contact ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2407021102_MOLEX-781720410_C505105.pdf"
+   },
+   {
+    "componentCode": "C3264825",
+    "componentModelEn": "0781720410",
+    "componentBrandEn": "MOLEX",
+    "componentSpecificationEn": "-",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.0207
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.0207
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.0207
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.008
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.0078
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0076
+     }
+    ],
+    "describe": "Gold - Housing Contact ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404030919_MOLEX-0781720410_C3264825.pdf"
+   }
+  ],
+  "781720411": [
+   {
+    "componentCode": "C565266",
+    "componentModelEn": "781720411",
+    "componentBrandEn": "MOLEX",
+    "componentSpecificationEn": "-",
+    "componentLibraryType": "expand",
+    "stockCount": 61490,
+    "canPresaleNumber": 61490,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0406
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0325
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0284
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0253
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0219
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0207
+     }
+    ],
+    "describe": "0.055~0.089 0.6mm~0.7mm 28~30 50V Gold Pico-EZmate(MX 1.2) - Housing Contact ROHS",
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2206301915_MOLEX-781720411_C565266.pdf"
+   },
+   {
+    "componentCode": "C6376814",
+    "componentModelEn": "0781720411",
+    "componentBrandEn": "MOLEX",
+    "componentSpecificationEn": "-",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.0276
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.0276
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.0276
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.011
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.0107
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0105
+     }
+    ],
+    "describe": "Gold - Housing Contact ROHS",
+    "dataManualUrl": ""
+   }
+  ]
+ }
+}

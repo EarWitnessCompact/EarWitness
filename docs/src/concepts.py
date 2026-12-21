@@ -1,4 +1,4 @@
-"""Demi Clip case concepts A-D: printable parts, STL export and quick renders.
+"""Earwitness compact case concepts A-D: printable parts, STL export and quick renders.
 Blender 4.4, Workbench engine (no ray tracing; a frame takes about a second).
 
   Blender -b --factory-startup -P concepts.py -- renders <outdir>
@@ -8,16 +8,20 @@ Blender 4.4, Workbench engine (no ray tracing; a frame takes about a second).
 The pictures and the STL files are made from the same meshes.
 
 Frame: 1 unit = 1 mm. Origin at the case centre, +y up when worn, +z away from the body.
-Board data (demi/hw/pcb/demi.kicad_pcb, KiCad coordinates, y down, antenna strip y 0..3.75):
+Board data (earwitness/hw/pcb/earwitness.kicad_pcb, KiCad coordinates, y down, antenna strip y 0..3.75):
   mic ports (holes in the board)  (4.2, 5.0), (28.8, 5.0)
   status LEDs D3 / D4             (4.4, 26.05) / (4.4, 27.45)
   side switch SW1 (EVQPUC02K)     right edge, y 8.1..16.0, actuator to x 33.22
   microSD J1 (Molex 104031)       card enters at the y 33 edge, x 9.7..23.4, z -1.42..0
-  pogo pads J0, D 2.4             (25.85 / 29.35, 27.55 / 31.05), back face
+  USB-C J2 (Amphenol 12401948E412A, mid-mount in a notch at the left edge, x 2.39)
+                                  centre y 18.3, mouth face at x -2.1 (flush with the case side),
+                                  shell z -0.43..3.03 (2.23 above / 1.23 below a 0.8 mm board)
+  battery plug J3 (Molex 78171-0002) back face, x 25.4..30.6, y 26.6..32.5
   NTC RT1 + 4.5 mm gap pad        (16.2, 12.8)
-  cell, 502030 class              x 1.5..31.5, y 5.6..25.6  (see demi/battery_check_20261221.md)
-Stack (demi_circuit_20261220.md 4.4): front wall 1.2, front parts 1.85, board 0.8,
+  cell EEMB LP402030, max 31 x 20.5 x 4.3 window x 1.0..32.0, y 5.5..26.5 (fix_20261221)
+Stack (earwitness_circuit_20261220.md 4.4): front wall 1.2, front parts 1.85, board 0.8,
   back gap 1.6, cell 5.0, back wall 1.5  -> 11.95 mm. Board bottom face is z = 0.
+  2026-12-21: the cell is 4.3 max (LP402030), so 0.88 mm is left under the microSD socket.
 """
 import bpy, bmesh, math, sys, json, os
 from mathutils import Vector, Matrix
@@ -32,6 +36,7 @@ ZF, ZB = 3.85, -8.1                 # outer front / back faces
 Z_ROOF = 2.65                       # inside of the front wall (module top)
 Z_FLOOR = -6.6                      # inside of the back wall
 LIP = 1.2                           # front cover lip depth into the back shell
+USB_Y = 18.3                        # USB-C J2 centre line, board y (gen_pcb.py USB_YC)
 H = CASE / 2
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -127,7 +132,8 @@ def parts(k):
     sub(fc, prism("cav_f", rrect(CAV, CAV, CAV_R), -LIP - 1, Z_ROOF))
     # clamps on the board's front edges, where side F has no parts (checked in the board file):
     # left edge y 5..30 (D3/D4 start at x 3.33), right edge y 17..26 (C6 ends at x 29.94)
-    for (bx0, by0, bx1, by1) in ((-0.3, 5.0, 1.2, 30.0), (31.6, 17.0, 33.3, 26.0)):
+    # (left edge split round the USB-C notch, y 11.6..25.0)
+    for (bx0, by0, bx1, by1) in ((-0.3, 5.0, 1.2, 11.0), (-0.3, 25.6, 1.2, 30.0), (31.6, 17.0, 33.3, 26.0)):
         (xa, ya), (xb, yb) = B(bx0, by0), B(bx1, by1)
         add(fc, box("clamp", xa, xb, ya, yb, 0.8, Z_ROOF + 0.1))
     # 0.15 mm relief over the module (MDBT53-1M top is 2.65 = the roof, i.e. zero clearance)
@@ -148,6 +154,20 @@ def parts(k):
         box("slot_lip", xin - sx * 1.2, xout, y0, y1 + 0.5, -LIP - 1, 0.0))   # no lip under the tab
     add(fc, box("nub", sx * (CAV / 2 - 0.25), sx * (CAV / 2 + 0.1), y + 1.5, y + 3.5, 0.6, 2.1),
         box("ridge", sx * (H - 0.2), sx * (H + 0.35), y + 0.5, y + 4.0, 0.6, 2.1, bevel=0.15))
+    # mic port bosses: a tube from the roof down to 0.3 mm above the board; a 0.5 mm foam ring
+    # (OD 2.2 / ID 0.9, compressed to 0.3) seals it to the board around the port (A-01)
+    for bx in (4.2, 28.8):
+        x, y = B(bx, 5.0)
+        bos = cyl("boss", x, y, 0.8 + 0.3, Z_ROOF + 0.05, 1.1); sub(bos, cyl("boss_in", x, y, 0, ZF, 0.45))
+        add(fc, bos)
+    # USB-C J2: the clamp and lip stop short of it, the roof is pocketed over its shell
+    # (top z 3.03, +0.15 tolerance -> pocket to 3.23, front wall 0.62 there), and a land keeps the side
+    # vertical round the opening so the mouth is flush with the outside
+    (xa, ya), (xb, yb) = B(-2.1, USB_Y - 7.0), B(0.0, USB_Y + 7.0)
+    sx = 1 if xa > 0 else -1
+    add(fc, box("usb_land", sx * (CAV / 2), sx * H, ya, yb, 0.0, ZF - 0.45))
+    (xa, ya), (xb, yb) = B(-2.2, USB_Y - 5.1), B(9.2, USB_Y + 5.1)
+    sub(fc, box("usb_roof", xa, xb, ya, yb, -LIP - 1, 3.23))
     out["front_cover"] = fc
 
     # ---- back shell: z -8.1..0
@@ -157,20 +177,21 @@ def parts(k):
     # rails the board rests on, where side B has no parts: the antenna edge (keep-out on
     # every layer, so no parts; plastic is fine), and the left and right edges (nearest parts
     # MK1 at x 2.65, MK2 ends at x 30.45). Above the cell (z -1.6..0).
-    for (bx0, by0, bx1, by1) in ((3.5, -0.3, 29.5, 1.5), (-0.3, 4.0, 1.5, 30.0), (31.5, 4.0, 33.3, 30.0)):
+    for (bx0, by0, bx1, by1) in ((3.5, -0.3, 29.5, 1.5), (-0.3, 4.0, 1.5, 11.0), (-0.3, 25.6, 1.5, 30.0),
+                                 (31.5, 4.0, 33.3, 30.0)):
         (xa, ya), (xb, yb) = B(bx0, by0), B(bx1, by1)
         add(bs, box("rail", xa, xb, ya, yb, -1.6, -0.05))
     # microSD slot through the wall at the seam
     xa, ya = B(9.4, 33.0); xb, _ = B(23.7, 33.0); sy = 1 if ya > 0 else -1
     slot = lambda n: box(n, xa, xb, sy * (CAV / 2 - 0.5), sy * (H + 1), -1.9, 0.5)
     sub(bs, slot("sd_b")); sub(fc, slot("sd_f"))
-    # charging: the dock's pins reach the pads through four 2.0 mm holes; tubes keep them off the cell
-    for bx, by in ((25.85, 27.55), (29.35, 27.55), (25.85, 31.05), (29.35, 31.05)):
-        x, y = B(bx, by)
-        add(bs, cyl("tube", x, y, Z_FLOOR - 0.1, -0.4, 1.7))
-        sub(bs, cyl("pin", x, y, ZB - 1, 0.5, 1.0))
-    # cell stop ribs (the cell sits at y 5.6..25.6; foam tape holds it down)
-    for by in (5.1, 26.1):
+    # USB-C opening through the side wall at the seam: shell 9.58 x 3.46 (each +-0.15,
+    # Amphenol drawing 12401948 rev B) + 0.2 all round = 10.2 x 3.86
+    (xa, ya), (xb, yb) = B(-4.0, USB_Y - 5.1), B(2.5, USB_Y + 5.1)
+    for part_, nm in ((bs, "usb_b"), (fc, "usb_f")):
+        sub(part_, box(nm, xa, xb, ya, yb, -0.63, 3.23))
+    # cell stop ribs: 21.0 mm apart (LP402030 width 20.5 max + 0.5); the cell sits at y 5.5..26.5
+    for by in (5.1, 26.9):
         x0, y0 = B(3.0, by); x1, y1 = B(30.0, by)
         add(bs, box("rib", x0, x1, y0 - 0.4, y1 + 0.4, Z_FLOOR - 0.1, Z_FLOOR + 1.5))
     out["back_shell"] = bs
@@ -229,7 +250,11 @@ def board(glb, antenna_up):
     grey = mat("shield", "#a7aaae"); dark = mat("dark", "#222326")
     extra = [box("U1", 11.75, 21.25, -14.4, 0.1, 0.8, 2.65, grey, 0.15),            # MDBT53-1M placeholder
              box("J1", 9.8, 23.2, -33.2, -20.2, -1.42, 0.0, grey, 0.1),             # microSD socket
-             box("U7", 4.0, 8.0, -17.0, -13.0, -0.75, 0.0, dark, 0.05)]             # flash
+             box("U7", 23.4, 27.4, -16.2, -12.2, -0.75, 0.0, dark, 0.05),           # flash
+             box("J2", -2.1, 8.97, -23.165, -13.435, -0.43, 3.03, grey, 0.1),       # USB-C shell 9.58+0.15 wide
+             box("J2r", 2.39, 8.97, -23.41, -13.19, 0.8, 2.2, grey, 0.02),          # rear body 10.22 wide
+             box("J2w", 2.39, 8.97, -24.22, -12.38, 0.8, 1.3, grey, 0.02),          # side legs 11.84 wide
+             box("J3", 25.4, 30.6, -32.4, -26.6, -1.65, 0.0, dark, 0.05)]           # battery plug
     for n, x in (("MK1", 4.2), ("MK2", 28.8)):
         extra.append(box(n, x - 1.75, x + 1.75, -7.4, -4.75, -0.98, 0.0, grey, 0.08))
     piv = bpy.data.objects.new("board_local", None); sc.collection.objects.link(piv)
@@ -242,11 +267,11 @@ def board(glb, antenna_up):
 
 def cell_and_pad(antenna_up):
     B = board_xy(antenna_up)
-    (xa, ya), (xb, yb) = B(1.5, 5.6), B(31.5, 25.6)
-    cell = prism("cell", rrect(30, 20, 1.0, 8), -6.6, -1.6, mat("cell", "#b8bdc4"),
+    (xa, ya), (xb, yb) = B(1.0, 5.5), B(32.0, 26.5)   # LP402030 at its maximum size
+    cell = prism("cell", rrect(31, 20.5, 1.0, 8), -6.6, -6.6 + 4.3, mat("cell", "#b8bdc4"),
                  at=((xa + xb) / 2, (ya + yb) / 2), bevel=0.5)
     x, y = B(16.2, 12.8)
-    pad = box("pad", x - 2.25, x + 2.25, y - 2.25, y + 2.25, -1.6, -0.5, mat("pad", "#c46a5a"), 0.2)
+    pad = box("pad", x - 2.25, x + 2.25, y - 2.25, y + 2.25, -6.6 + 4.3, -0.5, mat("pad", "#c46a5a"), 0.2)
     return cell, pad
 
 # --------------------------------------------------------------------------- render
@@ -321,7 +346,7 @@ elif MODE == "stl":
             lo, hi = bbox([o]); o.location -= Vector((0, 0, lo.z)); bpy.context.view_layer.update()
             bpy.ops.object.select_all(action="DESELECT"); o.select_set(True)
             bpy.context.view_layer.objects.active = o
-            path = f"{out}/demi_clip_{k}_{CONCEPTS[k]['name'].lower()}_{n}.stl"
+            path = f"{out}/earwitness_compact_{k}_{CONCEPTS[k]['name'].lower()}_{n}.stl"
             bpy.ops.wm.stl_export(filepath=path, export_selected_objects=True, apply_modifiers=True)
             lo, hi = bbox([o])
             bm = bmesh.new(); bm.from_mesh(o.data)

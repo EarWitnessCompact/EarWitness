@@ -129,7 +129,7 @@ def compare():
     Ht = cy + 124.2 - H + 6
     g.append(f'<path d="M8,{Ht - 6}h20" stroke="{INK}" stroke-width="0.5"/>' + txt(18, Ht - 8.5, "20 mm", 2.8))
     g.append(REF.format(f'<path d="M8,6.5h8"/>') + txt(18, 7.6, "reSpeaker Clip, published size 35 × 36 × 11.7 mm (outline only)", 2.8, "start", fill="#c2410c"))
-    g.append(f'<rect x="{W * 0.55:.1f}" y="4.6" width="6" height="4" rx="0.8" fill="#8c918d"/>' + txt(W * 0.55 + 8, 7.6, "Demi Clip concept, front view then side view", 2.8, "start", fill=MUTE))
+    g.append(f'<rect x="{W * 0.55:.1f}" y="4.6" width="6" height="4" rx="0.8" fill="#8c918d"/>' + txt(W * 0.55 + 8, 7.6, "Earwitness compact concept, front view then side view", 2.8, "start", fill=MUTE))
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W:.0f} {Ht:.0f}" {FONT} role="img" '
             f'aria-label="Front and side views of four case concepts, each overlaid with the reSpeaker Clip outline, all at one scale">'
             + "".join(g) + "</svg>")

@@ -22,7 +22,7 @@ SOFTWARE.
 
 ---
 
-Exception: the files in demi/firmware/patches/ modify the reSpeaker Clip
+Exception: the files in earwitness/firmware/patches/ modify the reSpeaker Clip
 firmware by Seeed Studio, which is licensed under the Apache License 2.0.
 Those patches are released under the Apache License 2.0 as well
 (https://www.apache.org/licenses/LICENSE-2.0).

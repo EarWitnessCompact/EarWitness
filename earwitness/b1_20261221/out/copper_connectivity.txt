@@ -1,0 +1,10 @@
+board: ../hw/pcb/earwitness.kicad_pcb
+copper items: 1807 (pads, tracks 776, vias 184, zone fills)
+shorts (different nets touching): 0
+nets with a pad: 84; nets split into >1 island: 0
+copper islands with no pad (dead copper / stitching-only): 0
+minimum gap between different nets, per layer:
+  F.Cu: 0.1016 mm  track#303 (USB_DM_C) - track#584 (NOR_SCK)
+  In1.Cu: 0.1016 mm  track#446 (EN_FLASH) - via#153 (LED_G)
+  In2.Cu: 0.1017 mm  track#237 (CHG_N) - track#457 (RESET)
+  B.Cu: 0.1016 mm  track#539 (NOR_WP) - via#174 (NOR_MISO)
