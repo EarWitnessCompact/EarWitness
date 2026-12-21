@@ -17,21 +17,30 @@ img { max-width: 100%; height: auto; }
 .nav nav { display: flex; gap: 24px; }
 .nav nav a { color: var(--fg); opacity: .8; }
 
-/* the pinned 3D scene */
-.show { position: relative; height: 900vh; }
-.stage { position: sticky; top: 0; height: 100vh; overflow: hidden; }
-#c { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-#labels { position: absolute; inset: 0; pointer-events: none; }
-.fallback { display: none; }
+/* the pinned 3D scene; only while the page is trying 3D (class try3d, set by a classic script).
+   Without it (no JS, or 3D failed: class no3d) the page shows a still picture and plain text. */
+.show { position: relative; }
+.stage { position: relative; padding: 80px 24px 40px; text-align: center; display: flex; flex-direction: column; }
+.stage .cap.first { order: -1; }
+#c, #labels, .cap.low, .tag3d, .hint { display: none; }
+.fallback { display: block; max-width: 420px; margin: 0 auto; }
+.cap { margin-bottom: 24px; }
+.try3d .show { height: 900vh; }
+.try3d .stage { position: sticky; top: 0; height: 100vh; height: 100dvh; overflow: hidden; padding: 0; text-align: left; display: block; }
+.try3d #c { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
+.try3d #labels { display: block; position: absolute; inset: 0; pointer-events: none; }
+.try3d .fallback { display: none; }
+.try3d .cap.low, .try3d .tag3d, .try3d .hint { display: block; }
+.try3d .hint { display: inline-block; }
 
-.cap { position: absolute; left: 0; right: 0; top: 13vh; text-align: center; padding: 0 24px; opacity: 0; transform: translateY(18px);
+.try3d .cap { position: absolute; left: 0; right: 0; top: 13vh; margin: 0; text-align: center; padding: 0 24px; opacity: 0; transform: translateY(18px);
   transition: opacity .6s ease, transform .6s ease; pointer-events: none; }
-.cap.on { opacity: 1; transform: none; }
-.cap.low { top: auto; bottom: 9vh; }
+.try3d .cap.on { opacity: 1; transform: none; }
+.try3d .cap.low { top: auto; bottom: 9vh; }
 .cap h1 { font-size: clamp(40px, 7vw, 80px); line-height: 1.04; letter-spacing: -.035em; margin: 0 0 12px; font-weight: 700; }
 .cap h2 { font-size: clamp(32px, 5vw, 56px); line-height: 1.06; letter-spacing: -.03em; margin: 0 0 8px; font-weight: 700; }
 .cap p { font-size: clamp(17px, 2vw, 22px); color: var(--muted); margin: 0 auto; max-width: 30em; }
-.cap .hint { display: inline-block; margin-top: 46vh; font-size: 13px; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; animation: bob 2s ease-in-out infinite; }
+.cap .hint { margin-top: 46vh; font-size: 13px; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; animation: bob 2s ease-in-out infinite; }
 @keyframes bob { 50% { transform: translateY(6px); } }
 .tag3d { position: absolute; right: 18px; bottom: 12px; margin: 0; font-size: 12px; color: var(--muted); }
 
@@ -44,23 +53,20 @@ img { max-width: 100%; height: auto; }
 .spot i { width: 12px; height: 12px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgba(0, 113, 227, .22); }
 .spot span { background: rgba(255, 255, 255, .92); padding: 3px 9px; border-radius: 999px; font-size: 13px; box-shadow: 0 1px 6px rgba(0, 0, 0, .08); }
 
-/* no WebGL, or motion turned off: a still exploded view */
-.no3d .show { height: auto; }
-.no3d .stage { position: relative; height: auto; padding: 80px 24px 40px; text-align: center; }
-.no3d #c, .no3d #labels, .no3d .cap.low, .no3d .tag3d, .no3d .hint { display: none; }
-.no3d .cap { position: static; opacity: 1; transform: none; margin-bottom: 24px; }
-.no3d .fallback { display: block; max-width: 420px; margin: 0 auto; }
-
 /* below the scene */
 section { padding: 72px 0; }
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; border-bottom: 1px solid var(--line); }
 .stats b { display: block; font-size: clamp(44px, 6vw, 72px); letter-spacing: -.04em; line-height: 1; font-weight: 700; }
 .stats span { color: var(--muted); font-size: 15px; }
 .stats i { display: block; font-style: normal; font-size: 12px; }
-.status { text-align: center; }
-.status h2, .build h2 { font-size: clamp(30px, 4.4vw, 48px); letter-spacing: -.03em; line-height: 1.08; margin: 0 0 14px; }
-.status p { color: var(--muted); font-size: 19px; max-width: 34em; margin: 0 auto; }
+.stats b.w { font-size: clamp(24px, 3vw, 34px); letter-spacing: -.02em; padding: 12px 0 8px; }
+.build h2 { font-size: clamp(30px, 4.4vw, 48px); letter-spacing: -.03em; line-height: 1.08; margin: 0 0 14px; }
 .build h2 { text-align: center; margin-bottom: 32px; }
+.state { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 0 0 16px; }
+.state div { background: var(--card); border-radius: 18px; padding: 22px; }
+.state h3 { font-size: 18px; margin: 0 0 6px; }
+.state p, .state ul { color: var(--muted); font-size: 14px; margin: 0; }
+.state ul { padding-left: 18px; }
 .links { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .links a { display: block; background: var(--card); border-radius: 18px; padding: 22px; color: var(--fg); transition: transform .2s ease, box-shadow .2s ease; }
 .links a:hover { text-decoration: none; transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0, 0, 0, .08); }
@@ -72,6 +78,7 @@ footer p { margin: 4px 0; }
 
 @media (max-width: 800px) {
   .stats, .links { grid-template-columns: repeat(2, 1fr); }
+  .state { grid-template-columns: 1fr; }
   .part, .spot { font-size: 12px; }
   .spot span { font-size: 11px; }
 }
