@@ -1,0 +1,2469 @@
+{
+ "queried_at": "2026-12-21T12:57:12+0000",
+ "results": {
+  "TS-1187A": [
+   {
+    "componentCode": "C42420254",
+    "componentModelEn": "TS-1187A-S16",
+    "componentBrandEn": "JXTCONN",
+    "componentSpecificationEn": "SMD-4P,5.2x5.2mm",
+    "componentLibraryType": "expand",
+    "stockCount": 53578,
+    "canPresaleNumber": 53390,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0201
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0176
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 3999,
+      "productPrice": 0.0162
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.0154
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 19999,
+      "productPrice": 0.0147
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0143
+     }
+    ],
+    "describe": "-30℃~+80℃ 1.6N 100,000 cycles 12V 5.15mm 5.15mm 50mA Gull Wing Round Button SPST Surface Mount,Vertical Without Bracket Yellow SMD-4P,5.2x5.2mm Tactile Switches ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C52190655",
+    "componentModelEn": "TS-1187A-BAB",
+    "componentBrandEn": "XYECONN",
+    "componentSpecificationEn": "SMD-4P,5.2x5.2mm",
+    "componentLibraryType": "expand",
+    "stockCount": 23,
+    "canPresaleNumber": 23,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0183
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0144
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 3999,
+      "productPrice": 0.0122
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 23999,
+      "productPrice": 0.0108
+     },
+     {
+      "startNumber": 24000,
+      "endNumber": 47999,
+      "productPrice": 0.0097
+     },
+     {
+      "startNumber": 48000,
+      "endNumber": -1,
+      "productPrice": 0.0091
+     }
+    ],
+    "describe": "1.5mm 1.6N 12V 5.1mm 5.1mm 50mA Gull Wing Round Button SPST Surface Mount,Vertical Without Bracket Yellow SMD-4P,5.2x5.2mm Tactile Switches ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C9900052981",
+    "componentModelEn": "TS-1187A-B-A",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "SW4-SMD",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "SW4-SMD New Arrivals ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C318884",
+    "componentModelEn": "TS-1187A-B-A-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "base",
+    "stockCount": 664345,
+    "canPresaleNumber": 582964,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0196
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0149
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 3999,
+      "productPrice": 0.0128
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.011
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 19999,
+      "productPrice": 0.0104
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.01
+     }
+    ],
+    "describe": "-30℃~+85℃ 1.5mm 1.6N 100,000 cycles 12V 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XKB-Connection-TS-1187A-B-A-B_C318884.pdf"
+   },
+   {
+    "componentCode": "C318885",
+    "componentModelEn": "TS-1187A-C-J-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 371,
+    "canPresaleNumber": -30,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0609
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0489
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0429
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0383
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0347
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0329
+     }
+    ],
+    "describe": "-30℃~+85℃ 100,000 cycles 12V 2.6N 5.1mm 5.1mm 50mA 5mm Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XKB-Connection-TS-1187A-C-J-B_C318885.pdf"
+   },
+   {
+    "componentCode": "C318886",
+    "componentModelEn": "TS-1187A-C-G-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 19443,
+    "canPresaleNumber": 18881,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0505
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0403
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0351
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0281
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.025
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0235
+     }
+    ],
+    "describe": "-30℃~+85℃ 100,000 cycles 12V 2.6N 3.5mm 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2110151630_XKB-Connection-TS-1187A-C-G-B_C318886.pdf"
+   },
+   {
+    "componentCode": "C318887",
+    "componentModelEn": "TS-1187A-C-E-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 78295,
+    "canPresaleNumber": 56798,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0403
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0316
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 2999,
+      "productPrice": 0.0268
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 8999,
+      "productPrice": 0.0233
+     },
+     {
+      "startNumber": 9000,
+      "endNumber": 20999,
+      "productPrice": 0.0209
+     },
+     {
+      "startNumber": 21000,
+      "endNumber": -1,
+      "productPrice": 0.0194
+     }
+    ],
+    "describe": "-30℃~+85℃ 100,000 cycles 12V 2.5mm 2.6N 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XKB-Connection-TS-1187A-C-E-B_C318887.pdf"
+   },
+   {
+    "componentCode": "C318888",
+    "componentModelEn": "TS-1187A-C-D-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.2x5.2mm",
+    "componentLibraryType": "expand",
+    "stockCount": 32488,
+    "canPresaleNumber": 30265,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0435
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0349
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 3999,
+      "productPrice": 0.03
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.025
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 19999,
+      "productPrice": 0.0225
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0211
+     }
+    ],
+    "describe": "-30℃~+85℃ 100,000 cycles 12V 2.6N 2mm 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.2x5.2mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2110151630_XKB-Connection-TS-1187A-C-D-B_C318888.pdf"
+   },
+   {
+    "componentCode": "C318889",
+    "componentModelEn": "TS-1187A-C-C-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 118595,
+    "canPresaleNumber": 115580,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0412
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0326
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 3999,
+      "productPrice": 0.0277
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.0243
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 19999,
+      "productPrice": 0.0219
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0206
+     }
+    ],
+    "describe": "-30℃~+85℃ 1.7mm 100,000 cycles 12V 2.6N 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XKB-Connection-TS-1187A-C-C-B_C318889.pdf"
+   },
+   {
+    "componentCode": "C480267",
+    "componentModelEn": "TS-1187A-C-A-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 2057,
+    "canPresaleNumber": 1850,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0336
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0268
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 3999,
+      "productPrice": 0.0228
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.0199
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 19999,
+      "productPrice": 0.018
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0168
+     }
+    ],
+    "describe": "-30℃~+85℃ 1.5mm 100,000 cycles 12V 2.6N 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2110111130_XKB-Connection-TS-1187A-C-A-B_C480267.pdf"
+   },
+   {
+    "componentCode": "C528025",
+    "componentModelEn": "TS-1187A-C-H-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 9112,
+    "canPresaleNumber": 8763,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0766
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0621
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0548
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0448
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0404
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0383
+     }
+    ],
+    "describe": "-30℃~+85℃ 100,000 cycles 12V 2.6N 4mm 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2110111130_XKB-Connection-TS-1187A-C-H-B_C528025.pdf"
+   },
+   {
+    "componentCode": "C528026",
+    "componentModelEn": "TS-1187A-B-B-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 19468,
+    "canPresaleNumber": 19041,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0338
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0263
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 3999,
+      "productPrice": 0.0222
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.0198
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 19999,
+      "productPrice": 0.0176
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0165
+     }
+    ],
+    "describe": "-30℃~+85℃ 1.6N 1.6mm 100,000 cycles 12V 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2110111130_XKB-Connection-TS-1187A-B-B-B_C528026.pdf"
+   },
+   {
+    "componentCode": "C571338",
+    "componentModelEn": "TS-1187A-C-F-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 26310,
+    "canPresaleNumber": 25826,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0479
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0393
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0351
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0264
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.024
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0227
+     }
+    ],
+    "describe": "-30℃~+85℃ 100,000 cycles 12V 2.6N 3mm 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2110111130_XKB-Connection-TS-1187A-C-F-B_C571338.pdf"
+   },
+   {
+    "componentCode": "C692460",
+    "componentModelEn": "TS-1187A-B-C-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 42686,
+    "canPresaleNumber": 42610,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.031
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 3999,
+      "productPrice": 0.0261
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.024
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 19999,
+      "productPrice": 0.0214
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0201
+     }
+    ],
+    "describe": "-30℃~+85℃ 1.6N 1.7mm 100,000 cycles 12V 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2110111130_XKB-Connection-TS-1187A-B-C-B_C692460.pdf"
+   },
+   {
+    "componentCode": "C692461",
+    "componentModelEn": "TS-1187A-B-F-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 17363,
+    "canPresaleNumber": 17155,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0442
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0355
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 1999,
+      "productPrice": 0.0313
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 3999,
+      "productPrice": 0.0264
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.024
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0227
+     }
+    ],
+    "describe": "1.6N 100,000 cycles 12V 3mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2110111130_XKB-Connection-TS-1187A-B-F-B_C692461.pdf"
+   },
+   {
+    "componentCode": "C692462",
+    "componentModelEn": "TS-1187A-C-I-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 5456,
+    "canPresaleNumber": 4809,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0671
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0535
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0465
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 3999,
+      "productPrice": 0.0414
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 9999,
+      "productPrice": 0.0372
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0352
+     }
+    ],
+    "describe": "-30℃~+85℃ 100,000 cycles 12V 2.6N 4.5mm 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2110111130_XKB-Connection-TS-1187A-C-I-B_C692462.pdf"
+   },
+   {
+    "componentCode": "C1121873",
+    "componentModelEn": "TS-1187A-C-B-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 15621,
+    "canPresaleNumber": 15441,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0344
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0271
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 3999,
+      "productPrice": 0.023
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.0206
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 19999,
+      "productPrice": 0.0185
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0173
+     }
+    ],
+    "describe": "-30℃~+85℃ 1.6mm 100,000 cycles 12V 2.6N 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2110111930_XKB-Connection-TS-1187A-C-B-B_C1121873.pdf"
+   },
+   {
+    "componentCode": "C2885114",
+    "componentModelEn": "TS-1187A-B-I-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 5834,
+    "canPresaleNumber": 5678,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0694
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0557
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0487
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0421
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.038
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0359
+     }
+    ],
+    "describe": "-30℃~+85℃ 1.6N 100,000 cycles 12V 4.5mm 5.1mm 5.1mm 50mA Gold No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2110120830_XKB-Connection-TS-1187A-B-I-B_C2885114.pdf"
+   },
+   {
+    "componentCode": "C2885178",
+    "componentModelEn": "TS-1187A-B-H-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD",
+    "componentLibraryType": "expand",
+    "stockCount": 953,
+    "canPresaleNumber": 847,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0492
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.039
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0338
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0338
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0338
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0338
+     }
+    ],
+    "describe": "-30℃~+85℃ 1.6N 100,000 cycles 12V 4mm 5.1mm 5.1mm 50mA Gold Gull Wing No Round Button SPST Surface Mount,Vertical Without Bracket SMD Tactile Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2110120830_XKB-Connection-TS-1187A-B-H-B_C2885178.pdf"
+   },
+   {
+    "componentCode": "C2885181",
+    "componentModelEn": "TS-1187A-B-D-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 2264,
+    "canPresaleNumber": 2111,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0401
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0315
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 3999,
+      "productPrice": 0.0266
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.0237
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 19999,
+      "productPrice": 0.0212
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0198
+     }
+    ],
+    "describe": "-30℃~+85℃ 1.6N 100,000 cycles 12V 2mm 5.1mm 5.1mm 50mA Gold Gull Wing No Round Button SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2110120830_XKB-Connection-TS-1187A-B-D-B_C2885181.pdf"
+   },
+   {
+    "componentCode": "C21262536",
+    "componentModelEn": "TS-1187A-A-A-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 875,
+    "canPresaleNumber": 871,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0404
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0321
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0281
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 3999,
+      "productPrice": 0.025
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.0225
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": -1,
+      "productPrice": 0.0212
+     }
+    ],
+    "describe": "SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C21262537",
+    "componentModelEn": "TS-1187A-A-D-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 3898,
+    "canPresaleNumber": 3891,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0404
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0316
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 3999,
+      "productPrice": 0.0268
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.0238
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 19999,
+      "productPrice": 0.0214
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0199
+     }
+    ],
+    "describe": "SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C21262538",
+    "componentModelEn": "TS-1187A-A-I-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 1082,
+    "canPresaleNumber": 1077,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0688
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0549
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0481
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.043
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0388
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.0367
+     }
+    ],
+    "describe": "SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C21262539",
+    "componentModelEn": "TS-1187A-C-A-A",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD-4P,5.1x5.1mm",
+    "componentLibraryType": "expand",
+    "stockCount": 4171,
+    "canPresaleNumber": 4166,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0308
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0243
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 3999,
+      "productPrice": 0.0207
+     },
+     {
+      "startNumber": 4000,
+      "endNumber": 7999,
+      "productPrice": 0.0186
+     },
+     {
+      "startNumber": 8000,
+      "endNumber": 19999,
+      "productPrice": 0.0167
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0157
+     }
+    ],
+    "describe": "-30℃~+85℃ 12V 2.6N 5.1mm 5.1mm 50mA No Round Button SMD(SMT) Tab SPST Surface Mount,Vertical Without Bracket SMD-4P,5.1x5.1mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2403110939_XKB-Connection-TS-1187A-C-A-A_C21262539.pdf"
+   },
+   {
+    "componentCode": "C2885177",
+    "componentModelEn": "TS-1187A-B-J-B",
+    "componentBrandEn": "XKB Connection",
+    "componentSpecificationEn": "SMD",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.0465
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 11,
+      "productPrice": 0.0465
+     },
+     {
+      "startNumber": 12,
+      "endNumber": 199,
+      "productPrice": 0.0465
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 499,
+      "productPrice": 0.0465
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.0465
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.0465
+     }
+    ],
+    "describe": "-30℃~+85℃ 1.6N 100,000 cycles 12V 5.1mm 5.1mm 50mA 5mm Gold Gull Wing No Round Button SPST Surface Mount,Vertical Without Bracket SMD Tactile Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2110120830_XKB-Connection-TS-1187A-B-J-B_C2885177.pdf"
+   }
+  ],
+  "EVQ-P7A01P": [
+   {
+    "componentCode": "C79167",
+    "componentModelEn": "EVQP7A01P",
+    "componentBrandEn": "PANASONIC",
+    "componentSpecificationEn": "SMD,3.6x3.5mm",
+    "componentLibraryType": "expand",
+    "stockCount": 2865,
+    "canPresaleNumber": -835,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.1766
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.1414
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.1262
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2499,
+      "productPrice": 0.1074
+     },
+     {
+      "startNumber": 2500,
+      "endNumber": 4999,
+      "productPrice": 0.0793
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": -1,
+      "productPrice": 0.0743
+     }
+    ],
+    "describe": "-20℃~+70℃ 1.35mm 100,000 cycles 12V 2.2N 3.55mm 3.5mm 50mA PC Pin Rectangular Button SPST Surface Mount, Right Angle SMD,3.6x3.5mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_PANASONIC-EVQP7A01P_C79167.pdf"
+   }
+  ],
+  "KMR211G": [
+   {
+    "componentCode": "C2765047",
+    "componentModelEn": "KMR211G",
+    "componentBrandEn": "ITT CANNON",
+    "componentSpecificationEn": "SW-SMD-4P,3.9x3mm",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "SW-SMD-4P,3.9x3mm New Arrivals ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C221675",
+    "componentModelEn": "KMR211GLFS",
+    "componentBrandEn": "C&K",
+    "componentSpecificationEn": "SMD",
+    "componentLibraryType": "expand",
+    "stockCount": 7151,
+    "canPresaleNumber": 6689,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.71
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.583
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.5195
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.456
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.3729
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.3534
+     }
+    ],
+    "describe": "-40℃~+85℃ 1.2N 2.6mm 200,000 cycles 32V 4.2mm 50mA Gull Wing No Round Button SPST - Normally Open Surface Mount,Vertical Without Bracket SMD Tactile Switches ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_C-K-KMR211GLFS_C221675.pdf"
+   }
+  ],
+  "PTS810": [
+   {
+    "componentCode": "C116501",
+    "componentModelEn": "PTS810SJM250SMTRLFS",
+    "componentBrandEn": "C&K",
+    "componentSpecificationEn": "SMD-4P,4.2x3.2mm",
+    "componentLibraryType": "expand",
+    "stockCount": 6252,
+    "canPresaleNumber": 5912,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.5781
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.4576
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.4055
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.342
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.3127
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.2899
+     }
+    ],
+    "describe": "-40℃~+85℃ 1.6N 16V 2.5mm 3.2mm 4.2mm 50mA J-Lead Round Button SPST Surface Mount,Vertical SMD-4P,4.2x3.2mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_C-K-PTS810SJM250SMTRLFS_C116501.pdf"
+   },
+   {
+    "componentCode": "C221895",
+    "componentModelEn": "PTS810SJG250SMTRLFS",
+    "componentBrandEn": "C&K",
+    "componentSpecificationEn": "SMD-4P,4.2x3.2mm",
+    "componentLibraryType": "expand",
+    "stockCount": 44536,
+    "canPresaleNumber": 39050,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 49,
+      "productPrice": 0.3728
+     },
+     {
+      "startNumber": 50,
+      "endNumber": 149,
+      "productPrice": 0.2985
+     },
+     {
+      "startNumber": 150,
+      "endNumber": 499,
+      "productPrice": 0.2668
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 2899,
+      "productPrice": 0.227
+     },
+     {
+      "startNumber": 2900,
+      "endNumber": 5799,
+      "productPrice": 0.1888
+     },
+     {
+      "startNumber": 5800,
+      "endNumber": -1,
+      "productPrice": 0.1782
+     }
+    ],
+    "describe": "-40℃~+85℃ 16V 2.5mm 3.2mm 4.2mm 4N 50mA J-Lead Round Button SPST Surface Mount,Vertical SMD-4P,4.2x3.2mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_C-K-PTS810SJG250SMTRLFS_C221895.pdf"
+   },
+   {
+    "componentCode": "C221896",
+    "componentModelEn": "PTS810SJK250SMTRLFS",
+    "componentBrandEn": "C&K",
+    "componentSpecificationEn": "SMD-4P,4.2x3.2mm",
+    "componentLibraryType": "expand",
+    "stockCount": 26,
+    "canPresaleNumber": -56,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 1.1366
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.951
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.8484
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.7344
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.6823
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.6172
+     }
+    ],
+    "describe": "-40℃~+85℃ 16V 2.5mm 2.6N 3.2mm 4.2mm 50mA J-Lead Round Button SPST Surface Mount,Vertical SMD-4P,4.2x3.2mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_C-K-PTS810SJK250SMTRLFS_C221896.pdf"
+   },
+   {
+    "componentCode": "C221897",
+    "componentModelEn": "PTS810SJS250SMTRLFS",
+    "componentBrandEn": "C&K",
+    "componentSpecificationEn": "SMD-4P,4.2x3.2mm",
+    "componentLibraryType": "expand",
+    "stockCount": 1606,
+    "canPresaleNumber": 970,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 9,
+      "productPrice": 0.8077
+     },
+     {
+      "startNumber": 10,
+      "endNumber": 29,
+      "productPrice": 0.6563
+     },
+     {
+      "startNumber": 30,
+      "endNumber": 99,
+      "productPrice": 0.5814
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 499,
+      "productPrice": 0.5065
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 999,
+      "productPrice": 0.4609
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": -1,
+      "productPrice": 0.4202
+     }
+    ],
+    "describe": "-40℃~+85℃ 16V 2.5mm 3.2mm 4.2mm 50mA 6N J-Lead Round Button SPST Surface Mount,Vertical SMD-4P,4.2x3.2mm Tactile Switches ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1810121629_C-K-PTS810SJS250SMTRLFS_C221897.pdf"
+   },
+   {
+    "componentCode": "C9900026240",
+    "componentModelEn": "PTS810-3*4-CurvePin",
+    "componentBrandEn": "JLCPCB Assembly",
+    "componentSpecificationEn": "Button",
+    "componentLibraryType": "expand",
+    "stockCount": 0,
+    "canPresaleNumber": 0,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0396
+     },
+     {
+      "startNumber": 100,
+      "endNumber": -1,
+      "productPrice": 0.0204
+     }
+    ],
+    "describe": "Button New Arrivals ROHS",
+    "dataManualUrl": null
+   }
+  ],
+  "1.5K 0402 1%": [
+   {
+    "componentCode": "C25867",
+    "componentModelEn": "0402WGF1501TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "base",
+    "stockCount": 1467062,
+    "canPresaleNumber": 1249616,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0018
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0011
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0009
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF1501TCE_C25867.pdf"
+   },
+   {
+    "componentCode": "C71622",
+    "componentModelEn": "CRCW04021K50FKED",
+    "componentBrandEn": "Vishay Intertech",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 29042,
+    "canPresaleNumber": 28799,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0048
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0037
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0031
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0028
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0025
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0023
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 63mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": null
+   },
+   {
+    "componentCode": "C100249",
+    "componentModelEn": "CR0402FF1501G",
+    "componentBrandEn": "LIZ Elec",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 17,
+    "canPresaleNumber": 17,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0003
+     }
+    ],
+    "describe": "-55℃~+125℃ 1.5kΩ 50V 62.5mW Thick Film Resistor ±1% ±200ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_LIZ-Elec-CR0402FF1501G_C100249.pdf"
+   },
+   {
+    "componentCode": "C102811",
+    "componentModelEn": "RTT021501FTH",
+    "componentBrandEn": "RALEC",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 35858,
+    "canPresaleNumber": 35857,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_RALEC-RTT021501FTH_C102811.pdf"
+   },
+   {
+    "componentCode": "C114759",
+    "componentModelEn": "RC0402FR-071K5L",
+    "componentBrandEn": "YAGEO",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 2869807,
+    "canPresaleNumber": 2834264,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0005
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-RC0402FR-071K5L_C114759.pdf"
+   },
+   {
+    "componentCode": "C144792",
+    "componentModelEn": "AC0402FR-071K5L",
+    "componentBrandEn": "YAGEO",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 591325,
+    "canPresaleNumber": 584933,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0024
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.002
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0017
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0015
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0014
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-AC0402FR-071K5L_C144792.pdf"
+   },
+   {
+    "componentCode": "C159953",
+    "componentModelEn": "RK73H1ETTP1501F",
+    "componentBrandEn": "KOA Speer Elec",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 3515,
+    "canPresaleNumber": 3452,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0046
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0036
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0031
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0023
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0019
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0019
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_KOA-Speer-Elec-RK73H1ETTP1501F_C159953.pdf"
+   },
+   {
+    "componentCode": "C163805",
+    "componentModelEn": "WR04X1501FTL",
+    "componentBrandEn": "Walsin Tech Corp",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 21615,
+    "canPresaleNumber": 21603,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 499,
+      "productPrice": 0.0043
+     },
+     {
+      "startNumber": 500,
+      "endNumber": 1499,
+      "productPrice": 0.0033
+     },
+     {
+      "startNumber": 1500,
+      "endNumber": 9999,
+      "productPrice": 0.0028
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0025
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": 49999,
+      "productPrice": 0.0022
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": -1,
+      "productPrice": 0.002
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Walsin-Tech-Corp-WR04X1501FTL_C163805.pdf"
+   },
+   {
+    "componentCode": "C269672",
+    "componentModelEn": "RMC04021.5K1%N",
+    "componentBrandEn": "TyoHM",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 3655,
+    "canPresaleNumber": 3409,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0026
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.002
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0017
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0013
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0013
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_TyoHM-RMC04021-5K1-N_C269672.pdf"
+   },
+   {
+    "componentCode": "C284345",
+    "componentModelEn": "ARG02FTC1501",
+    "componentBrandEn": "Viking Tech",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 5,
+    "canPresaleNumber": 5,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0068
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0054
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0046
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0041
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0037
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0035
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 50V 62.5mW Thin Film Resistor ±1% ±25ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Viking-Tech-ARG02FTC1501_C284345.pdf"
+   },
+   {
+    "componentCode": "C313358",
+    "componentModelEn": "CRCW04021K50FKEDHP",
+    "componentBrandEn": "Vishay Intertech",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 60643,
+    "canPresaleNumber": 60461,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.036
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0279
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0233
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0207
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0183
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.017
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 200mW 50V Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Vishay-Intertech-CRCW04021K50FKEDHP_C313358.pdf"
+   },
+   {
+    "componentCode": "C328305",
+    "componentModelEn": "AECR0402F1K50K9",
+    "componentBrandEn": "RESI",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 6384,
+    "canPresaleNumber": 6379,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0059
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0046
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0039
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0035
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0031
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0029
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 50V 63mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_RESI-AECR0402F1K50K9_C328305.pdf"
+   },
+   {
+    "componentCode": "C409724",
+    "componentModelEn": "AS02FTE1501",
+    "componentBrandEn": "Viking Tech",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 2795,
+    "canPresaleNumber": 2795,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0026
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.002
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0016
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0014
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": 99999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": 199999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 200000,
+      "endNumber": -1,
+      "productPrice": 0.0011
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Viking-Tech-AS02FTE1501_C409724.pdf"
+   },
+   {
+    "componentCode": "C413084",
+    "componentModelEn": "ERJ2RKF1501X",
+    "componentBrandEn": "PANASONIC",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 104808,
+    "canPresaleNumber": 104749,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0045
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0036
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0031
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0028
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0026
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0024
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 100mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/1912111437_PANASONIC-ERJ2RKF1501X_C413084.pdf"
+   },
+   {
+    "componentCode": "C414997",
+    "componentModelEn": "HP02WAF1501TCE",
+    "componentBrandEn": "UNI-ROYAL(Uniroyal Elec)",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 29698,
+    "canPresaleNumber": 28868,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0006
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 100mW 50V Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_UNI-ROYAL-Uniroyal-Elec-HP02WAF1501TCE_C414997.pdf"
+   },
+   {
+    "componentCode": "C542983",
+    "componentModelEn": "ERJPA2F1501X",
+    "componentBrandEn": "PANASONIC",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 9092,
+    "canPresaleNumber": 8889,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.0355
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0281
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.024
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0215
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0193
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.0181
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 250mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_PANASONIC-ERJPA2F1501X_C542983.pdf"
+   },
+   {
+    "componentCode": "C723387",
+    "componentModelEn": "AF0402FR-071K5L",
+    "componentBrandEn": "YAGEO",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 9771,
+    "canPresaleNumber": 9764,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0035
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0026
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0021
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0019
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0016
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0016
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2008171904_YAGEO-AF0402FR-071K5L_C723387.pdf"
+   },
+   {
+    "componentCode": "C851820",
+    "componentModelEn": "RC0402FR-071K5P",
+    "componentBrandEn": "YAGEO",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 6758,
+    "canPresaleNumber": 6754,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0071
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0056
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0047
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0042
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0038
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0036
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 63mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": ""
+   },
+   {
+    "componentCode": "C854180",
+    "componentModelEn": "RT0402FRE071K5L",
+    "componentBrandEn": "YAGEO",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 9039,
+    "canPresaleNumber": 9034,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 199,
+      "productPrice": 0.031
+     },
+     {
+      "startNumber": 200,
+      "endNumber": 599,
+      "productPrice": 0.0241
+     },
+     {
+      "startNumber": 600,
+      "endNumber": 1999,
+      "productPrice": 0.0204
+     },
+     {
+      "startNumber": 2000,
+      "endNumber": 9999,
+      "productPrice": 0.0181
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 19999,
+      "productPrice": 0.0161
+     },
+     {
+      "startNumber": 20000,
+      "endNumber": -1,
+      "productPrice": 0.015
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 50V 62.5mW Thin Film Resistor ±1% ±50ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2210190330_YAGEO-RT0402FRE071K5L_C854180.pdf"
+   },
+   {
+    "componentCode": "C881233",
+    "componentModelEn": "CR0402F1K50Q10Z",
+    "componentBrandEn": "Ever Ohms Tech",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 8,
+    "canPresaleNumber": 8,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0007
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0006
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0005
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0004
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": 99999,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": 199999,
+      "productPrice": 0.0003
+     },
+     {
+      "startNumber": 200000,
+      "endNumber": -1,
+      "productPrice": 0.0003
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 50V 63mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Ever-Ohms-Tech-CR0402F1K50Q10Z_C881233.pdf"
+   },
+   {
+    "componentCode": "C911586",
+    "componentModelEn": "RMS04FT1501",
+    "componentBrandEn": "TA-I Tech",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 41,
+    "canPresaleNumber": 41,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0016
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0012
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.001
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0009
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.0008
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.0008
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_TA-I-Tech-RMS04FT1501_C911586.pdf"
+   },
+   {
+    "componentCode": "C1730806",
+    "componentModelEn": "CRCW04021K50FKEDC",
+    "componentBrandEn": "Vishay Intertech",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 88684,
+    "canPresaleNumber": 88492,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0042
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.0032
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0027
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.0023
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 50199,
+      "productPrice": 0.002
+     },
+     {
+      "startNumber": 50200,
+      "endNumber": -1,
+      "productPrice": 0.002
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Vishay-Intertech-CRCW04021K50FKEDC_C1730806.pdf"
+   },
+   {
+    "componentCode": "C2074231",
+    "componentModelEn": "MCS04020C1501FE000",
+    "componentBrandEn": "Vishay Intertech",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 5611,
+    "canPresaleNumber": 5607,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0364
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0285
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0245
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 4999,
+      "productPrice": 0.0215
+     },
+     {
+      "startNumber": 5000,
+      "endNumber": 9999,
+      "productPrice": 0.0191
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": -1,
+      "productPrice": 0.018
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 100mW 50V Thin Film Resistor ±1% ±50ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Vishay-Intertech-MCS04020C1501FE000_C2074231.pdf"
+   },
+   {
+    "componentCode": "C2077086",
+    "componentModelEn": "CR0402-FX-1501GLF",
+    "componentBrandEn": "BOURNS",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 495,
+    "canPresaleNumber": 487,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 999,
+      "productPrice": 0.0051
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 2999,
+      "productPrice": 0.004
+     },
+     {
+      "startNumber": 3000,
+      "endNumber": 9999,
+      "productPrice": 0.0034
+     },
+     {
+      "startNumber": 10000,
+      "endNumber": 49999,
+      "productPrice": 0.003
+     },
+     {
+      "startNumber": 50000,
+      "endNumber": 99999,
+      "productPrice": 0.0026
+     },
+     {
+      "startNumber": 100000,
+      "endNumber": -1,
+      "productPrice": 0.0025
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410311323_BOURNS-CR0402-FX-1501GLF_C2077086.pdf"
+   },
+   {
+    "componentCode": "C2077683",
+    "componentModelEn": "RCS04021K50FKED",
+    "componentBrandEn": "Vishay Intertech",
+    "componentSpecificationEn": "0402",
+    "componentLibraryType": "expand",
+    "stockCount": 260,
+    "canPresaleNumber": 258,
+    "componentPrices": [
+     {
+      "startNumber": 1,
+      "endNumber": 99,
+      "productPrice": 0.0202
+     },
+     {
+      "startNumber": 100,
+      "endNumber": 299,
+      "productPrice": 0.0198
+     },
+     {
+      "startNumber": 300,
+      "endNumber": 999,
+      "productPrice": 0.0194
+     },
+     {
+      "startNumber": 1000,
+      "endNumber": 1019,
+      "productPrice": 0.0191
+     },
+     {
+      "startNumber": 1020,
+      "endNumber": 1039,
+      "productPrice": 0.0191
+     },
+     {
+      "startNumber": 1040,
+      "endNumber": -1,
+      "productPrice": 0.0191
+     }
+    ],
+    "describe": "-55℃~+155℃ 1.5kΩ 200mW 50V Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS",
+    "dataManualUrl": "https://datasheet.lcsc.com/lcsc/2304140030_Vishay-Intertech-RCS04021K50FKED_C2077683.pdf"
+   }
+  ]
+ }
+}

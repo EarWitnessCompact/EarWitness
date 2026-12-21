@@ -109,8 +109,10 @@ part("R9", R0402, "F", 13.1, 16.4, 90, {"1": "VBAT_SENSE", "2": "GND"}, "499k 1%
 part("C14", C0402, "F", 12.0, 16.4, 90, {"1": "VBAT_SENSE", "2": "GND"}, "100nF")
 
 # button on the right edge (side push), LEDs lower left
-part("SW1", "Button_Switch_SMD:Panasonic_EVQPUL_EVQPUC", "F", 30.9, 12.0, 90,
-     {"1": "BTN", "2": "GND"}, "EVQPUC02K")
+# B1 shape (2026-12-21): the battery sits beside the right edge, so the side-push
+# button gives way to a top-push 5.1 x 5.1 x 1.5 mm switch, pressed through the front cover
+part("SW1", "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A", "F", 30.05, 12.0, 90,
+     {"1": "BTN", "2": "GND"}, "TS-1187A-B-A-B")
 part("D3", "LED_SMD:LED_0402_1005Metric", "F", 4.5, 26.0, 0, {"1": "LED_G", "2": "LED_G_A"}, "LED green")
 part("R6", R0402, "F", 6.6, 26.0, 0, {"1": "+3V3", "2": "LED_G_A"}, "1k")
 part("D4", "LED_SMD:LED_0402_1005Metric", "F", 4.5, 27.4, 0, {"1": "LED_R", "2": "LED_R_A"}, "LED red")
@@ -136,7 +138,7 @@ part("U2", "Package_BGA:Texas_DSBGA-6_0.95x1.488mm_Layout2x3_P0.4mm", "F", 27.0,
      {"A1": "VBAT", "A2": "VBUS", "B1": "TS", "B2": "ISET", "C1": "CHG_N", "C2": "GND"}, "BQ25101YFPR")
 part("C6", C0402, "F", 29.4, 24.4, 90, {"1": "VBUS", "2": "GND"}, "1uF 10V")
 part("C7", C0402, "F", 24.6, 24.4, 90, {"1": "VBAT", "2": "GND"}, "2.2uF")
-part("R4", R0402, "F", 27.0, 26.9, 0, {"1": "ISET", "2": "GND"}, "909R 1%")
+part("R4", R0402, "F", 27.0, 26.9, 0, {"1": "ISET", "2": "GND"}, "1k5 1%")   # ~90 mA, 0.5 C of LP402030
 part("U3", "Package_TO_SOT_SMD:SOT-563", "F", 26.0, 19.2, 0,
      {"1": "GND", "2": "VBAT", "3": "VSET", "4": "VBAT", "5": "SW", "6": "+3V3"}, "TPS628438DRLR")
 part("L3", L0603, "F", 26.0, 17.4, 0, {"1": "SW", "2": "+3V3"}, "1uH LQM18PN1R0MFRL")
@@ -162,10 +164,12 @@ part("J1", "Connector_Card:microSD_HC_Molex_104031-0811", "B", 16.5, 26.6, 0,
       "6": "GND", "7": "SD_MISO", "8": "SD_DAT1", "SH": "GND"}, "Molex 104031-0811")
 part("C15", C0603, "B", 14.6, 18.9, 0, {"1": "+3V3_SD", "2": "GND"}, "10uF")
 part("C16", C0402, "B", 17.4, 18.9, 0, {"1": "+3V3_SD", "2": "GND"}, "100nF")
-for i, (r, net) in enumerate((("R12", "SD_MOSI"), ("R13", "SD_MISO"), ("R14", "SD_CS"), ("R15", "SD_DAT1"))):
-    part(r, R0402, "B", 8.4, 25.6 + 1.2 * i, 0, {"1": "+3V3_SD", "2": net}, "47k")
-part("R17", R0402, "B", 8.4, 30.4, 0, {"1": "+3V3_SD", "2": "SD_DAT2"}, "47k")
-part("R16", R0402, "B", 8.4, 24.4, 0, {"1": "SD_SCK_MCU", "2": "SD_SCK"}, "22R")
+# SD pull-ups and the SCK series resistor: a row on side F below the LEDs (B1, 2026-12-21:
+# side B's bottom-left corner is kept free for magnet M1)
+for i, (r, net) in enumerate((("R12", "SD_MOSI"), ("R13", "SD_MISO"), ("R14", "SD_CS"), ("R15", "SD_DAT1"),
+                              ("R17", "SD_DAT2"))):
+    part(r, R0402, "F", 11.2 + 1.2 * i, 30.8, 90, {"1": "+3V3_SD", "2": net}, "47k")
+part("R16", R0402, "F", 10.0, 30.8, 90, {"1": "SD_SCK_MCU", "2": "SD_SCK"}, "22R")
 part("U7", "Package_SON:WSON-8-1EP_4x4mm_P0.8mm_EP2.2x3mm", "B", 25.4, 14.2, 0,
      {"1": "NOR_CS", "2": "NOR_MISO", "3": "NOR_WP", "4": "GND", "5": "NOR_MOSI", "6": "NOR_SCK",
       "7": "NOR_HOLD", "8": "+3V3_FLASH", "9": "GND"}, "W25Q64JVXGIQ")
@@ -176,14 +180,18 @@ part("MK2", "custom:T3902", "B", 28.8, 5.0, 0,
      {"1": "PDM_DIN", "2": "GND", "3": "GND", "4": "PDM_CLK", "5": "+3V3_MIC"}, "T3902 R")
 part("C18", C0402, "B", 4.2, 8.8, 0, {"1": "+3V3_MIC", "2": "GND"}, "100nF")
 part("C19", C0402, "B", 28.8, 8.8, 0, {"1": "+3V3_MIC", "2": "GND"}, "100nF")
-# Battery NTC: under the battery (battery floats 1.6 mm above side B), in the
-# middle of a 4.5 x 4.5 mm area with no other parts, so that a thermally
-# conductive gap pad can sit between the NTC and the battery.
-NTC_PAD = (16.2, 12.8, 4.5)        # centre x, centre y, side
+# Battery NTC. B1 (2026-12-21): the cell lies beside the right edge, so the NTC sits on
+# side B at that edge, in a 2.8 x 2.8 mm area with no other parts; a gap pad runs from it
+# through a window in the case divider to the cell's side face.
+NTC_PAD = (31.5, 15.0, 2.8)        # centre x, centre y, side
+# magnets (B1): bottom corners of the board area, 10+ mm from L1-L3 and the module.
+# M2 stops 1.2 mm short of the right edge: the battery wires run up that edge to J3
+MAGNETS = ((4.7, 28.6), (27.9, 28.8))
 part("RT1", R0402, "B", NTC_PAD[0], NTC_PAD[1], 0, {"1": "TS", "2": "GND"}, "NTC 10k B3380")
 # Battery: polarised 2-pin Molex Pico-EZmate (1.2 mm pitch) outside the cell's outline, where
 # J0 was. The housing only mates one way round, so the cell cannot be connected reversed.
-part("J3", "Connector_Molex:Molex_Pico-EZmate_78171-0002_1x02-1MP_P1.20mm_Vertical", "B", 28.0, 29.4, 0,
+# B1: moved up the right edge (y 21.0), next to the cell; the bottom-right corner is magnet M2's
+part("J3", "Connector_Molex:Molex_Pico-EZmate_78171-0002_1x02-1MP_P1.20mm_Vertical", "B", 28.5, 21.0, 0,
      {"1": "VBAT", "2": "GND", "MP": "GND"}, "Molex 78171-0002")
 part("TP", "custom:TP7", "B", 14.5, 16.4, 0,
      {"1": "+3V3", "2": "SWDIO", "3": "SWCLK", "4": "RESET", "5": "GND", "6": "UART_TX", "7": "UART_RX"},
@@ -447,7 +455,11 @@ def place(out):
             t.SetPosition(pad.GetPosition() + V(0, -1.2)); board.Add(t)
     t = pcbnew.PCB_TEXT(board); t.SetText("BAT"); t.SetLayer(pcbnew.B_SilkS); t.SetMirrored(True)
     t.SetTextSize(pcbnew.VECTOR2I(MM(0.8), MM(0.8))); t.SetTextThickness(MM(0.15))
-    t.SetPosition(V(24.6, 29.4)); board.Add(t)
+    t.SetPosition(V(25.1, 21.0)); board.Add(t)
+    for txt, y in (("Earwitness", 30.4), ("compact", 31.6)):
+        t = pcbnew.PCB_TEXT(board); t.SetText(txt); t.SetLayer(pcbnew.B_SilkS); t.SetMirrored(True)
+        t.SetTextSize(pcbnew.VECTOR2I(MM(0.8), MM(0.8))); t.SetTextThickness(MM(0.15))
+        t.SetPosition(V(4.9, y)); board.Add(t)
     full = [(0.2, 0.2), (BW - 0.2, 0.2), (BW - 0.2, BH - 0.2), (0.2, BH - 0.2)]
     # planes: In1 = GND, In2 = +3V3. Outer GND pours are added after routing.
     zone(board, net("GND"), pcbnew.In1_Cu, full)
@@ -491,6 +503,14 @@ def place(out):
         board.FindFootprintByReference(ref).SetLocalSolderMaskMargin(MM(0.025))
     # gap-pad area around the battery NTC: no other footprints on side B,
     # outline on B.Silkscreen for assembly
+    # magnets M1 / M2 (8 x 2 mm, in the back shell under the board): no footprints on side B
+    for (mx, my) in MAGNETS:
+        z = zone(board, None, None, [(mx - 4.3, my - 4.3), (mx + 4.3, my - 4.3), (mx + 4.3, my + 4.3),
+                                     (mx - 4.3, my + 4.3)], keepout=True)
+        bl = pcbnew.LSET(); bl.AddLayer(pcbnew.B_Cu); z.SetLayerSet(bl)
+        z.SetDoNotAllowTracks(False); z.SetDoNotAllowVias(False); z.SetDoNotAllowPads(False)
+        z.SetDoNotAllowZoneFills(False); z.SetDoNotAllowFootprints(True)
+        z.SetZoneName("MAGNET")
     cx, cy, a_ = NTC_PAD
     h, iw, ih = a_ / 2, 1.1, 0.7          # frame around the area, RT1 (0402) in the middle
     for x0, y0, x1, y1 in ((cx - h, cy - h, cx + h, cy - ih), (cx - h, cy + ih, cx + h, cy + h),
@@ -555,9 +575,10 @@ def fixups(board):
       connection because thermal spokes cannot reach it."""
     board.FindFootprintByReference("R4").SetLocalZoneConnection(pcbnew.ZONE_CONNECTION_FULL)
     # U1 pad 61 (GND, antenna-end corner): the hand-routed CHG_N hop (grid_route.py) passes
-    # next to it, leaving room for one spoke only
+    # next to it, leaving room for one spoke only. Pad 42 (GND, B1 routing 2026-12-21):
+    # the autorouted tracks beside it leave room for one spoke as well
     for pad in board.FindFootprintByReference("U1").Pads():
-        if pad.GetNumber() == "61":
+        if pad.GetNumber() in ("61", "42"):
             pad.SetLocalZoneConnection(pcbnew.ZONE_CONNECTION_FULL)
     # USB-C shell: slotted PTH legs, too long for four thermal spokes to reach
     for pad in board.FindFootprintByReference("J2").Pads():

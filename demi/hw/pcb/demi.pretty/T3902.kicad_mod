@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "f687fcda-faaf-4f24-a219-7543b7411977")
+		(uuid "c83caa51-4da0-469a-acee-c6ef2922c4b8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "T3902"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "c7403952-fa4c-424e-8109-514639de624c")
+		(uuid "c61e1a3a-f620-491d-bc84-8dbc55a1301c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "de3a7d6b-cea2-476e-a327-0588fb460c9d")
+		(uuid "d93334c6-0d73-45ab-a7cb-add4343d9090")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3d154726-5e19-4c00-a26d-d6f3f4814ee2")
+		(uuid "d24fe977-c9b9-4b36-b67c-5faa0fb270f1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -61,7 +61,7 @@
 		)
 		(fill yes)
 		(layer "F.Paste")
-		(uuid "7824c832-7809-422a-aa46-79fe4c2da1b6")
+		(uuid "95bd3025-5bab-4999-b167-413bd875d7c5")
 	)
 	(fp_poly
 		(pts
@@ -78,7 +78,7 @@
 		)
 		(fill yes)
 		(layer "F.Paste")
-		(uuid "58d81e2e-93ec-4ff9-8b30-2511030ddf7a")
+		(uuid "dc547101-2971-49e9-9641-d2507a39d706")
 	)
 	(fp_poly
 		(pts
@@ -95,7 +95,7 @@
 		)
 		(fill yes)
 		(layer "F.Paste")
-		(uuid "9c5e9208-4969-4b67-b424-01a7aba0f3af")
+		(uuid "20be1fc6-5702-4706-8d3d-34c1e51a3f17")
 	)
 	(fp_poly
 		(pts
@@ -112,7 +112,7 @@
 		)
 		(fill yes)
 		(layer "F.Paste")
-		(uuid "4fd708e8-33e1-4ede-9ee4-6f16a1dd1a79")
+		(uuid "0228e36d-9e80-47b8-b090-5d0d0e8b8bf7")
 	)
 	(fp_line
 		(start -1.575 -1.075)
@@ -122,7 +122,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "80e18872-23f2-4157-8920-9c637b51c02f")
+		(uuid "f8a775af-123e-4b90-b9ad-028cfdda8020")
 	)
 	(fp_line
 		(start -1.575 2.675)
@@ -132,7 +132,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "2e20cc30-5791-4b1f-97ce-1828363efb11")
+		(uuid "c0528352-153a-4b24-bcab-ddd71f455b96")
 	)
 	(fp_line
 		(start 1.575 -1.075)
@@ -142,7 +142,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "0d373d62-6111-40ad-9451-53bee6c045eb")
+		(uuid "87f0d3a7-27b0-49b4-a1b3-6131c4773b82")
 	)
 	(fp_line
 		(start 1.575 2.675)
@@ -152,14 +152,14 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "93e97f0c-109d-40ac-b7c8-3297365bc191")
+		(uuid "10d9ba0b-f35a-4e97-b352-68e5fe6c9510")
 	)
 	(pad "" np_thru_hole circle
 		(at 0 0)
 		(size 0.6 0.6)
 		(drill 0.6)
 		(layers "*.Cu" "*.Mask")
-		(uuid "e6d49353-8621-47fd-af11-d60dd62c2649")
+		(uuid "1b157126-0ea0-46ee-ace1-19f49cc78f41")
 	)
 	(pad "1" smd rect
 		(at 0.8375 2.073999)
@@ -167,7 +167,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_paste_margin -0.05)
 		(thermal_bridge_angle 45)
-		(uuid "a41740f9-c96a-4bde-a105-8c3a9d8165dd")
+		(uuid "e9c5b0cc-82bf-4e5f-8092-d1f5747843ff")
 	)
 	(pad "2" smd rect
 		(at 0.8375 1.252)
@@ -175,7 +175,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_paste_margin -0.05)
 		(thermal_bridge_angle 45)
-		(uuid "fc107b9a-5bac-4642-a664-c760428b3f5d")
+		(uuid "c9207281-cb07-4704-a4e5-b773d29a0817")
 	)
 	(pad "3" smd custom
 		(at 0.6625 0)
@@ -216,7 +216,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "acd80d90-f0c3-40be-bad1-224016fdf185")
+		(uuid "5af6424c-38a9-4bde-a0e1-95db669dee4c")
 	)
 	(pad "4" smd rect
 		(at -0.8375 1.252)
@@ -224,7 +224,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_paste_margin -0.05)
 		(thermal_bridge_angle 45)
-		(uuid "d702e359-b82e-40a8-9f4d-768116a0b3d6")
+		(uuid "993f2dea-c82e-4503-bce7-ffc86b9aef06")
 	)
 	(pad "5" smd rect
 		(at -0.8375 2.073999)
@@ -232,7 +232,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_paste_margin -0.05)
 		(thermal_bridge_angle 45)
-		(uuid "0b7bfa96-930c-487d-b6cf-d13ac18f0eba")
+		(uuid "ec8f6610-8d47-4c2f-9a4c-988b953db484")
 	)
 	(embedded_fonts no)
 )

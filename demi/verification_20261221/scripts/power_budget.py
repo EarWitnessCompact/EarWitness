@@ -20,8 +20,8 @@ VBAT_REC_LOCK = 3.45                   # [D] BATTERY_REC_MIN_MV 3450 in battery_
 VOUT_SET = 3.3                         # [N-prev] VSET 249 kOhm -> 3.3 V (TPS62843 table 7-1)
 R_100PCT = 0.25 + 0.35                 # [A] L3 DCR 0.25 Ohm [N-LCSC] + high-side switch 0.35 Ohm [A]
 VBUS_NOM, VBUS_MAX = 5.0, 5.25         # [A] USB 2.0 nominal / +5 %
-ICHG = 135 / 909                       # [N-prev] KISET 135 A*Ohm typ / ISET 909 Ohm [D]
-ICHG_MAX = 145 / 909                   # [N-prev] KISET max 145
+ICHG = 135 / 1500                      # [N-prev] KISET 135 A*Ohm typ / ISET 1.5 kOhm [D] (909 Ohm before 2026-12-21 B1)
+ICHG_MAX = 145 / 1500                  # [N-prev] KISET max 145
 # rails: name -> (min V, max V, source)
 RANGES = {
     'nRF5340 VDD (normal voltage mode)': (1.7, 3.6, '[A] commonly given nRF5340 VDD range; PS not re-read'),

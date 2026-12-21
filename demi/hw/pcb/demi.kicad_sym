@@ -244,8 +244,8 @@
   (embedded_fonts no))
 (symbol "SW1" (pin_names (offset 0.508)) (exclude_from_sim no) (in_bom yes) (on_board yes)
   (property "Reference" "SW" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "EVQPUC02K" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Button_Switch_SMD:Panasonic_EVQPUL_EVQPUC" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Value" "TS-1187A-B-A-B" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
   (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
   (symbol "SW1_0_1"
     (rectangle (start -3.81 1.27) (end 3.81 -1.27) (stroke (width 0.254) (type default)) (fill (type background))))
@@ -432,7 +432,7 @@
   (embedded_fonts no))
 (symbol "R4" (pin_names (offset 0.508)) (exclude_from_sim no) (in_bom yes) (on_board yes)
   (property "Reference" "R" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "909R 1%" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1k5 1%" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
   (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
   (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
   (symbol "R4_0_1"
