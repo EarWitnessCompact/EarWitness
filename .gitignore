@@ -41,3 +41,4 @@ earwitness/hw/dfm/upload.zip
 # Study notes about a separate, unpublished project
 existing_board_study_*.md
 omi_consumer_circuit_review_*.md
+earwitness/hw/pcb/obstacles.json
