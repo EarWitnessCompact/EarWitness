@@ -172,3 +172,21 @@ Demi Clip の作業で、どの時点で何が決まり、何を試して捨て�
   - ページの文章を大きく減らした。仕様表、未測定の表、見積もり、設計判断はページから外し、README と `build/` に任せた。「未測定」はページに一文と SAFETY.md の Known limits へのリンクで残した。
   - 照明の作り込み（Cycles のレンダリング）は Takuma の指示で取りやめた。
 - WebGL が使えないブラウザでは、最後の分解図の静止画を出す。
+
+## 9. サイトの言葉と、3D が動かないときの表示（2026-12-21）
+
+- Takuma の指示: デザインはそのまま、言葉と JS 失敗時の表示だけ直す。サイトは「魅力に感じて作れる」入口で、正直さは要るが不安を先に出さない。README の status はそのまま。
+- 言葉:
+  - 「Designed and checked. Not built yet.」の節を外し、Build one の中に「Ready / Not run yet / The first builders find out（録音時間、磁石の保持、ケースの閉まり、マイクの音）」を置いた。
+  - 「finished」をやめ、済んだこと（設計チェック、3D での干渉確認、ファームのビルド）と、まだのこと（実機で未動作、正式なボード定義が未作成）を分けた。
+  - 17 g は「本体のみ、推定」と書いた（キーパー付き約 19.9 g、クリップ板付き約 23.3 g）。
+  - 「whole day」→「waking day」（計算で約 15 h）。
+  - 「Eight parts.」→「Open it up.」（部品は数え方で変わるので数字を外した）。
+  - 「0 accounts or fees」→「No account. No subscription.」。
+  - 「About USD 61 a device for 8」はページから外した（電池・microSD・税抜き、変更前の基板の見積もり）。数字は BOM.md に残す。
+  - meta description の「not yet built」を外した。
+- 表示:
+  - 何もしなければ静止画と文字のページになる。classic script が `try3d` を付けたときだけ 3D の固定表示にする。show.js が 4 秒以内に動き始めなければ（module・importmap・読み込みの失敗）、静止画に戻す。WebGL やモデル読み込みの失敗も同じ。
+  - 最初の見出しは JS なしでも見える。
+  - stage の高さに `100dvh` を併記。
+- 確認: Chromium に Edge（デスクトップ、Android）の User-Agent を付けて、3D、WebGL 無効、three.js の読み込み遮断、JS 無効の 5 通りで表示を確かめた。実機の Edge では見ていない。

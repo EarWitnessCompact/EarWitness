@@ -13,15 +13,20 @@ const labelBox = document.getElementById("labels");
 const caps = [...document.querySelectorAll(".cap")];
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-function fail() { document.documentElement.classList.add("no3d"); }
+// The classic script in index.html waits for window.ew3d; if this module never runs (import or
+// importmap failure), it switches the page to the still picture on its own.
+window.ew3d = "started";
+function fail() {
+  window.ew3d = "failed";
+  const h = document.documentElement; h.classList.remove("try3d", "has3d"); h.classList.add("no3d");
+}
 let renderer;
 try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); }
 catch (e) { fail(); }
 
-if (renderer) start();
+if (renderer) { try { start(); } catch (e) { fail(); } }
 
 function start() {
-  document.documentElement.classList.add("has3d");
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   renderer.toneMapping = THREE.NeutralToneMapping;
   const scene = new THREE.Scene();
@@ -65,7 +70,10 @@ function start() {
   ];
 
   const parts = {}; const labels = []; const spots = [];
-  new GLTFLoader().load("model/earwitness.glb", (gltf) => {
+  new GLTFLoader().load("model/earwitness.glb", (gltf) => { try { setup(gltf); } catch (e) { fail(); } }, undefined, fail);
+  function setup(gltf) {
+    if (window.ew3d === "failed") return;
+    window.ew3d = "running"; document.documentElement.classList.add("has3d");
     model.add(gltf.scene);
     for (const [name, text, d] of PARTS) {
       const o = gltf.scene.getObjectByName(name);
@@ -87,7 +95,7 @@ function start() {
       spots.push({ a, side, n, el: tag("spot", text) });
     }
     resize(); loop();
-  }, undefined, fail);
+  }
 
   function tag(kind, text) {
     const el = document.createElement("div"); el.className = kind; el.innerHTML = `<i></i><span>${text}</span>`;

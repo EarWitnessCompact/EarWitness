@@ -4,8 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Earwitness compact</title>
-<meta name="description" content="Earwitness compact: a 7 mm audio logger you clip on or stick to steel. Open hardware, designed and checked, not yet built.">
+<meta name="description" content="Earwitness compact: a 7 mm audio logger you clip on or stick to steel. Open hardware: board, case and firmware files to build your own.">
 <link rel="stylesheet" href="site.css">
+<script>
+/* Try the 3D scene. If show.js has not started within 4 s (no module support, a failed import,
+   a blocked file), fall back to the still picture so the page never stays blank. */
+document.documentElement.classList.add("try3d");
+setTimeout(function () {
+  if (!window.ew3d) { var h = document.documentElement; h.classList.remove("try3d"); h.classList.add("no3d"); }
+}, 4000);
+</script>
 <script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.min.js"}}</script>
 </head>
 <body>
@@ -22,13 +30,13 @@
     <div id="labels" aria-hidden="true"></div>
     <img class="fallback" src="media/explode/f_39.webp" width="1050" height="1350" alt="Exploded view: front cover, circuit board, battery, back shell, magnets, clip plate, keeper">
 
-    <div class="cap" data-in="0" data-out=".1">
+    <div class="cap first on" data-in="0" data-out=".1">
       <h1>Earwitness compact</h1>
-      <p>Records your whole day, so you never decide when to press record.</p>
+      <p>Records your waking day, so you never decide when to press record.</p>
       <span class="hint">Scroll</span>
     </div>
     <div class="cap low" data-in=".13" data-out=".24"><h2>7 mm thin.</h2><p>Board and battery side by side, not stacked.</p></div>
-    <div class="cap low" data-in=".33" data-out=".52"><h2>Eight parts.</h2><p>Two printed halves, one board, one battery, magnets.</p></div>
+    <div class="cap low" data-in=".33" data-out=".52"><h2>Open it up.</h2><p>Two printed halves, a board, a battery and magnets. A clip plate or a keeper goes on the back.</p></div>
     <div class="cap low" data-in=".57" data-out=".66"><h2>The board, top.</h2><p>Bluetooth module, USB-C, charger, button.</p></div>
     <div class="cap low" data-in=".72" data-out=".81"><h2>The board, bottom.</h2><p>Two microphones, microSD, memory, battery socket.</p></div>
     <div class="cap low" data-in=".89" data-out="1.01"><h2>Clip it, or stick it.</h2><p>Magnets in the back hold a clip, a keeper through your shirt, or any steel surface.</p></div>
@@ -40,23 +48,24 @@
 <main class="wrap">
   <section class="stats">
     <div><b>7.0</b><span>mm thick</span></div>
-    <div><b>17</b><span>grams <i>estimated</i></span></div>
+    <div><b>17</b><span>grams <i>body only, estimated</i></span></div>
     <div><b>15</b><span>hours of recording <i>calculated</i></span></div>
-    <div><b>0</b><span>accounts or fees</span></div>
+    <div><b class="w">No account.</b><span>No subscription.</span></div>
   </section>
 
-  <section class="status">
-    <h2>Designed and checked. Not built yet.</h2>
-    <p>Board, case and firmware are finished and pass every design check. No one has built one, so nothing here is measured. <a href="https://github.com/earwitnesscompact/EarWitness/blob/main/build/SAFETY.md#known-limits">What is not known yet</a></p>
-  </section>
 
   <section id="build" class="build">
     <h2>Build one.</h2>
+    <div class="state">
+      <div><h3>Ready</h3><p>Board design with every design check passing. Case parts checked against the board in 3D. Firmware that compiles for this board.</p></div>
+      <div><h3>Not run yet</h3><p>The firmware has not run on a real board, and it still borrows the reSpeaker Clip's board definition. No device has been assembled.</p></div>
+      <div><h3>The first builders find out</h3><ul><li>How long it records on one charge</li><li>How well the magnets hold</li><li>How snugly the case closes</li><li>How the microphones sound</li></ul></div>
+    </div>
     <div class="links">
       <a href="https://github.com/earwitnesscompact/EarWitness/blob/main/build/ASSEMBLY.md"><b>Assembly guide</b><span>Step by step, with tools and pitfalls. <em>日本語版あり</em></span></a>
-      <a href="https://github.com/earwitnesscompact/EarWitness/blob/main/build/BOM.md"><b>Parts and cost</b><span>About USD 61 a device for 8, estimated.</span></a>
+      <a href="https://github.com/earwitnesscompact/EarWitness/blob/main/build/BOM.md"><b>Parts and cost</b><span>Every part, where to get it, and an alternative.</span></a>
       <a href="https://github.com/earwitnesscompact/EarWitness/tree/main/earwitness/hw/dfm"><b>Board files</b><span>Gerber, BOM and placement for the board maker.</span></a>
-      <a href="https://github.com/earwitnesscompact/EarWitness/tree/main/docs/stl"><b>Case files</b><span>Four STL parts, ready to print.</span></a>
+      <a href="https://github.com/earwitnesscompact/EarWitness/tree/main/docs/stl"><b>Case files</b><span>Four STL parts, oriented for printing.</span></a>
     </div>
   </section>
 </main>
