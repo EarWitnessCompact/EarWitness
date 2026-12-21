@@ -140,7 +140,7 @@ def ratings(out):
         ('U4 TPS22916C（SD）', 100, 2000, '[N-LCSC] 2 A'),
         ('L1/L2 MWSD1608FE100KT（nRF 内部 DC/DC）', 25, 280, '[N-LCSC] 280 mA。nRF 内部の電流は [A]'),
         ('F1 0467.500（VBUS）', ICHG_MAX * 1000 + 10, 500, '[N-LCSC] 500 mA'),
-        ('電池 250 mAh（1 C 放電を仮定）', burst * 3.3 / (3.0 * 0.85), 250, '[A] セル未選定'),
+        ('電池 LP402030 180 mAh 最小（1 C 放電を仮定）', burst * 3.3 / (3.0 * 0.85), 180, '[N] EEMB LP402030（2026-12-21 修正で決定）'),
         ('BQ25101 充電電流', ICHG_MAX * 1000, 250, '[N-LCSC] 250 mA'),
     ]
     for n, i, r, s in rows:
@@ -166,12 +166,13 @@ def inrush():
 
 def runtime(out):
     print('## 1.6 電池時間（計算）\n')
-    for cap in (250, 200):
+    for cap in (190, 180):   # EEMB LP402030 typ / min [N]
         for name in ('録音（SD に Opus 32 kbps）平均',):
             ibat = out[name][1]
             print(f'- {cap} mAh、{name}: {cap/ibat:.1f} h（電池電流 {ibat:.1f} mA、容量の 100 % を使う単純計算）')
     so = out['System OFF'][1]
-    print(f'- System OFF: 電池電流 {so*1000:.1f} µA → 250 mAh で {250/so/24/365:.1f} 年（自己放電を含まない）')
+    print(f'- System OFF: 電池電流 {so*1000:.1f} µA → 180 mAh で {180/so/24/365:.1f} 年（自己放電を含まない）')
+    print(f'- 充電電流 {ICHG*1000:.0f} mA（KISET 最大で {ICHG_MAX*1000:.0f} mA）は LP402030 の 180 mAh に対して {ICHG*1000/180:.2f}〜{ICHG_MAX*1000/180:.2f} C')
     print('- 参考: 本家の推定（前回記録）は録音中の平均 約 13 mA（Clip の容量と公称録音時間からの逆算）。上の積み上げは 1 桁目まで仮定に依存する。\n')
 
 

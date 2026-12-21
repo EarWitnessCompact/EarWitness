@@ -5,7 +5,7 @@
 
 JLC Standard PCBA needs a board or panel of at least 70 x 70 mm with edge rails
 and fiducials (JLC PCB Assembly Capabilities). The Demi board is 33 x 33 mm with
-R3 corners, so V-cut is not possible: 2 x 2 boards, milled 2 mm gaps, mouse-bite
+R3 corners, so V-cut is not possible: 2 x 2 boards, milled gaps (2 mm, 3 mm between columns for the USB-C overhang), mouse-bite
 tabs, 5 mm rails on all sides, 3 fiducials per side and 4 tooling holes.
 Nets and references of copy k (k > 0) get the suffix "_k" so that the panel's
 own DRC treats the four boards as separate circuits.
@@ -20,8 +20,9 @@ V = lambda x, y: pcbnew.VECTOR2I(MM(x), MM(y))
 
 BW = BH = 33.0
 RAIL, GAP = 5.0, 2.0
+GAPX = 3.0             # J2 (USB-C) overhangs the left board edge by 2.15 mm (courtyard 2.78)
 NX = NY = 2
-W = 2 * RAIL + (NX + 1) * GAP + NX * BW
+W = 2 * RAIL + (NX + 1) * GAPX + NX * BW
 H = 2 * RAIL + (NY + 1) * GAP + NY * BH
 TAB_W = 5.0            # JLC: "For breakaway with mouse-bites, the minimum width is 5mm"
 BITE_D, BITE_PITCH, BITE_IN = 0.5, 0.75, 0.15   # JLC: 0.5-0.8 mm holes, 0.2-0.3 mm apart
@@ -31,13 +32,15 @@ FID_EDGE = 3.85         #  centered at 3.85 mm from the panel edges" (PCB capabi
 FID_CU, FID_MASK = 1.0, 2.0
 
 # tab centres on each board edge, board coordinates (avoid microSD opening
-# x 9.6-23.4 at the bottom, the side-push button y 8-16 on the right, corners)
-TABS = {"top": [6.0, 27.0], "bottom": [5.5, 27.5], "left": [10.0, 22.0], "right": [5.5, 24.0]}
+# x 9.6-23.4 at the bottom, the side-push button y 8-16 on the right, corners,
+# and the USB-C notch and overhang y 11.4-25.2 on the left edge, which faces the
+# right tabs of the neighbouring board across the gap)
+TABS = {"top": [6.0, 27.0], "bottom": [5.5, 27.5], "left": [5.5, 27.8], "right": [5.5, 27.8]}
 
 def offsets():
     for j in range(NY):
         for i in range(NX):
-            yield i + NX * j, RAIL + GAP + i * (BW + GAP), RAIL + GAP + j * (BH + GAP)
+            yield i + NX * j, RAIL + GAPX + i * (BW + GAPX), RAIL + GAP + j * (BH + GAP)
 
 def rect_poly(x0, y0, x1, y1):
     ps = pcbnew.SHAPE_POLY_SET()
@@ -70,6 +73,11 @@ def clone_board_into(panel, items, k, dx, dy, nets):
         panel.Add(fp)
         fp.Move(d)
         fp.SetReference(fp0.GetReference() + sfx)
+        # J2's footprint carries its own board slot on Edge.Cuts; the panel
+        # outline already includes it (from GetBoardPolygonOutlines)
+        for g in list(fp.GraphicalItems()):
+            if g.GetLayer() == pcbnew.Edge_Cuts:
+                fp.Remove(g)
         for p0, p in zip(fp0.Pads(), fp.Pads()):
             n = pnet(p0.GetNet())
             if n is not None:
@@ -176,8 +184,8 @@ def build(src_path, out_path):
                     y = dy + c
                     xe = dx if side == "left" else dx + BW
                     sgn = -1 if side == "left" else 1
-                    tabs.BooleanAdd(rect_poly(min(xe, xe + sgn * GAP) - 0.01, y - TAB_W / 2,
-                                              max(xe, xe + sgn * GAP) + 0.01, y + TAB_W / 2))
+                    tabs.BooleanAdd(rect_poly(min(xe, xe + sgn * GAPX) - 0.01, y - TAB_W / 2,
+                                              max(xe, xe + sgn * GAPX) + 0.01, y + TAB_W / 2))
                     for i in range(N_BITES):
                         bites.append((xe - sgn * BITE_IN, y + (i - (N_BITES - 1) / 2) * BITE_PITCH))
     cut.BooleanSubtract(tabs)

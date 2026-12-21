@@ -13,10 +13,10 @@
 
 <br>
 
-<img src="docs/media/board-top.png" width="300" alt="Demi Clip, top side: the nRF5340 module footprint at the top, power parts at the bottom right">
-<img src="docs/media/board-bottom.png" width="300" alt="Demi Clip, bottom side: two microphones at the top corners, microSD socket at the bottom, battery pads and pogo pads">
+<img src="docs/media/board-top.png" width="300" alt="Demi Clip, top side: the nRF5340 module footprint at the top, USB-C socket in a notch on the left edge, power parts at the bottom right">
+<img src="docs/media/board-bottom.png" width="300" alt="Demi Clip, bottom side: two microphones at the top corners, microSD socket at the bottom, battery socket at the bottom right">
 
-<sub>KiCad renders of the 33 × 33 mm board, top and bottom. Parts without a 3D model in KiCad (the module, the microphones, the microSD socket) show as bare pads.</sub>
+<sub>KiCad renders of the 33 × 33 mm board, top and bottom. Parts without a 3D model in KiCad (the module, the microphones, the microSD socket, the USB-C socket, the battery connector) show as bare pads.</sub>
 
 </div>
 
@@ -55,7 +55,8 @@ Dropping these parts loses features. Here is what goes:
 | **Charging** | TI BQ25101, about 150 mA | Thermistor (10 kΩ, B 3380) under the battery |
 | **3.3 V** | TI TPS628438 buck, 1 µH | Footprint for an optional LDO on the microphone rail, not fitted |
 | **Load switches** | 3 × TI TPS22916 | The microSD one has quick output discharge |
-| **USB and power in** | 4 pogo pads, 0.5 A fuse, 6 V ESD diode (Littelfuse SP1005) | |
+| **USB and power in** | USB-C (Amphenol 12401948E412A, mid-mount), 5 V sink only: 5.1 kΩ on CC1 and CC2, no USB PD. 0.5 A fuse, 6 V ESD diode (Littelfuse SP1005) | Replaced the pogo pads on 2026-12-21 |
+| **Battery** | EEMB LP402030 (31 × 20.5 × 4.3 mm max, 180 mAh min), on a polarised Molex Pico-EZmate 2-pin socket | Cannot be plugged in backwards |
 | **Other** | One button, two LEDs, 32.768 kHz crystal (7 pF), test pads for SWD | |
 
 | Board | |
@@ -65,7 +66,7 @@ Dropping these parts loses features. Here is what goes:
 | Rules | 0.10 mm tracks and gaps, 0.3 / 0.5 mm vias |
 | Antenna area | Full board width × 3.7 mm kept free of copper on every layer (per Raytac) |
 | Assembly | Both sides. Panel of 2 × 2 with mouse bites, 82 × 82 mm |
-| Thickness with a battery | About 12 mm with a 502030-size cell (estimate, not measured) |
+| Thickness with a battery | 11.95 mm with the LP402030 cell (stack-up, not measured) |
 
 ## Status
 
@@ -81,7 +82,7 @@ Dropping these parts loses features. Here is what goes:
 | Online DFM check and quotes from assemblers | Done, 20 Dec 2026 (see below) |
 | Case | Four printable concepts, STL in `docs/stl/`. Checked against the KiCad model for interference; **not printed or test-fitted** |
 
-**Quotes for 8 assembled boards (20 Dec 2026).** Nothing has been ordered.
+**Quotes for 8 assembled boards (20 Dec 2026).** Nothing has been ordered. These quotes are for the board before the 21 Dec changes (USB-C, battery connector); it has not been re-quoted.
 
 | Assembler | Quote | Conditions |
 |---|---:|---|
@@ -93,13 +94,13 @@ Before the quotes, my own estimate for JLCPCB was $385–492 with the module sup
 
 ## Case
 
-The board and a 502030-size cell fix the body at 37.2 × 37.2 × 11.95 mm. Four ways to wear it are drawn as printable parts in `docs/stl/`, and none has been chosen yet: A Clip (a back clip for any shirt edge), B Tag (cord), C Pocket (rides in a chest pocket, microphones above the rim) and D Badge (ID card holder). Print the front cover face down and the back shell back down, in PETG; the clip prints on its side and is glued on. The parts come from `docs/src/concepts.py`, which also checks them against the KiCad model. The battery position is explained in [battery_check_20261221.md](demi/battery_check_20261221.md).
+The board and the LP402030 cell fix the body at 37.2 × 37.2 × 11.95 mm. USB-C opens on the left side. Four ways to wear it are drawn as printable parts in `docs/stl/`, and none has been chosen yet: A Clip (a back clip for any shirt edge), B Tag (cord), C Pocket (rides in a chest pocket, microphones above the rim) and D Badge (ID card holder). Print the front cover face down and the back shell back down, in PETG; the clip prints on its side and is glued on. The parts come from `docs/src/concepts.py`, which also checks them against the KiCad model. The battery position is explained in [battery_check_20261221.md](demi/battery_check_20261221.md).
 
 ### Firmware settings that the board depends on
 
 If any of these is missing, the board won't work properly. They're also listed in [`firmware_scope_20261220.md`](demi/firmware_scope_20261220.md), section 7.
 
-1. **32 kHz crystal load capacitance: 7 pF, internal.** There are no external load capacitors. Without this setting, Zephyr assumes external ones and the crystal runs fast. It's already in [`trial_demi.overlay`](demi/firmware/trial_demi.overlay).
+1. **32 kHz crystal load capacitance: 7 pF, internal.** There are no external load capacitors. Without this setting, Zephyr assumes external ones and the crystal runs fast. It's set in two places: [`trial_demi.overlay`](demi/firmware/trial_demi.overlay) (`load-capacitance-picofarad = <7>`) and [`trial_demi.conf`](demi/firmware/trial_demi.conf) (`CONFIG_CLIP_LFXO_INTCAP=2`, because the Clip application rewrites INTCAP after boot).
 2. Internal pull-ups on the charge-status and button pins.
 3. ADC acquisition time of at least 20 µs for the battery voltage (the divider is high-impedance).
 4. Wait at least 10 ms after turning off the microSD power before turning it back on.
@@ -108,7 +109,7 @@ If any of these is missing, the board won't work properly. They're also listed i
 
 ## Rebuild the files
 
-You need [KiCad 10](https://www.kicad.org/), [Freerouting 2.6](https://github.com/freerouting/freerouting) and a Java runtime. Put Freerouting in `demi/hw/tools/`. Run the scripts with KiCad's own Python.
+You need [KiCad 10](https://www.kicad.org/), [Freerouting 2.6](https://github.com/freerouting/freerouting) and a Java 25 runtime (Freerouting 2.6 needs class file version 69). Put Freerouting in `demi/hw/tools/`. Run the scripts with KiCad's own Python.
 
 ```sh
 cd demi/hw
@@ -117,6 +118,11 @@ $PY gen_pcb.py place pcb/demi_placed.kicad_pcb                                  
 $PY gen_pcb.py dsn   pcb/demi_placed.kicad_pcb pcb/demi.dsn --in1-static         # export for the autorouter
 java -jar tools/freerouting-2.6.0.jar -de pcb/demi.dsn -do pcb/demi.ses -mp 60 -mt 4
 $PY gen_pcb.py ses   pcb/demi_placed.kicad_pcb pcb/demi.ses pcb/demi.kicad_pcb   # import the routes
+# what the autorouter leaves open (2026-12-21: TS, CHG_N): grid router, then add
+$PY gen_pcb.py obstacles pcb/demi.kicad_pcb pcb/obstacles.json
+VIACOST=120 python3 grid_route.py pcb/obstacles.json '[{"net":"TS","a":["B",16.71,12.8],"b":["F",26.8,24.4]},{"net":"CHG_N","a":["F",13.4,6.75],"b":["F",26.8,24.8]}]' pcb/hand_routes.json
+# (the committed hand_routes.json has CHG_N's first via moved by hand, clear of U1 pad 7)
+$PY gen_pcb.py hand  pcb/demi.kicad_pcb pcb/hand_routes.json pcb/demi.kicad_pcb
 $PY gen_sch.py sch   pcb/demi.kicad_pcb pcb/demi.kicad_sch                       # schematic from the board
 kicad-cli sch export netlist --format kicadsexpr -o pcb/demi_sch.net pcb/demi.kicad_sch
 $PY gen_sch.py paths pcb/demi.kicad_pcb pcb/demi_sch.net                         # link symbols and footprints
@@ -132,7 +138,8 @@ git clone https://github.com/Seeed-Studio/reSpeaker_Clip demi/firmware/src
 cd demi/firmware/src && patch -p1 < ../patches/demi-feature-cut.patch && cd ..
 NCS_TOOLCHAIN=<folder with ncs-v3.3.0, zephyr-sdk-0.17.0 and venv> \
   ./build_trial.sh demi clip/nrf5340/cpuapp \
-  -DEXTRA_CONF_FILE=$PWD/trial_demi.conf -DEXTRA_DTC_OVERLAY_FILE=$PWD/trial_demi.overlay
+  -DEXTRA_CONF_FILE=$PWD/trial_demi.conf -DEXTRA_DTC_OVERLAY_FILE=$PWD/trial_demi.overlay \
+  -Dmcuboot_EXTRA_CONF_FILE=$PWD/mcuboot_demi.conf -Dmcuboot_EXTRA_DTC_OVERLAY_FILE=$PWD/mcuboot_demi.overlay
 ```
 
 The patch applies cleanly to upstream commit `ea4e9f2` (2026-12-18). If a later upstream change breaks it, run `git checkout ea4e9f2` first.
@@ -141,7 +148,8 @@ The patch applies cleanly to upstream commit `ea4e9f2` (2026-12-18). If a later 
 
 - Nothing has been built or measured. Battery life, audio quality and the crystal's accuracy are all unknown until a prototype exists.
 - The firmware builds for the reSpeaker Clip board with an overlay that stands in for Demi Clip. A proper Demi Clip board definition still has to be written.
-- There's no LED status display in the firmware yet (the Clip used the OLED).
+- The LED status display replaces the Clip's OLED screen. It has only been compiled, not run.
+- The charge current (149 mA) is 0.83 C for the 180 mAh cell. Changing R4 to 1.5 kΩ (about 90 mA) is waiting for a decision.
 - With no Wi-Fi, getting recordings off the device means Bluetooth (slow) or USB.
 - One of the parts, the microSD load switch with discharge (TPS22916CYFPR), had only 27 in stock at JLCPCB on 2026-12-20.
 - The enclosure isn't designed yet.
@@ -160,6 +168,7 @@ The patch applies cleanly to upstream commit `ea4e9f2` (2026-12-18). If a later 
 | `demi/firmware/` | Firmware patch, overlay, Kconfig fragment and build script |
 | `demi/sourcing/` | Part lookups (JLCPCB, 2026-12-20) and the cost estimate |
 | `demi/*.md` | Design notes: circuit, routing, pre-production checks, firmware scope (Japanese) |
+| `demi/verification_20261221/`, `demi/fix_20261221/` | Verification of the design, and the fixes made from it, with the check scripts (Japanese) |
 | `report/` | Formal report of the study (Japanese) and a log of decisions and dead ends |
 | `docs/` | The website (GitHub Pages); `docs/stl/` case parts, `docs/src/` the scripts that make the case, renders and drawings |
 

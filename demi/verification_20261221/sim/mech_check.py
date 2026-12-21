@@ -38,8 +38,11 @@ HEIGHT = {
     'Y1': (0.60, '[A] 2012 水晶'),
     'U2': (0.625, '[A] DSBGA'), 'U4': (0.50, '[A]'), 'U5': (0.50, '[A]'), 'U6': (0.50, '[A]'),
     'U5L': (0.40, '[A] X2SON（DNP）'),
-    'BT': (0.05, '[D] パッドのみ（電池タブのはんだ盛りは別）'), 'J0': (0.05, '[D] パッド'), 'TP': (0.05, '[D] パッド'),
+    'TP': (0.05, '[D] パッド'),
+    'J2': (2.23, '[N] Amphenol 12401948 図面: 基板上 2.23 / 基板下 1.23（中実装、z −0.43..3.03）'),
+    'J3': (1.65, '[A] Pico-EZmate 嵌合高さ（Molex 図面 未照合）'),
 }
+MIDMOUNT = {'J2': (-0.43, 3.03)}   # z range of mid-mount parts (through the board)
 LIB_HEIGHT = {'C_0402': 0.60, 'R_0402': 0.40, 'C_0603': 0.95, 'L_0603': 1.00, 'LED_0402': 0.50,
               'D_SOD-882': 0.50, 'Fuse_0603': 0.50}
 BATT_SOLDER = 0.6   # [A] tab solder blob height on BT pads
@@ -117,18 +120,29 @@ def boxes(concept_up):
     for fp in b.footprints:
         bb = fab_bbox(fp) or pad_bbox(fp)
         h = part_height(fp)
-        if fp.ref == 'BT':
-            h = BATT_SOLDER
         x0, y0 = L(bb[0], bb[2]); x1, y1 = L(bb[1], bb[3])
-        if fp.side == 'F':
+        if fp.ref in MIDMOUNT:
+            z0, z1 = MIDMOUNT[fp.ref]
+        elif fp.side == 'F':
             z0, z1 = BOARD_T, BOARD_T + h
         else:
             z0, z1 = -h, 0.0
+        if fp.ref == 'J2':
+            # Amphenol 12401948 rev B: shell 9.58 (+0.15) x 3.46, rear body 10.22 wide
+            # (z 0.8..2.2 [A], read off the rear view), side legs 11.84 wide (z 0.8..1.3 [A]);
+            # the shell runs from the mouth (board x -2.10) to the rear (x 8.97)
+            yc = (bb[2] + bb[3]) / 2
+            for name, bx0, hw, za, zb in (('J2', -2.10, 4.865, -0.43, 3.03), ('J2 rear', 2.39, 5.11, 0.8, 2.2),
+                                          ('J2 legs', 2.39, 5.92, 0.8, 1.3)):
+                xa, ya = L(bx0, yc - hw); xb, yb = L(8.97, yc + hw)
+                out.append((name, (min(xa, xb), max(xa, xb), min(ya, yb), max(ya, yb), za, zb), fp.dnp))
+            continue
         out.append((fp.ref, (min(x0, x1), max(x0, x1), min(y0, y1), max(y0, y1), z0, z1), fp.dnp))
     return out
 
 
-def extra_boxes(up, cell_dims=(30.0, 20.0, 5.0), swell=0.0, cell_xy=(1.5, 5.6)):
+def extra_boxes(up, cell_dims=(31.0, 20.5, 4.3), swell=0.0, cell_xy=(1.0, 5.5)):
+    # EEMB LP402030 at its maximum size, in the rib window x 1.0..32.0, y 5.5..26.5
     L = to_local(up)
     cx0, cy0 = cell_xy
     w, h, t = cell_dims
@@ -201,13 +215,13 @@ def main(outdir):
     lines.append('| 条件 | 電池 箱 | 最も近いケース部品 | 侵入深さ(+)/すき間(−) | 基板裏面部品との最小 z すき間 |')
     lines.append('|---|---|---|---:|---|')
     up = False
-    back = [p for p in boxes(up) if p[1][5] <= 0.0 and p[0] not in ('BT', 'J0', 'TP')]
+    back = [p for p in boxes(up) if p[1][4] < 0.0 and p[0] not in ('TP',)]
     for label, dims, swell, xy in (
-        ('公称 30×20×5.0', (30.0, 20.0, 5.0), 0.0, (1.5, 5.6)),
-        ('厚さ +0.2（公差の例）', (30.0, 20.0, 5.0), 0.2, (1.5, 5.6)),
-        ('膨張 +8 %（+0.4 mm）', (30.0, 20.0, 5.0), 0.4, (1.5, 5.6)),
-        ('膨張 +10 %（+0.5 mm）', (30.0, 20.0, 5.0), 0.5, (1.5, 5.6)),
-        ('長さ・幅 +0.5（公差の例、中心合わせ）', (30.5, 20.5, 5.0), 0.0, (1.25, 5.35)),
+        ('LP402030 公称 30×20×4.0（窓の中央）', (30.0, 20.0, 4.0), 0.0, (1.5, 6.0)),
+        ('LP402030 最大 31×20.5×4.3', (31.0, 20.5, 4.3), 0.0, (1.0, 5.5)),
+        ('最大＋膨張 +8 %（+0.34 mm）', (31.0, 20.5, 4.3), 0.34, (1.0, 5.5)),
+        ('最大＋膨張 +10 %（+0.43 mm）', (31.0, 20.5, 4.3), 0.43, (1.0, 5.5)),
+        ('最大、リブの片側に寄せた場合（y +0.5）', (31.0, 20.5, 4.3), 0.0, (1.0, 6.0)),
     ):
         cell = extra_boxes(up, dims, swell, xy)[0]
         r = check('A', up, [cell])[0]
@@ -222,7 +236,7 @@ def main(outdir):
         lines.append(f'| {label} | {", ".join(f"{v:.2f}" for v in cb)} | {r[3][0]} | {r[3][2]:+.3f} | {g} |')
     lines.append('')
     lines.append('「基板裏面部品との最小 z すき間」: 平面で電池と重なる裏面部品の下端と電池上面の差（負なら干渉）。'
-                 '電池上面は z = −1.6（公称）。熱パッド（RT1 上）は意図した接触なので除外していない — RT1 の行は熱パッドの圧縮代を示す。')
+                 '電池上面は z = −6.6 + 電池厚（LP402030 最大で −2.3）。熱パッド（RT1 上）は意図した接触なので除外していない — RT1 の行は熱パッドの圧縮代を示す。')
     lines.append('')
     lines.append('## 要注意の一覧')
     lines.append('')
@@ -230,7 +244,7 @@ def main(outdir):
         lines.append(f'- 案 {s[0]}: {s[1]} ↔ {s[2]}: {s[3]:+.3f} mm（{s[4]}）')
     lines.append('')
     lines.append('部品高さの出典: ' + '; '.join(f'{k} {v[0]} {v[1]}' for k, v in HEIGHT.items()) +
-                 f'; 汎用: {LIB_HEIGHT} [A]; 電池タブのはんだ {BATT_SOLDER} [A]')
+                 f'; 汎用: {LIB_HEIGHT} [A]')
     open(os.path.join(outdir, 'mech_check.md'), 'w').write('\n'.join(lines) + '\n')
     print('\n'.join(lines))
 

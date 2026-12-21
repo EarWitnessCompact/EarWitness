@@ -13,10 +13,10 @@
 
 <br>
 
-<img src="docs/media/board-top.png" width="300" alt="Demi Clip の表面。上に nRF5340 モジュールのパッド、右下に電源まわりの部品">
-<img src="docs/media/board-bottom.png" width="300" alt="Demi Clip の裏面。上の両角にマイク、下に microSD ソケット、電池とポゴピンのパッド">
+<img src="docs/media/board-top.png" width="300" alt="Demi Clip の表面。上に nRF5340 モジュールのパッド、左辺の切り欠きに USB-C、右下に電源まわりの部品">
+<img src="docs/media/board-bottom.png" width="300" alt="Demi Clip の裏面。上の両角にマイク、下に microSD ソケット、右下に電池コネクタ">
 
-<sub>33 × 33 mm の基板を KiCad で描画したもの（左が表、右が裏）。KiCad に 3D モデルが無い部品（モジュール、マイク、microSD ソケット）は、パッドだけが見えています。</sub>
+<sub>33 × 33 mm の基板を KiCad で描画したもの（左が表、右が裏）。KiCad に 3D モデルが無い部品（モジュール、マイク、microSD ソケット、USB-C ソケット、電池コネクタ）は、パッドだけが見えています。</sub>
 
 </div>
 
@@ -55,7 +55,8 @@ Demi Clip は、身に着けて一日中録音するための基板です。[See
 | **充電** | TI BQ25101、約 150 mA | 電池の下にサーミスタ（10 kΩ、B 定数 3380） |
 | **3.3 V** | TI TPS628438（降圧、1 µH） | マイク電源に LDO を足せるよう、未実装のフットプリントを用意 |
 | **負荷スイッチ** | TI TPS22916 × 3 | microSD 用は放電機能付き |
-| **USB・電源入力** | ポゴピン用パッド 4 個、0.5 A ヒューズ、6 V の ESD 保護ダイオード（Littelfuse SP1005） | |
+| **USB・電源入力** | USB-C（Amphenol 12401948E412A、中実装）。5 V のみ受ける: CC1・CC2 に 5.1 kΩ、USB PD なし。0.5 A ヒューズ、6 V の ESD 保護ダイオード（Littelfuse SP1005） | 2026-12-21 にポゴパッドから変更 |
+| **電池** | EEMB LP402030（最大 31 × 20.5 × 4.3 mm、最小 180 mAh）。極性付きの Molex Pico-EZmate 2 ピンコネクタで接続 | 逆向きには挿さらない |
 | **その他** | ボタン 1 個、LED 2 個、32.768 kHz 水晶（7 pF）、SWD 用テストパッド | |
 
 | 基板 | |
@@ -65,7 +66,7 @@ Demi Clip は、身に着けて一日中録音するための基板です。[See
 | 設計ルール | 配線幅・間隔 0.10 mm、ビア 0.3 / 0.5 mm |
 | アンテナ周辺 | 基板の全幅 × 3.7 mm を、全層で銅箔なしにしています（Raytac の推奨どおり） |
 | 実装 | 両面。2 × 2 の面付け（ミシン目）で 82 × 82 mm |
-| 電池込みの厚さ | 502030 サイズの電池で約 12 mm（推測。実測ではありません） |
+| 電池込みの厚さ | LP402030 で 11.95 mm（積み上げの計算値。実測ではありません） |
 
 ## 現状
 
@@ -81,7 +82,7 @@ Demi Clip は、身に着けて一日中録音するための基板です。[See
 | 業者の DFM チェックと見積もり | 実施済み（2026-12-20、下記） |
 | ケース | 印刷できる 4 案。STL は `docs/stl/`。KiCad モデルとの干渉は確認済み。**印刷・組み込みは未実施** |
 
-**8 台実装の見積もり（2026-12-20 取得）。** 何も発注していません。
+**8 台実装の見積もり（2026-12-20 取得）。** 何も発注していません。見積もりは 12 月 21 日の変更（USB-C、電池コネクタ）の前の基板に対するもので、まだ取り直していません。
 
 | 業者 | 金額 | 条件 |
 |---|---:|---|
@@ -93,13 +94,13 @@ Demi Clip は、身に着けて一日中録音するための基板です。[See
 
 ## ケース
 
-基板と 502030 級の電池で、本体は 37.2 × 37.2 × 11.95 mm に決まります。身に着け方の違う 4 案を、印刷できる部品として `docs/stl/` に置いています。どれにするかは決めていません。A Clip（背面クリップで服の縁に留める）、B Tag（紐で下げる）、C Pocket（胸ポケットに入れ、マイクだけ縁の上に出す）、D Badge（社員証入れ）です。前カバーは正面を下、背面シェルは背面を下にして PETG で印刷します。クリップは横倒しで印刷して接着します。部品は `docs/src/concepts.py` で生成し、同じスクリプトで KiCad モデルとの干渉も確認しています。電池の位置の根拠は [battery_check_20261221.md](demi/battery_check_20261221.md) にあります。
+基板と LP402030 電池で、本体は 37.2 × 37.2 × 11.95 mm に決まります。USB-C は左側面に開いています。身に着け方の違う 4 案を、印刷できる部品として `docs/stl/` に置いています。どれにするかは決めていません。A Clip（背面クリップで服の縁に留める）、B Tag（紐で下げる）、C Pocket（胸ポケットに入れ、マイクだけ縁の上に出す）、D Badge（社員証入れ）です。前カバーは正面を下、背面シェルは背面を下にして PETG で印刷します。クリップは横倒しで印刷して接着します。部品は `docs/src/concepts.py` で生成し、同じスクリプトで KiCad モデルとの干渉も確認しています。電池の位置の根拠は [battery_check_20261221.md](demi/battery_check_20261221.md) にあります。
 
 ### 基板が前提にしているファームウェアの設定
 
 どれか 1 つでも欠けると、基板は正しく動きません。[`firmware_scope_20261220.md`](demi/firmware_scope_20261220.md) の 7 章にも同じものを載せています。
 
-1. **32 kHz 水晶の負荷容量を、内蔵コンデンサの 7 pF にする。** 基板に外付けのコンデンサはありません。この設定が無いと、Zephyr は外付けがあるものとして扱い、水晶の周波数が高くずれます。[`trial_demi.overlay`](demi/firmware/trial_demi.overlay) には設定済みです。
+1. **32 kHz 水晶の負荷容量を、内蔵コンデンサの 7 pF にする。** 基板に外付けのコンデンサはありません。この設定が無いと、Zephyr は外付けがあるものとして扱い、水晶の周波数が高くずれます。[`trial_demi.overlay`](demi/firmware/trial_demi.overlay)（`load-capacitance-picofarad = <7>`）と [`trial_demi.conf`](demi/firmware/trial_demi.conf)（`CONFIG_CLIP_LFXO_INTCAP=2`。Clip アプリが起動後に INTCAP を書き直すため）の 2 か所で設定済みです。
 2. 充電状態のピンとボタンのピンで、内部プルアップを有効にする。
 3. 電池電圧を読む ADC の取得時間を 20 µs 以上にする（分圧抵抗の値が大きいため）。
 4. microSD の電源を切ったら、10 ms 以上あけてから入れ直す。
@@ -108,7 +109,7 @@ Demi Clip は、身に着けて一日中録音するための基板です。[See
 
 ## ファイルの作り直し方
 
-[KiCad 10](https://www.kicad.org/)、[Freerouting 2.6](https://github.com/freerouting/freerouting)、Java の実行環境が必要です。Freerouting は `demi/hw/tools/` に置いてください。スクリプトは KiCad に同梱の Python で実行します。
+[KiCad 10](https://www.kicad.org/)、[Freerouting 2.6](https://github.com/freerouting/freerouting)、Java 25 の実行環境が必要です（Freerouting 2.6 はクラスファイル版 69）。Freerouting は `demi/hw/tools/` に置いてください。スクリプトは KiCad に同梱の Python で実行します。
 
 ```sh
 cd demi/hw
@@ -117,6 +118,11 @@ $PY gen_pcb.py place pcb/demi_placed.kicad_pcb                                  
 $PY gen_pcb.py dsn   pcb/demi_placed.kicad_pcb pcb/demi.dsn --in1-static         # 自動配線用に書き出し
 java -jar tools/freerouting-2.6.0.jar -de pcb/demi.dsn -do pcb/demi.ses -mp 60 -mt 4
 $PY gen_pcb.py ses   pcb/demi_placed.kicad_pcb pcb/demi.ses pcb/demi.kicad_pcb   # 配線を取り込む
+# 自動配線で残った接続（2026-12-21: TS、CHG_N）をグリッド配線で足す
+$PY gen_pcb.py obstacles pcb/demi.kicad_pcb pcb/obstacles.json
+VIACOST=120 python3 grid_route.py pcb/obstacles.json '[{"net":"TS","a":["B",16.71,12.8],"b":["F",26.8,24.4]},{"net":"CHG_N","a":["F",13.4,6.75],"b":["F",26.8,24.8]}]' pcb/hand_routes.json
+# （リポジトリの hand_routes.json は、CHG_N の最初のビアを U1 の 7 番パッドから離すよう手で動かしてある）
+$PY gen_pcb.py hand  pcb/demi.kicad_pcb pcb/hand_routes.json pcb/demi.kicad_pcb
 $PY gen_sch.py sch   pcb/demi.kicad_pcb pcb/demi.kicad_sch                       # 基板から回路図を作る
 kicad-cli sch export netlist --format kicadsexpr -o pcb/demi_sch.net pcb/demi.kicad_sch
 $PY gen_sch.py paths pcb/demi.kicad_pcb pcb/demi_sch.net                         # シンボルとフットプリントを結び付ける
@@ -132,7 +138,8 @@ git clone https://github.com/Seeed-Studio/reSpeaker_Clip demi/firmware/src
 cd demi/firmware/src && patch -p1 < ../patches/demi-feature-cut.patch && cd ..
 NCS_TOOLCHAIN=<ncs-v3.3.0、zephyr-sdk-0.17.0、venv が入ったフォルダ> \
   ./build_trial.sh demi clip/nrf5340/cpuapp \
-  -DEXTRA_CONF_FILE=$PWD/trial_demi.conf -DEXTRA_DTC_OVERLAY_FILE=$PWD/trial_demi.overlay
+  -DEXTRA_CONF_FILE=$PWD/trial_demi.conf -DEXTRA_DTC_OVERLAY_FILE=$PWD/trial_demi.overlay \
+  -Dmcuboot_EXTRA_CONF_FILE=$PWD/mcuboot_demi.conf -Dmcuboot_EXTRA_DTC_OVERLAY_FILE=$PWD/mcuboot_demi.overlay
 ```
 
 パッチは、公式リポジトリのコミット `ea4e9f2`（2026-12-18）にそのまま当たることを確認しています。その後の更新で当たらなくなったら、先に `git checkout ea4e9f2` してください。
@@ -141,7 +148,8 @@ NCS_TOOLCHAIN=<ncs-v3.3.0、zephyr-sdk-0.17.0、venv が入ったフォルダ> \
 
 - 何も作っておらず、何も測っていません。電池の持ち、音質、水晶の精度は、試作するまで分かりません。
 - ファームウェアは、reSpeaker Clip のボード定義に Demi Clip 相当のハードを当てる overlay でビルドしています。Demi Clip 専用のボード定義は、まだこれから書きます。
-- ファームウェアには、LED で状態を示す機能がまだありません（Clip は OLED で表示していました）。
+- Clip の OLED の代わりに、LED で状態を示します。ビルドしただけで、動かしてはいません。
+- 充電電流 149 mA は、180 mAh の電池に対して 0.83 C です。R4 を 1.5 kΩ（約 90 mA）にするかは判断待ちです。
 - Wi-Fi が無いので、録音の取り出しは Bluetooth（遅い）か USB です。
 - microSD 用の放電機能付き負荷スイッチ（TPS22916CYFPR）は、2026-12-20 時点で JLCPCB の在庫が 27 個しかありませんでした。
 - ケースはまだ設計していません。
@@ -159,6 +167,7 @@ NCS_TOOLCHAIN=<ncs-v3.3.0、zephyr-sdk-0.17.0、venv が入ったフォルダ> \
 | `demi/firmware/` | ファームウェアのパッチ、overlay、Kconfig の断片、ビルドスクリプト |
 | `demi/sourcing/` | 部品の調査結果（JLCPCB、2026-12-20）と費用の見積もり |
 | `demi/*.md` | 設計ノート（回路、配線、製造前の確認、ファームウェアの切り離し範囲） |
+| `demi/verification_20261221/`、`demi/fix_20261221/` | 設計の検証と、それを受けた修正。確認用のスクリプトつき |
 | `report/` | 検討経過の正式レポートと、判断・試行錯誤の記録 |
 | `docs/` | Web サイト（GitHub Pages）。`docs/stl/` はケースの部品、`docs/src/` はケース・画像・図を作るスクリプト |
 

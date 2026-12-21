@@ -34,7 +34,9 @@ LCSC = {
     "C3": "C1705", "C8": "C1705", "C9": "C19702", "C15": "C19702",
     "C4": "C1525", "C14": "C1525", "C16": "C1525", "C17": "C1525", "C18": "C1525", "C19": "C1525",
     "C5": "C23733", "C7": "C107369",
-    "BT": None, "J0": None, "TP": None,
+    "TP": None,
+    # 2026-12-21: USB-C J2 replaces the pogo pads; J3 is the polarised battery socket
+    "J2": "C3197899", "J3": "C505023", "R18": "C25905", "R19": "C25905",
 }
 
 def part_db():

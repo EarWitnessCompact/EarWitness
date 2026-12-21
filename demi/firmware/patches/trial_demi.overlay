@@ -39,6 +39,36 @@
 	zephyr,user {
 		chg-gpios = <&gpio0 26 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>;
 	};
+
+	/* 2026-12-21 (verification F-03): status LEDs, plain GPIO, no PWM.
+	 * D3 green on P1.06, D4 red on P1.08, cathode to the pin (active low). */
+	status_leds {
+		compatible = "gpio-leds";
+		led_g: led_g {
+			gpios = <&gpio1 6 GPIO_ACTIVE_LOW>;
+			label = "LED_G";
+		};
+		led_r: led_r {
+			gpios = <&gpio1 8 GPIO_ACTIVE_LOW>;
+			label = "LED_R";
+		};
+	};
+
+	aliases {
+		led0 = &led_g;
+		led1 = &led_r;
+	};
+};
+
+/* 2026-12-21 (verification F-01): the Demi NOR is a Winbond W25Q64JV
+ * (JEDEC EF 40 17), not the Clip's Puya PY25Q64H (85 20 17). With
+ * CONFIG_SPI_NOR_SFDP_MINIMAL the driver only compares the ID and uses
+ * fixed 4 KiB / 64 KiB erase and 256 B pages, which the W25Q64JV supports;
+ * the Puya sfdp-bfp is not used in that mode and is dropped here. */
+&spi_flash {
+	jedec-id = [ef 40 17];
+	/delete-property/ sfdp-bfp;
+	/delete-property/ quad-enable-requirements;
 };
 
 &adc {
@@ -74,4 +104,12 @@
 &lfxo {
 	load-capacitors = "internal";
 	load-capacitance-picofarad = <7>;
+};
+
+/* 2026-12-21: U6 is a TPS22916CN (slow turn-on, no discharge). Give the
+ * W25Q64JV rail time to settle before spi_nor (init priority 80) reads the
+ * JEDEC ID right after this regulator (priority 75). 3 ms is a margin, not
+ * a datasheet figure: the TPS22916CN rise time was not re-read. */
+&flash_vdd {
+	startup-delay-us = <3000>;
 };

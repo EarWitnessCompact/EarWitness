@@ -7,7 +7,8 @@
 
 KiCad coordinates: mm, origin top-left of the board, y down.
 Side "F" = front (A: module, power, UI). Side "B" = back (battery side:
-microSD, NOR, mics, pogo pads, test pads).
+microSD, NOR, mics, battery connector, test pads). USB-C J2 is mid-mount in a
+notch on the left edge (2026-12-21: replaces the pogo pads J0).
 """
 import json
 import math
@@ -115,11 +116,21 @@ part("R6", R0402, "F", 6.6, 26.0, 0, {"1": "+3V3", "2": "LED_G_A"}, "1k")
 part("D4", "LED_SMD:LED_0402_1005Metric", "F", 4.5, 27.4, 0, {"1": "LED_R", "2": "LED_R_A"}, "LED red")
 part("R7", R0402, "F", 6.6, 27.4, 0, {"1": "+3V3", "2": "LED_R_A"}, "1k")
 
-# power (front, lower right)
-part("F1", "Fuse:Fuse_0603_1608Metric", "F", 30.2, 28.9, 0, {"1": "VBUS_IN", "2": "VBUS"}, "0.5A")
-# VBUS ESD: 6.0 V working voltage (Littelfuse SP1005, bidirectional, SOD-882)
-part("D1", "Diode_SMD:D_SOD-882", "F", 30.0, 27.3, 0, {"1": "VBUS", "2": "GND"}, "SP1005-01ETG")
-part("D2", "Package_TO_SOT_SMD:SOT-323_SC-70", "F", 25.4, 29.4, 0,
+# power input: USB-C J2 (left edge, mid-mount) -> F1 -> VBUS. 5 V sink only, no PD:
+# CC1 / CC2 each pulled down with 5.1 k (Rd), so a compliant source offers 5 V only.
+USB_YC = 18.3                       # J2 centre line (board y)
+USB_NOTCH = 2.39                    # left edge recessed here so the mouth is flush with the case
+part("J2", "Connector_USB:USB_C_Receptacle_Amphenol_12401948E412A", "F", USB_NOTCH + 1.36, USB_YC, -90,
+     {"A1": "GND", "B12": "GND", "A12": "GND", "B1": "GND", "A4": "VBUS_IN", "B9": "VBUS_IN",
+      "A9": "VBUS_IN", "B4": "VBUS_IN", "A5": "CC1", "B5": "CC2", "A6": "USB_DP_C", "B6": "USB_DP_C",
+      "A7": "USB_DM_C", "B7": "USB_DM_C", "SH": "GND"}, "12401948E412A")
+part("R18", R0402, "F", 10.75, 19.6, 90, {"1": "CC1", "2": "GND"}, "5.1k 1%")
+part("R19", R0402, "F", 10.75, 22.0, 90, {"1": "CC2", "2": "GND"}, "5.1k 1%")
+part("F1", "Fuse:Fuse_0603_1608Metric", "F", 11.4, 24.8, 90, {"1": "VBUS_IN", "2": "VBUS"}, "0.5A")
+# VBUS ESD: 6.0 V working voltage (Littelfuse SP1005, bidirectional, SOD-882). Kept: with
+# 5.1 k Rd and no PD the source stays at 5 V (USB-C max 5.5 V), below 6.0 V.
+part("D1", "Diode_SMD:D_SOD-882", "F", 13.6, 24.8, 90, {"1": "VBUS", "2": "GND"}, "SP1005-01ETG")
+part("D2", "Package_TO_SOT_SMD:SOT-323_SC-70", "F", 12.8, 20.8, 90,
      {"1": "USB_DP_C", "2": "USB_DM_C", "3": "GND"}, "TPD2E2U06DCKR")
 part("U2", "Package_BGA:Texas_DSBGA-6_0.95x1.488mm_Layout2x3_P0.4mm", "F", 27.0, 24.4, 0,
      {"A1": "VBAT", "A2": "VBUS", "B1": "TS", "B2": "ISET", "C1": "CHG_N", "C2": "GND"}, "BQ25101YFPR")
@@ -152,13 +163,13 @@ part("J1", "Connector_Card:microSD_HC_Molex_104031-0811", "B", 16.5, 26.6, 0,
 part("C15", C0603, "B", 14.6, 18.9, 0, {"1": "+3V3_SD", "2": "GND"}, "10uF")
 part("C16", C0402, "B", 17.4, 18.9, 0, {"1": "+3V3_SD", "2": "GND"}, "100nF")
 for i, (r, net) in enumerate((("R12", "SD_MOSI"), ("R13", "SD_MISO"), ("R14", "SD_CS"), ("R15", "SD_DAT1"))):
-    part(r, R0402, "B", 8.4, 23.0 + 1.2 * i, 0, {"1": "+3V3_SD", "2": net}, "47k")
-part("R17", R0402, "B", 8.4, 27.8, 0, {"1": "+3V3_SD", "2": "SD_DAT2"}, "47k")
-part("R16", R0402, "B", 8.4, 21.8, 0, {"1": "SD_SCK_MCU", "2": "SD_SCK"}, "22R")
-part("U7", "Package_SON:WSON-8-1EP_4x4mm_P0.8mm_EP2.2x3mm", "B", 6.0, 15.0, 0,
+    part(r, R0402, "B", 8.4, 25.6 + 1.2 * i, 0, {"1": "+3V3_SD", "2": net}, "47k")
+part("R17", R0402, "B", 8.4, 30.4, 0, {"1": "+3V3_SD", "2": "SD_DAT2"}, "47k")
+part("R16", R0402, "B", 8.4, 24.4, 0, {"1": "SD_SCK_MCU", "2": "SD_SCK"}, "22R")
+part("U7", "Package_SON:WSON-8-1EP_4x4mm_P0.8mm_EP2.2x3mm", "B", 25.4, 14.2, 0,
      {"1": "NOR_CS", "2": "NOR_MISO", "3": "NOR_WP", "4": "GND", "5": "NOR_MOSI", "6": "NOR_SCK",
       "7": "NOR_HOLD", "8": "+3V3_FLASH", "9": "GND"}, "W25Q64JVXGIQ")
-part("C17", C0402, "B", 6.0, 12.2, 0, {"1": "+3V3_FLASH", "2": "GND"}, "100nF")
+part("C17", C0402, "B", 25.4, 11.4, 0, {"1": "+3V3_FLASH", "2": "GND"}, "100nF")
 part("MK1", "custom:T3902", "B", 4.2, 5.0, 0,
      {"1": "PDM_DIN", "2": "+3V3_MIC", "3": "GND", "4": "PDM_CLK", "5": "+3V3_MIC"}, "T3902 L")
 part("MK2", "custom:T3902", "B", 28.8, 5.0, 0,
@@ -170,9 +181,10 @@ part("C19", C0402, "B", 28.8, 8.8, 0, {"1": "+3V3_MIC", "2": "GND"}, "100nF")
 # conductive gap pad can sit between the NTC and the battery.
 NTC_PAD = (16.2, 12.8, 4.5)        # centre x, centre y, side
 part("RT1", R0402, "B", NTC_PAD[0], NTC_PAD[1], 0, {"1": "TS", "2": "GND"}, "NTC 10k B3380")
-part("BT", "custom:BATPADS", "B", 27.0, 21.0, 0, {"+": "VBAT", "-": "GND"}, "battery tabs")
-part("J0", "custom:POGO4", "B", 27.6, 29.3, 0,
-     {"1": "VBUS_IN", "2": "USB_DM_C", "3": "USB_DP_C", "4": "GND"}, "pogo pads")
+# Battery: polarised 2-pin Molex Pico-EZmate (1.2 mm pitch) outside the cell's outline, where
+# J0 was. The housing only mates one way round, so the cell cannot be connected reversed.
+part("J3", "Connector_Molex:Molex_Pico-EZmate_78171-0002_1x02-1MP_P1.20mm_Vertical", "B", 28.0, 29.4, 0,
+     {"1": "VBAT", "2": "GND", "MP": "GND"}, "Molex 78171-0002")
 part("TP", "custom:TP7", "B", 14.5, 16.4, 0,
      {"1": "+3V3", "2": "SWDIO", "3": "SWCLK", "4": "RESET", "5": "GND", "6": "UART_TX", "7": "UART_RX"},
      "test pads")
@@ -189,7 +201,8 @@ KEEPOUTS_F = [(MX + 2.55, 3.7, MX + 3.95, 4.7)]
 # corners", and GND under the module. Locked before routing.
 MODULE_GND_VIAS = ([(MX - 0.95, 4.35), (MX + 9.3 + 0.6, 4.35), (MX - 0.5, 14.8), (MX + 9.8, 14.8)]
                    + [(MX + x, y) for x in (2.6, 4.0, 5.4, 6.8) for y in (6.9, 8.5, 10.1, 11.7)])
-MODULE_INNER = (MX + 2.0, 6.25, MX + 7.4, 12.35)   # inside the inner pad ring: no F.Cu tracks
+MODULE_INNER = (MX + 2.2, 6.25, MX + 7.4, 12.35)   # inside the inner pad ring: no F.Cu tracks
+# (x0 MX + 2.2, not 2.0: CHG_N leaves U1 pad 7 for a via 0.125 mm clear of the pad)
 IN1_SOLID = [(MX - 1.0, 0.0, MX + 9.3 + 1.0, 15.3),   # module
              (22.6, 16.4, 31.0, 23.6)]                # U3 / L3 / C8 / C9
 MIC_HOLES = [(4.2, 5.0), (28.8, 5.0)]
@@ -321,7 +334,12 @@ def outline(board):
         s = pcbnew.PCB_SHAPE(board); s.SetShape(pcbnew.SHAPE_T_ARC)
         s.SetArcGeometry(V(*a), V(*m), V(*b)); s.SetLayer(pcbnew.Edge_Cuts); s.SetWidth(MM(0.1)); board.Add(s)
     r, k = CR, CR * (1 - math.sqrt(0.5))
-    seg((r, 0), (BW - r, 0)); seg((BW, r), (BW, BH - r)); seg((BW - r, BH), (r, BH)); seg((0, BH - r), (0, r))
+    # left edge: notch for J2 (x 0..USB_NOTCH, y USB_YC -+ 6.7); J2's footprint carries the
+    # edge at x = USB_NOTCH and the cut-out for its body
+    n0, n1 = USB_YC - 6.7, USB_YC + 6.7
+    seg((r, 0), (BW - r, 0)); seg((BW, r), (BW, BH - r)); seg((BW - r, BH), (r, BH))
+    seg((0, BH - r), (0, n1)); seg((0, n1), (USB_NOTCH, n1))
+    seg((USB_NOTCH, n0), (0, n0)); seg((0, n0), (0, r))
     arc(None, (BW - r, 0), (BW - k, k), (BW, r))
     arc(None, (BW, BH - r), (BW - k, BH - k), (BW - r, BH))
     arc(None, (r, BH), (k, BH - k), (0, BH - r))
@@ -382,7 +400,7 @@ def save_lib(board, pcb_path):
     lib = os.path.join(d, "demi.pretty")
     os.makedirs(lib, exist_ok=True)
     io = pcbnew.PCB_IO_MGR.FindPlugin(pcbnew.PCB_IO_MGR.KICAD_SEXP)
-    for name in ("MDBT53", "T3902", "BATPADS", "POGO4", "TP7", "X2SON-4_TI_DQN_EP0.48"):
+    for name in ("MDBT53", "T3902", "TP7", "X2SON-4_TI_DQN_EP0.48"):
         fp = custom_fp(board, name)
         fp.SetReference("REF**"); fp.SetValue(name)
         io.FootprintSave(lib, fp)
@@ -419,6 +437,17 @@ def place(out):
             if n in p["pins"]:
                 pad.SetNet(net(p["pins"][n]))
         fp.Reference().SetVisible(False)
+    # battery polarity on B.Silkscreen next to J3's pins (+ = VBAT, - = GND), mirrored for side B
+    for pad in board.FindFootprintByReference("J3").Pads():
+        if pad.GetNumber() in ("1", "2"):
+            t = pcbnew.PCB_TEXT(board)
+            t.SetText("+" if pad.GetNumber() == "1" else "-")
+            t.SetLayer(pcbnew.B_SilkS); t.SetMirrored(True)
+            t.SetTextSize(pcbnew.VECTOR2I(MM(1.0), MM(1.0))); t.SetTextThickness(MM(0.15))
+            t.SetPosition(pad.GetPosition() + V(0, -1.2)); board.Add(t)
+    t = pcbnew.PCB_TEXT(board); t.SetText("BAT"); t.SetLayer(pcbnew.B_SilkS); t.SetMirrored(True)
+    t.SetTextSize(pcbnew.VECTOR2I(MM(0.8), MM(0.8))); t.SetTextThickness(MM(0.15))
+    t.SetPosition(V(24.6, 29.4)); board.Add(t)
     full = [(0.2, 0.2), (BW - 0.2, 0.2), (BW - 0.2, BH - 0.2), (0.2, BH - 0.2)]
     # planes: In1 = GND, In2 = +3V3. Outer GND pours are added after routing.
     zone(board, net("GND"), pcbnew.In1_Cu, full)
@@ -525,6 +554,15 @@ def fixups(board):
     - R4 (ISET to GND) sits between U2 and C6; its GND pad gets a solid zone
       connection because thermal spokes cannot reach it."""
     board.FindFootprintByReference("R4").SetLocalZoneConnection(pcbnew.ZONE_CONNECTION_FULL)
+    # U1 pad 61 (GND, antenna-end corner): the hand-routed CHG_N hop (grid_route.py) passes
+    # next to it, leaving room for one spoke only
+    for pad in board.FindFootprintByReference("U1").Pads():
+        if pad.GetNumber() == "61":
+            pad.SetLocalZoneConnection(pcbnew.ZONE_CONNECTION_FULL)
+    # USB-C shell: slotted PTH legs, too long for four thermal spokes to reach
+    for pad in board.FindFootprintByReference("J2").Pads():
+        if pad.GetNumber() == "SH":
+            pad.SetLocalZoneConnection(pcbnew.ZONE_CONNECTION_FULL)
     # mic GND pads (sound-port ring, MK2 SELECT) join the B.Cu pour solid:
     # the small pads leave room for only one thermal spoke
     for ref, nums in (("MK1", ("3",)), ("MK2", ("2", "3"))):
@@ -575,7 +613,7 @@ def stitch(board, pitch=1.6):
 
 # Nets allowed on In1 (GND layer): static or slow ones only. Everything else
 # is kept on F / In2 / B so that In1 stays an unbroken reference plane.
-IN1_OK = {"BTN", "CHG_N", "EN_FLASH", "EN_MIC", "EN_SD", "ISET", "LED_G", "LED_G_A",
+IN1_OK = {"BTN", "CHG_N", "EN_FLASH", "EN_MIC", "EN_SD", "ISET", "LED_G", "LED_G_A", "SWDIO", "SWCLK",
           "LED_R", "LED_R_A", "RESET", "TS", "VBAT_SENSE", "VSET", "GND"}
 
 def restrict_in1(dsn_path):
@@ -604,6 +642,52 @@ def restrict_in1(dsn_path):
     open(dsn_path, "w").write(s2)
     return out_classes
 
+LAYMAP = {"F": pcbnew.F_Cu, "In1": pcbnew.In1_Cu, "In2": pcbnew.In2_Cu, "B": pcbnew.B_Cu}
+
+def export_obstacles(b, path):
+    """Copper outlines per layer and net, holes, rule areas and the outline, for grid_route.py."""
+    out = {"items": [], "rules": [], "edge": [], "pads": {}}
+    def poly(ps):
+        return [[(pcbnew.ToMM(o.CPoint(j).x), pcbnew.ToMM(o.CPoint(j).y)) for j in range(o.PointCount())]
+                for o in (ps.Outline(i) for i in range(ps.OutlineCount()))]
+    def add(item, net):
+        for name, l in LAYMAP.items():
+            if item.IsOnLayer(l):
+                ps = pcbnew.SHAPE_POLY_SET()
+                item.TransformShapeToPolygon(ps, l, 0, MM(0.005), pcbnew.ERROR_OUTSIDE)
+                out["items"].append({"layer": name, "net": net, "poly": poly(ps)})
+    for t in b.GetTracks():
+        add(t, t.GetNetname())
+    for fp in b.GetFootprints():
+        for p in fp.Pads():
+            add(p, p.GetNetname())
+            out["pads"][f"{fp.GetReference()}.{p.GetNumber()}"] = [pcbnew.ToMM(p.GetPosition().x), pcbnew.ToMM(p.GetPosition().y), p.GetNetname()]
+            if p.GetDrillSize().x > 0:
+                ps = pcbnew.SHAPE_POLY_SET()
+                p.TransformHoleToPolygon(ps, 0, MM(0.005), pcbnew.ERROR_OUTSIDE)
+                for name in LAYMAP:
+                    out["items"].append({"layer": name, "net": "__hole__" + p.GetNetname(), "poly": poly(ps)})
+    for z in b.Zones():
+        if z.GetIsRuleArea():
+            out["rules"].append({"layers": [n for n, l in LAYMAP.items() if z.IsOnLayer(l)], "tracks": not z.GetDoNotAllowTracks(),
+                                 "vias": not z.GetDoNotAllowVias(), "poly": poly(z.Outline())})
+    ps = pcbnew.SHAPE_POLY_SET(); b.GetBoardPolygonOutlines(ps, False); out["edge"] = poly(ps)
+    json.dump(out, open(path, "w"))
+
+def add_hand_routes(b, routes):
+    """Tracks (0.10 mm) and vias (0.5 / 0.3) from grid_route.py output."""
+    n = 0
+    for r in routes:
+        net = b.FindNet(r["net"]); pts = r["path"]
+        for a, c in zip(pts, pts[1:]):
+            if a[0] == c[0]:
+                t = pcbnew.PCB_TRACK(b); t.SetStart(V(a[1], a[2])); t.SetEnd(V(c[1], c[2]))
+                t.SetWidth(MM(TRACK)); t.SetLayer(LAYMAP[a[0]]); t.SetNet(net); b.Add(t); n += 1
+            else:
+                v = pcbnew.PCB_VIA(b); v.SetPosition(V(a[1], a[2])); v.SetDrill(MM(VIA_DRILL)); v.SetWidth(MM(VIA_DIA))
+                v.SetNet(net); b.Add(v); n += 1
+    return n
+
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "place":
@@ -623,6 +707,15 @@ if __name__ == "__main__":
         fixups(b)
         refill(b)
         print("stitch vias", stitch(b))
+        refill(b)
+        b.Save(sys.argv[4])
+        write_pro(sys.argv[4])
+    elif cmd == "obstacles":
+        export_obstacles(pcbnew.LoadBoard(sys.argv[2]), sys.argv[3])
+    elif cmd == "hand":
+        b = pcbnew.LoadBoard(sys.argv[2])
+        print("hand", add_hand_routes(b, json.load(open(sys.argv[3]))))
+        fixups(b)
         refill(b)
         b.Save(sys.argv[4])
         write_pro(sys.argv[4])

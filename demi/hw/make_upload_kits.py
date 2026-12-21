@@ -19,7 +19,7 @@ for f in glob.glob(os.path.join(HERE, "..", "sourcing", "jlc_*.json")):
 rows = list(csv.DictReader(open(os.path.join(OUT, "bom_jlc.csv"))))
 for k in ("jlcpcb", "pcbway", "nextpcb"):
     d = os.path.join(KIT, k); os.makedirs(d, exist_ok=True)
-    shutil.copy(os.path.join(HERE, "dfm", "demi_gerbers_20261220.zip"), d)
+    shutil.copy(os.path.join(HERE, "dfm", "demi_gerbers_20261221.zip"), d)
     shutil.copy(os.path.join(OUT, "cpl_jlc.csv"), os.path.join(d, "cpl.csv"))
 shutil.copy(os.path.join(OUT, "bom_jlc.csv"), os.path.join(KIT, "jlcpcb", "bom.csv"))
 for k in ("pcbway", "nextpcb"):

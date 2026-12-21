@@ -42,7 +42,9 @@ export ZEPHYR_EXTRA_MODULES=$WORK/clipdemi
 west build --pristine=always --build-dir "$WORK/build-demi" -b clip/nrf5340/cpuapp \
   "$WORK/clipdemi/applications/clip" -- \
   -DEXTRA_CONF_FILE="$REPO/demi/firmware/trial_demi.conf" \
-  -DEXTRA_DTC_OVERLAY_FILE="$REPO/demi/firmware/trial_demi.overlay" 2>&1 | tee "$WORK/build-demi.log" | tail -5
+  -DEXTRA_DTC_OVERLAY_FILE="$REPO/demi/firmware/trial_demi.overlay" \
+  -Dmcuboot_EXTRA_CONF_FILE="$REPO/demi/firmware/mcuboot_demi.conf" \
+  -Dmcuboot_EXTRA_DTC_OVERLAY_FILE="$REPO/demi/firmware/mcuboot_demi.overlay" 2>&1 | tee "$WORK/build-demi.log" | tail -5
 
 # 6. pin map check from the generated devicetrees
 cd "$REPO/demi/verification_20261221"

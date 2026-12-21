@@ -35,8 +35,8 @@ def stack_svg():
         ("Front wall", 1.2, "case"),
         ("Module and front parts", 1.85, "parts"),
         ("Board", 0.8, "board"),
-        ("Back parts and gap (microSD socket 1.42)", 1.6, "gap"),
-        ("Battery, 502030 size", 5.0, "cell"),
+        ("Back parts and gap (microSD socket 1.42)", 2.6, "gap"),
+        ("Battery, EEMB LP402030 (4.3 max)", 4.0, "cell"),
         ("Back wall and tolerance", 1.5, "case"),
     ]
     total = sum(t for _, t, _ in layers)
@@ -59,7 +59,7 @@ def stack_svg():
         elif kind == "board":
             g.append(f'<rect x="{bx(0):.1f}" y="{y:.1f}" width="{33 * s:.1f}" height="{hgt:.1f}" fill="#2f6b4f"/>')
         elif kind == "cell":
-            g.append(f'<rect x="{bx(1.5):.1f}" y="{y:.1f}" width="{30 * s:.1f}" height="{hgt:.1f}" rx="6" fill="#b9bec6"/>')
+            g.append(f'<rect x="{bx(1.0):.1f}" y="{y:.1f}" width="{31 * s:.1f}" height="{hgt:.1f}" rx="6" fill="#b9bec6"/>')
         # label with leader
         ly = y + hgt / 2
         g.append(f'<line x1="{x1 + 6:.1f}" y1="{ly:.1f}" x2="{x1 + 26:.1f}" y2="{ly:.1f}" stroke="#8a8c91" stroke-width="1"/>')
