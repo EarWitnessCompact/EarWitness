@@ -1,11 +1,11 @@
 # Scripts behind the website, the case and the assembly guide
 
-Everything in `docs/media/`, `docs/stl/`, `build/img/` and the two drawn figures in `docs/index.html` is made by the scripts in this folder. Nothing was drawn or retouched by hand.
+Everything in `docs/media/`, `docs/model/`, `docs/stl/` and `build/img/` is made by the scripts in this folder. Nothing was drawn or retouched by hand.
 
 | Script | Runs in | Makes |
 |---|---|---|
 | `case.py` | Blender 4.4 (`bpy`, Workbench engine) | The B1 case parts (front cover, back shell, clip, keeper) as printable solids; STL files; to-scale views; simple 3D scenes (pocket, keeper, steel wall); the 40-frame exploded sequence and its callout anchors; the assembly-step images; an interference check against the KiCad model |
-| `build_figures.py` | Python 3 (standard library) | Inserts the exploded-view callouts and the to-scale section into `index.html`, between `<!--EXPLODE-->` and `<!--STACK-->` markers |
+| `case.py -- web` | Blender 4.4 | `docs/model/earwitness.glb`, the 3D model the website shows: case parts, battery, pad, magnets, clip, keeper, and the board as a slab carrying top and bottom images of the KiCad model. `docs/show.js` animates it with three.js as the page scrolls |
 | `concepts.py`, `sheets.py` | Blender 4.4 / Python 3 | The earlier stacked concepts A–D (37.2 × 37.2 × 11.95 mm), before B1 was chosen. Not used by the current page. Kept because `earwitness/verification_20261221/` and `earwitness/fix_20261221/` read their coordinates |
 | `measure.py` | Python 3 (standard library) | Measures the opaque bounding box of a PNG at a given px/mm; used to check that orthographic renders come out at true size |
 
@@ -32,15 +32,14 @@ $BL -b --factory-startup -P case.py -- renders $T/board.glb $T/r
 $BL -b --factory-startup -P case.py -- scenes  $T/board.glb $T/r
 $BL -b --factory-startup -P case.py -- explode $T/board.glb $T/ex 40
 $BL -b --factory-startup -P case.py -- steps   $T/board.glb $T/steps
-# 4. Encode for the web (WebP). Frames: docs/media/explode/f_NN.webp; labels: docs/media/explode_labels.json;
-#    views and scenes: docs/media/views/; steps and the numbered exploded view: build/img/
-for f in $T/ex/f_*.png; do cwebp -quiet -q 82 -alpha_q 85 $f -o ../media/explode/$(basename $f .png).webp; done
-cp $T/ex/labels.json ../media/explode_labels.json
-# 5. Page figures
-python3 -I build_figures.py
+# 4. The website's 3D model
+$BL -b --factory-startup -P case.py -- web $T/board.glb $T/web/earwitness.glb && cp $T/web/earwitness.glb ../model/
+# 5. Encode for the web (WebP). Views and scenes: docs/media/views/; steps and the numbered exploded view: build/img/;
+#    the last exploded frame is the page's still picture for browsers without WebGL
+cwebp -quiet -q 82 -alpha_q 85 $T/ex/f_39.png -o ../media/explode/f_39.webp
 ```
 
-Views and scenes are trimmed to their opaque area before encoding. The numbered `build/img/exploded.webp` is the last exploded frame with the callouts from `explode_labels.json` drawn on it.
+Views and scenes are trimmed to their opaque area before encoding. The numbered `build/img/exploded.webp` is the last exploded frame with the callouts from `labels.json` (written by the explode step) drawn on it.
 
 ## Where the numbers come from
 

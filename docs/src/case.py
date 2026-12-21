@@ -490,6 +490,63 @@ elif MODE == "steps":
     shoot(f"{out}/step5_clip.png", 1400, 1000)
     print("STEPS done")
 
+elif MODE == "web":
+    # light 3D model for the website's scroll animation (three.js): case parts, cell, pad, magnets,
+    # clip, keeper, and the board as a 33 x 33 x 0.8 slab carrying top and bottom images of the
+    # KiCad model (rendered here, orthographic), plus the tall parts KiCad has no model for.
+    glb, out = argv[1], argv[2]; tmp = os.path.dirname(out) or "."
+    from mathutils import Matrix as Mx
+    brd = board(glb)
+    x0, y0 = BX - 16.5, -16.5
+    for side, z, up in (("top", 400, "Y"), ("bottom", -400, "Y")):
+        camera((BX, 0, z), (BX, 0, 0), 33.0, up)
+        shoot(f"{tmp}/board_{side}.png", 1024, 1024)
+    clear()
+    ps = parts(); cell, pad, mags = inner_parts()
+    ps["keeper"].location = (0, 0, ZB)
+    # board slab and the two image planes
+    green = mat("pcb_edge", "#1f4d36")
+    slab = box("board_slab", x0, x0 + 33, y0, y0 + 33, 0.02, 0.78, green)
+    def plane(name, z, img, flip):
+        me = bpy.data.meshes.new(name); bm = bmesh.new()
+        vs = [bm.verts.new((x0 + a * 33, y0 + b * 33, z)) for a, b in ((0, 0), (1, 0), (1, 1), (0, 1))]
+        f = bm.faces.new(vs if not flip else vs[::-1]); uv = bm.loops.layers.uv.new()
+        for l in f.loops:
+            a = (l.vert.co.x - x0) / 33; b = (l.vert.co.y - y0) / 33
+            l[uv].uv = (1 - a if flip else a, b)
+        bm.to_mesh(me); bm.free()
+        o = bpy.data.objects.new(name, me); sc.collection.objects.link(o)
+        m = bpy.data.materials.new(name); m.use_nodes = True; nt = m.node_tree
+        tx = nt.nodes.new("ShaderNodeTexImage"); tx.image = bpy.data.images.load(img)
+        bs = nt.nodes["Principled BSDF"]; nt.links.new(tx.outputs["Color"], bs.inputs["Base Color"])
+        bs.inputs["Roughness"].default_value = 0.55
+        o.data.materials.append(m); return o
+    top = plane("board_top", 0.8, f"{tmp}/board_top.png", False)
+    bot = plane("board_bottom", 0.0, f"{tmp}/board_bottom.png", True)
+    grey = mat("shield", "#a7aaae"); dark = mat("dark", "#222326")
+    bx = lambda n, a, b, c, d, z0, z1, m: box(n, x0 + a, x0 + b, 16.5 + c, 16.5 + d, z0, z1, m, 0.1)
+    extra = [bx("U1", 11.75, 21.25, -14.4, 0.1, 0.8, 2.65, grey), bx("J1", 9.8, 23.2, -33.2, -20.2, -1.42, 0.0, grey),
+             bx("J2", -2.1, 8.97, -23.165, -13.435, -0.43, 3.03, grey), bx("J3", 25.88, 31.12, -24.05, -18.17, -1.65, 0.0, dark),
+             bx("SW1", 27.5, 32.6, -14.55, -9.45, 0.8, 2.3, dark)]
+    grp = bpy.data.objects.new("board", None); sc.collection.objects.link(grp)
+    for o in [slab, top, bot] + extra: o.parent = grp
+    names = dict(front_cover=ps["front_cover"], back_shell=ps["back_shell"], clip=ps["clip"], keeper=ps["keeper"],
+                 cell=cell, pad=pad, magnet_1=mags[0], magnet_2=mags[1])
+    for n, o in names.items(): o.name = n
+    for m in bpy.data.materials:          # node materials so the colours reach the glTF file
+        if m.use_nodes: continue
+        m.use_nodes = True; bs = m.node_tree.nodes["Principled BSDF"]
+        c = m.diffuse_color; lin = lambda v: v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4
+        bs.inputs["Base Color"].default_value = (lin(c[0]), lin(c[1]), lin(c[2]), 1)
+        bs.inputs["Roughness"].default_value = 0.5
+        bs.inputs["Metallic"].default_value = 1.0 if m.name in ("magnet", "shield") else 0.0
+    for o in sc.objects:
+        if o.type == "MESH":
+            for poly in o.data.polygons: poly.use_smooth = False
+    bpy.ops.export_scene.gltf(filepath=out, export_format="GLB", export_image_format="JPEG",
+                              export_jpeg_quality=82, export_apply=True)
+    print("WEB done", os.path.getsize(out))
+
 elif MODE == "check":
     from mathutils.bvhtree import BVHTree
     glb = argv[1]

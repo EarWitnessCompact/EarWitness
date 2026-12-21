@@ -4,7 +4,7 @@
 |---|---|---|
 | **Hardware**: board design, generator scripts, fab files, case models | MIT, © 2026 Takuma Masuda ([LICENSE](../LICENSE)) | `earwitness/hw/`, `docs/src/`, `docs/stl/`, `earwitness/hw/dfm/` |
 | **Firmware changes** | Apache License 2.0, because they modify Apache-2.0 code | `earwitness/firmware/patches/`, `earwitness/firmware/*.conf`, `*.overlay` |
-| **Documentation and website** | MIT, © 2026 Takuma Masuda | `README*.md`, `build/`, `docs/index.html`, `docs/media/`, `earwitness/**/*.md`, `report/` |
+| **Documentation and website** | MIT, © 2026 Takuma Masuda | `README*.md`, `build/`, `docs/index.html`, `docs/site.css`, `docs/show.js`, `docs/model/`, `docs/media/`, `earwitness/**/*.md`, `report/` |
 
 ## What comes from the reSpeaker Clip, and on what terms
 
@@ -19,6 +19,7 @@
 
 | Source | Used for | License |
 |---|---|---|
+| [three.js](https://threejs.org) r171, copied into `docs/vendor/three/` | The website's 3D model viewer | MIT ([docs/vendor/three/LICENSE](../docs/vendor/three/LICENSE)) |
 | [Omi](https://github.com/BasedHardware/omi) | The power design (charger, buck, load switches) follows Omi's choice of parts. No files copied | MIT |
 | KiCad standard libraries | Footprints and 3D models referenced by the board | CC-BY-SA 4.0 with an exception that lets you use them in your own designs without the design falling under CC-BY-SA |
 | [Freerouting](https://github.com/freerouting/freerouting) 2.6.0 | Routing tool, run locally. Not included in the repository | GPL-3.0 (applies to the tool, not to its output) |
