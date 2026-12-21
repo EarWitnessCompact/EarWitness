@@ -1,0 +1,56 @@
+{
+ "track_width_hist": {
+  "0.1": 415,
+  "0.15": 18,
+  "0.187": 5,
+  "0.2": 1,
+  "0.25": 231
+ },
+ "narrow_tracks_0.10": 415,
+ "narrow_tracks_by_layer": {
+  "F.Cu": 260,
+  "B.Cu": 124,
+  "In1.Cu": 20,
+  "In2.Cu": 11
+ },
+ "pad_pad_counts": {
+  "0.12": 0,
+  "0.15": 0,
+  "0.2": 27,
+  "0.25": 37
+ },
+ "pad_pad_by_ref_lt_0.2": {
+  "U2": 7,
+  "U3": 4,
+  "U4": 4,
+  "U5": 4,
+  "U5L": 4,
+  "U6": 4
+ },
+ "mask_web_counts": {
+  "0.05": 0,
+  "0.08": 0,
+  "0.1": 0,
+  "0.12": 7,
+  "0.15": 19
+ },
+ "mask_web_by_ref_lt_0.1": {},
+ "pad_hole_counts": {
+  "0.15": 30,
+  "0.2": 36,
+  "0.25": 65,
+  "0.3": 74
+ },
+ "via": {
+  "drill": [
+   0.3
+  ],
+  "dia": [
+   0.5
+  ],
+  "count": 146
+ }
+}
+pad-edge <0.5: [(0.35, 'J1.SH', 'GND'), (0.35, 'J1.SH', 'GND')]
+npth-edge: [(0.35, 'SW1', 0.75), (3.1, 'SW1', 0.75), (3.9, 'MK1', 0.6), (3.9, 'MK2', 0.6)]
+pad-hole <0.3: [(0.1, 'BT.+', 'VBAT', 'via', 'VBAT'), (0.101, 'SW1.2', 'GND', 'via', 'GND'), (0.105, 'C1.2', 'GND', 'via', 'GND'), (0.106, 'R3.1', 'USB_DM_C', 'via', 'USB_DM_C'), (0.108, 'J1.5', 'SD_SCK', 'via', 'SD_SCK'), (0.109, 'R16.2', 'SD_SCK', 'via', 'SD_SCK'), (0.109, 'U6.B1', 'GND', 'via', 'GND'), (0.11, 'C17.2', 'GND', 'via', 'GND'), (0.111, 'C2.2', 'GND', 'via', 'GND'), (0.112, 'U2.C1', 'CHG_N', 'via', 'CHG_N'), (0.113, 'C10.1', '+3V3', 'via', '+3V3'), (0.113, 'J1.6', 'GND', 'via', 'GND'), (0.113, 'U2.C2', 'GND', 'via', 'GND'), (0.114, 'J1.SH', 'GND', 'via', 'GND'), (0.115, 'J0.3', 'USB_DP_C', 'via', 'USB_DP_C'), (0.115, 'MK2.1', 'PDM_DIN', 'via', 'PDM_DIN'), (0.117, 'R2.1', 'USB_DP_C', 'via', 'USB_DP_C'), (0.118, 'J0.1', 'VBUS_IN', 'via', 'VBUS_IN'), (0.118, 'TP.1', '+3V3', 'via', '+3V3'), (0.118, 'U5L.4', '+3V3', 'via', '+3V3'), (0.119, 'J0.4', 'GND', 'via', 'GND'), (0.119, 'U7.4', 'GND', 'via', 'GND'), (0.121, 'J1.SH', 'GND', 'via', 'GND'), (0.124, 'J1.SH', 'GND', 'via', 'GND'), (0.126, 'C20.2', 'GND', 'via', 'GND'), (0.132, 'J1.SH', 'GND', 'via', 'GND'), (0.134, 'U5L.1', '+3V3_MIC', 'via', '+3V3_MIC'), (0.135, 'SW1.2', 'GND', 'via', 'GND'), (0.14, 'R1.1', 'VBUS', 'via', 'VBUS'), (0.149, 'BT.-', 'GND', 'via', 'GND'), (0.164, 'L3.2', '+3V3', 'via', '+3V3'), (0.172, 'C19.2', 'GND', 'via', 'GND'), (0.186, 'D4.1', 'LED_R', 'via', 'LED_R'), (0.187, 'U1.20', 'SD_MISO', 'via', 'SD_MISO'), (0.19, 'C4.1', '+3V3', 'via', '+3V3'), (0.19, 'U1.14', 'NOR_WP', 'via', 'NOR_WP'), (0.201, 'MK2.4', 'PDM_CLK', 'via', 'PDM_CLK'), (0.204, 'Y1.2', 'XL2', 'via', 'TS'), (0.205, 'J1.1', 'SD_DAT2', 'via', 'EN_SD'), (0.208, 'U7.7', 'NOR_HOLD', 'via', 'NOR_SCK')]

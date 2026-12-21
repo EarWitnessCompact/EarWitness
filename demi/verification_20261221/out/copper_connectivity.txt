@@ -1,0 +1,10 @@
+board: ../hw/pcb/demi.kicad_pcb
+copper items: 1500 (pads, tracks 670, vias 146, zone fills)
+shorts (different nets touching): 0
+nets with a pad: 80; nets split into >1 island: 0
+copper islands with no pad (dead copper / stitching-only): 0
+minimum gap between different nets, per layer:
+  F.Cu: 0.1016 mm  track#503 (USB_DM) - via#3 (USB_DM_C)
+  In1.Cu: 0.1017 mm  track#197 (TS) - via#130 (VBAT_SENSE)
+  In2.Cu: 0.1028 mm  track#218 (CHG_N) - via#127 (SD_MOSI)
+  B.Cu: 0.1016 mm  track#654 (+3V3_SD) - via#121 (SD_CS)
