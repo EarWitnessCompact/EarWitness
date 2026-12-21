@@ -9,7 +9,7 @@
 <img alt="KiCad 10" src="https://img.shields.io/badge/KiCad-10-0f1012?style=flat-square">
 <img alt="nRF5340" src="https://img.shields.io/badge/MCU-nRF5340-0f1012?style=flat-square">
 
-[Web サイト（英語）](https://fialuxe.github.io/demi-clip/) · [作り方](build/ASSEMBLY.ja.md) · [載っている部品](#載っている部品) · [現状](#現状) · [ファイルの作り直し方](#ファイルの作り直し方) · [English](README.md)
+[Web サイト（英語）](https://earwitnesscompact.github.io/EarWitness/) · [作り方](build/ASSEMBLY.ja.md) · [載っている部品](#載っている部品) · [現状](#現状) · [ファイルの作り直し方](#ファイルの作り直し方) · [English](README.md)
 
 <br>
 

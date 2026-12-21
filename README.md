@@ -9,7 +9,7 @@
 <img alt="KiCad 10" src="https://img.shields.io/badge/KiCad-10-0f1012?style=flat-square">
 <img alt="nRF5340" src="https://img.shields.io/badge/MCU-nRF5340-0f1012?style=flat-square">
 
-[Website](https://fialuxe.github.io/demi-clip/) · [Build one](build/ASSEMBLY.md) · [What's on the board](#whats-on-the-board) · [Status](#status) · [Rebuild the files](#rebuild-the-files) · [日本語](README.ja.md)
+[Website](https://earwitnesscompact.github.io/EarWitness/) · [Build one](build/ASSEMBLY.md) · [What's on the board](#whats-on-the-board) · [Status](#status) · [Rebuild the files](#rebuild-the-files) · [日本語](README.ja.md)
 
 <br>
 
